@@ -1,0 +1,3870 @@
+{
+"edaea7bb48a05963": {
+"lang": "ja",
+"text": "歩く"
+},
+"0403053bdeb19d2f": {
+"lang": "ko",
+"text": "걷다"
+},
+"213a97cbb19ad2c4": {
+"lang": "ko",
+"text": "주요 단어"
+},
+"e7bc4c09c6730fe7": {
+"lang": "ja",
+"text": "毎朝"
+},
+"8e3aaad20a148b2a": {
+"lang": "ko",
+"text": "매일 아침"
+},
+"910874e991f4c640": {
+"lang": "ja",
+"text": "駅"
+},
+"8292e3a129f4c6d8": {
+"lang": "ko",
+"text": "역"
+},
+"df623e320ce7de70": {
+"lang": "ja",
+"text": "歩いて"
+},
+"6daef4705761f3bb": {
+"lang": "ko",
+"text": "걸어서"
+},
+"d2e008a9914e9036": {
+"lang": "ja",
+"text": "行く"
+},
+"e0ac90a246dc22e0": {
+"lang": "ko",
+"text": "가다"
+},
+"3b8d6daf8868797b": {
+"lang": "ja",
+"text": "毎朝、駅まで歩いて行きます。"
+},
+"a65c04f58b4c91bd": {
+"lang": "ko",
+"text": "매일 아침 역까지 걸어서 갑니다."
+},
+"5edc5753d87cc4d0": {
+"lang": "ja",
+"text": "雨"
+},
+"a321ce44a77a148f": {
+"lang": "ko",
+"text": "비"
+},
+"42405312bf531ad1": {
+"lang": "ja",
+"text": "ひ"
+},
+"a204e78a33a81bc1": {
+"lang": "ko",
+"text": "날"
+},
+"f6ff14edc6cea64d": {
+"lang": "ja",
+"text": "大変"
+},
+"6fea9ed46642dde6": {
+"lang": "ko",
+"text": "힘듦, 큰일임"
+},
+"7599da097f0c12be": {
+"lang": "ja",
+"text": "雨のひは歩くのが大変です。"
+},
+"8283404913d0955d": {
+"lang": "ko",
+"text": "비 오는 날은 걷는 것이 힘듭니다."
+},
+"0a1a797f49c1e432": {
+"lang": "ja",
+"text": "公園"
+},
+"0eb213ceecc06c5c": {
+"lang": "ko",
+"text": "공원"
+},
+"8c1338b8627068ce": {
+"lang": "ja",
+"text": "ゆっくり"
+},
+"b8e5baf79a820b53": {
+"lang": "ko",
+"text": "천천히"
+},
+"db047b49cc0d863d": {
+"lang": "ja",
+"text": "歩きましょう"
+},
+"04a6b680e07d921b": {
+"lang": "ko",
+"text": "걸읍시다"
+},
+"3ab8a9bb6f1525e7": {
+"lang": "ja",
+"text": "公園をゆっくり歩きましょう。"
+},
+"af81ed8068494bdf": {
+"lang": "ko",
+"text": "공원을 천천히 걸읍시다."
+},
+"b6467a17b0ec9379": {
+"lang": "ja",
+"text": "足"
+},
+"755942c9bc3fe2df": {
+"lang": "ko",
+"text": "다리, 발"
+},
+"b66bbcb2ea4203c1": {
+"lang": "ja",
+"text": "痛い"
+},
+"2e736a6f2d2cee3a": {
+"lang": "ko",
+"text": "아프다"
+},
+"fb3ae92f863c29ae": {
+"lang": "ja",
+"text": "痛くて"
+},
+"bea39d134c317a8e": {
+"lang": "ko",
+"text": "아파서"
+},
+"262db120b3dcc31f": {
+"lang": "ja",
+"text": "もう"
+},
+"590ad37da9bff10d": {
+"lang": "ko",
+"text": "이제, 더 이상"
+},
+"89bdbea3f3278fb6": {
+"lang": "ja",
+"text": "歩けません"
+},
+"2c6caa9900c9b33a": {
+"lang": "ko",
+"text": "걸을 수 없습니다"
+},
+"2bb31cb5a8cace65": {
+"lang": "ja",
+"text": "足が痛くて、もう歩けません。"
+},
+"105d2a4e4ff4b4eb": {
+"lang": "ko",
+"text": "다리가 아파서 더 이상 걸을 수 없습니다."
+},
+"e62ea1a57af50a4e": {
+"lang": "ja",
+"text": "いえ"
+},
+"c7cef0ca2819e0cc": {
+"lang": "ko",
+"text": "집"
+},
+"aad7a0e65b995e99": {
+"lang": "ja",
+"text": "じゅっぷん"
+},
+"bd31fa58085113ee": {
+"lang": "ko",
+"text": "10분"
+},
+"ea8d4ff5c6262fe2": {
+"lang": "ja",
+"text": "駅からいえまで歩いてじゅっぷんです。"
+},
+"10ac476e425d5277": {
+"lang": "ko",
+"text": "역에서 집까지 걸어서 10분입니다."
+},
+"6ffbccaf1cef6a5e": {
+"lang": "ja",
+"text": "急ぐ"
+},
+"e3a89a7b8c5f7af5": {
+"lang": "ko",
+"text": "서두르다"
+},
+"276070cbfa25af39": {
+"lang": "ja",
+"text": "時間"
+},
+"9be9e0bee1adc589": {
+"lang": "ko",
+"text": "시간"
+},
+"4b3e4ffba17fa8e1": {
+"lang": "ja",
+"text": "ない"
+},
+"fcac946f4eaddfda": {
+"lang": "ko",
+"text": "없다"
+},
+"7d5b8437e3b707cf": {
+"lang": "ja",
+"text": "急いでください"
+},
+"a1febc924bfe575c": {
+"lang": "ko",
+"text": "서둘러 주세요"
+},
+"79770a481f0ba5b6": {
+"lang": "ja",
+"text": "時間がないので、急いでください。"
+},
+"a5702b8254e3dff9": {
+"lang": "ko",
+"text": "시간이 없으니 서둘러 주세요."
+},
+"b87ae7ca06bf7b7e": {
+"lang": "ja",
+"text": "急いで"
+},
+"9eb3fa0cf2e18e27": {
+"lang": "ko",
+"text": "서둘러서"
+},
+"4fa735f261cfb92a": {
+"lang": "ja",
+"text": "食べる"
+},
+"aa0216b60a42da43": {
+"lang": "ko",
+"text": "먹다"
+},
+"1fd171f2f1380e41": {
+"lang": "ja",
+"text": "体"
+},
+"29eab8b221584e54": {
+"lang": "ko",
+"text": "몸"
+},
+"3519d659f773c4a9": {
+"lang": "ja",
+"text": "悪い"
+},
+"ef4b8c6d43ec9ff7": {
+"lang": "ko",
+"text": "나쁘다"
+},
+"b2db0c38eaa866b8": {
+"lang": "ja",
+"text": "急いで食べると、体に悪いです。"
+},
+"a0d80ffcafef97b4": {
+"lang": "ko",
+"text": "급하게 먹으면 몸에 나쁩니다."
+},
+"e771c53ecd433f59": {
+"lang": "ja",
+"text": "彼"
+},
+"ca1239ce336fc24c": {
+"lang": "ko",
+"text": "그, 그 사람"
+},
+"653375cae4c94d07": {
+"lang": "ja",
+"text": "向かう"
+},
+"174c712b8c38b38d": {
+"lang": "ko",
+"text": "향하다"
+},
+"4f4c53bcd8ca972b": {
+"lang": "ja",
+"text": "彼は急いで駅へ向かいました。"
+},
+"7143f5f936f5e56a": {
+"lang": "ko",
+"text": "그는 서둘러 역으로 향했습니다."
+},
+"582dd52d75c2edfa": {
+"lang": "ja",
+"text": "そんなに"
+},
+"5308dd31d51b9d10": {
+"lang": "ko",
+"text": "그렇게"
+},
+"48198fe4b2731e56": {
+"lang": "ja",
+"text": "急がなくても"
+},
+"84083c79b1af97ec": {
+"lang": "ko",
+"text": "서두르지 않아도"
+},
+"1fad50b5802db01a": {
+"lang": "ja",
+"text": "大丈夫"
+},
+"dabf1621df2f4093": {
+"lang": "ko",
+"text": "괜찮음"
+},
+"7c5a9b012fdefc27": {
+"lang": "ja",
+"text": "そんなに急がなくても大丈夫ですよ。"
+},
+"871ec18458f8bf09": {
+"lang": "ko",
+"text": "그렇게 서두르지 않아도 괜찮아요."
+},
+"7ddfbbf0c3763534": {
+"lang": "ja",
+"text": "急いだのに"
+},
+"ca514f5d1bf6cd18": {
+"lang": "ko",
+"text": "서둘렀는데도"
+},
+"6ae23790d0ce59e9": {
+"lang": "ja",
+"text": "電車"
+},
+"9b095497e91aeb01": {
+"lang": "ko",
+"text": "전철"
+},
+"1428c5ee1a888c16": {
+"lang": "ja",
+"text": "まに合う"
+},
+"ee94e7d7041b3ad0": {
+"lang": "ko",
+"text": "시간에 맞추다"
+},
+"069d75c7412fb320": {
+"lang": "ja",
+"text": "急いだのに、電車にまに合いませんでした。"
+},
+"04d070c26140759a": {
+"lang": "ko",
+"text": "서둘렀는데도 전철 시간에 맞추지 못했습니다."
+},
+"6ecb2a7843e7a478": {
+"lang": "ja",
+"text": "送る"
+},
+"2ebc9ac417496065": {
+"lang": "ko",
+"text": "보내다"
+},
+"86350d0c4aaf9cc4": {
+"lang": "ja",
+"text": "友達"
+},
+"ff554652927777df": {
+"lang": "ko",
+"text": "친구"
+},
+"dc34802790555e61": {
+"lang": "ja",
+"text": "メール"
+},
+"8ba906e56b72d537": {
+"lang": "ko",
+"text": "메일"
+},
+"3f46c081056679b1": {
+"lang": "ja",
+"text": "友達にメールを送りました。"
+},
+"d01f2b0b36052294": {
+"lang": "ko",
+"text": "친구에게 메일을 보냈습니다."
+},
+"559cb1afe17b9ece": {
+"lang": "ja",
+"text": "母"
+},
+"cd8207f3094e4281": {
+"lang": "ko",
+"text": "어머니 (자기 어머니)"
+},
+"edc6e6894ff25b16": {
+"lang": "ja",
+"text": "たんじょうび"
+},
+"a1094044e4dcaa79": {
+"lang": "ko",
+"text": "생일"
+},
+"a0d61c7a3cf73c3c": {
+"lang": "ja",
+"text": "プレゼント"
+},
+"3cce94476aa8448c": {
+"lang": "ko",
+"text": "선물"
+},
+"2dc92ef85ababfd9": {
+"lang": "ja",
+"text": "母にたんじょうびのプレゼントを送ります。"
+},
+"c03c82513f67eb86": {
+"lang": "ko",
+"text": "어머니께 생일 선물을 보냅니다."
+},
+"cebba8dae864a788": {
+"lang": "ja",
+"text": "写真"
+},
+"5990fc61e57198d5": {
+"lang": "ko",
+"text": "사진"
+},
+"42e957d5f992514d": {
+"lang": "ja",
+"text": "送ってもいいですか"
+},
+"815317e3ee224122": {
+"lang": "ko",
+"text": "보내도 됩니까"
+},
+"9324343590699c8e": {
+"lang": "ja",
+"text": "写真を送ってもいいですか。"
+},
+"c915e5d7a2a42dcf": {
+"lang": "ko",
+"text": "사진을 보내도 될까요?"
+},
+"92326743eeeefcc8": {
+"lang": "ja",
+"text": "車"
+},
+"91d8693fbac37d35": {
+"lang": "ko",
+"text": "자동차"
+},
+"5140e4cecfa76b19": {
+"lang": "ko",
+"text": "보내다, 바래다주다"
+},
+"82d2a2ee5be9e81d": {
+"lang": "ja",
+"text": "駅まで車で送りましょう。"
+},
+"206635e3f5bb843f": {
+"lang": "ko",
+"text": "역까지 차로 바래다 드릴게요."
+},
+"2c9b0e1f7154c6d2": {
+"lang": "ja",
+"text": "荷物"
+},
+"7e8b630dce3fd7c2": {
+"lang": "ko",
+"text": "짐"
+},
+"b30043c5a2facdd0": {
+"lang": "ja",
+"text": "あした"
+},
+"c01e93be450cf1e5": {
+"lang": "ko",
+"text": "내일"
+},
+"f7a235c559a43258": {
+"lang": "ja",
+"text": "送ってください"
+},
+"54eb4b4166fa6c8a": {
+"lang": "ko",
+"text": "보내 주세요"
+},
+"718245016aee8c57": {
+"lang": "ja",
+"text": "荷物はあしたまでに送ってください。"
+},
+"755cb682283a1521": {
+"lang": "ko",
+"text": "짐은 내일까지 보내 주세요."
+},
+"89155e362ca05326": {
+"lang": "ja",
+"text": "借りる"
+},
+"afcf1d1c961b2eb3": {
+"lang": "ko",
+"text": "빌리다"
+},
+"a5c78b32ae47a96e": {
+"lang": "ja",
+"text": "図書館"
+},
+"9737c7a7ec7ada79": {
+"lang": "ko",
+"text": "도서관"
+},
+"4eaadc3b5929976f": {
+"lang": "ja",
+"text": "本"
+},
+"844da6529b1d2dbe": {
+"lang": "ko",
+"text": "책"
+},
+"c484740a38f72882": {
+"lang": "ja",
+"text": "図書館で本を借りました。"
+},
+"4b7c7d538d72b422": {
+"lang": "ko",
+"text": "도서관에서 책을 빌렸습니다."
+},
+"23e919c132b0757f": {
+"lang": "ja",
+"text": "ちょっと"
+},
+"48b3cf427c356256": {
+"lang": "ko",
+"text": "잠깐, 좀"
+},
+"acead9ec892cac8e": {
+"lang": "ja",
+"text": "傘"
+},
+"4fb286ba11a69dd4": {
+"lang": "ko",
+"text": "우산"
+},
+"91168934e9a98b85": {
+"lang": "ja",
+"text": "借りてもいいですか"
+},
+"4023a568f9c1dbf6": {
+"lang": "ko",
+"text": "빌려도 됩니까"
+},
+"e7d6208f05d6b3b7": {
+"lang": "ja",
+"text": "ちょっと傘を借りてもいいですか。"
+},
+"534a9e098ebaba26": {
+"lang": "ko",
+"text": "잠깐 우산을 빌려도 될까요?"
+},
+"d8f3a5a1ae3fff2f": {
+"lang": "ja",
+"text": "おかね"
+},
+"4b39a50929b4615e": {
+"lang": "ko",
+"text": "돈"
+},
+"ab524e9a9686f4eb": {
+"lang": "ja",
+"text": "借りたくない"
+},
+"658e331550b21ac9": {
+"lang": "ko",
+"text": "빌리고 싶지 않다"
+},
+"ae403c971b5ca2ad": {
+"lang": "ja",
+"text": "友達にお金を借りたくないです。"
+},
+"ea4054a596ab74b5": {
+"lang": "ko",
+"text": "친구에게 돈을 빌리고 싶지 않습니다."
+},
+"409e22bb1d26870f": {
+"lang": "ja",
+"text": "部屋"
+},
+"d2c1fee42045e147": {
+"lang": "ko",
+"text": "방"
+},
+"42eb545532ebf0ae": {
+"lang": "ja",
+"text": "去年"
+},
+"b10ed27ea595297f": {
+"lang": "ko",
+"text": "작년"
+},
+"038b196ec5d95904": {
+"lang": "ja",
+"text": "この部屋は去年から借りています。"
+},
+"82e13fb896c87a7a": {
+"lang": "ko",
+"text": "이 방은 작년부터 빌려 쓰고 있습니다."
+},
+"6a449d209329c62d": {
+"lang": "ja",
+"text": "物"
+},
+"ed687fceb7cec391": {
+"lang": "ko",
+"text": "물건"
+},
+"c68ba175e161969f": {
+"lang": "ja",
+"text": "早く"
+},
+"af63bfbfd79ed807": {
+"lang": "ko",
+"text": "빨리, 일찍"
+},
+"eac05d920fef4015": {
+"lang": "ja",
+"text": "返す"
+},
+"c34ce0f59e753b0c": {
+"lang": "ko",
+"text": "돌려주다"
+},
+"19898b6f140fe5be": {
+"lang": "ja",
+"text": "借りた物は早く返しましょう。"
+},
+"8f98d494455e502d": {
+"lang": "ko",
+"text": "빌린 물건은 빨리 돌려줍시다."
+},
+"135f100addc79052": {
+"lang": "ja",
+"text": "貸す"
+},
+"1ce0d3887ff685ef": {
+"lang": "ko",
+"text": "빌려주다"
+},
+"e1f1b56b7d68cbad": {
+"lang": "ja",
+"text": "弟"
+},
+"ae92633ac565178f": {
+"lang": "ko",
+"text": "남동생"
+},
+"5495911b0853bb58": {
+"lang": "ja",
+"text": "自転車"
+},
+"3c815400e6c4fdc3": {
+"lang": "ko",
+"text": "자전거"
+},
+"98054e031a9d4215": {
+"lang": "ja",
+"text": "弟に自転車を貸しました。"
+},
+"1cce8134e69c4d30": {
+"lang": "ko",
+"text": "남동생에게 자전거를 빌려주었습니다."
+},
+"6f0ab16f7012800f": {
+"lang": "ja",
+"text": "辞書"
+},
+"b5ada0bd5bf60cae": {
+"lang": "ko",
+"text": "사전"
+},
+"a007aa5d7b64435b": {
+"lang": "ja",
+"text": "貸してくれませんか"
+},
+"0ba9242b14a23910": {
+"lang": "ko",
+"text": "빌려주지 않겠습니까"
+},
+"5e3b9f49825fe402": {
+"lang": "ja",
+"text": "辞書を貸してくれませんか。"
+},
+"0c57215074e0ba8e": {
+"lang": "ko",
+"text": "사전을 빌려주지 않겠어요?"
+},
+"4b04fa289a6a58d4": {
+"lang": "ja",
+"text": "誰"
+},
+"47e8ed24ae393925": {
+"lang": "ko",
+"text": "누구"
+},
+"081a734922baf45b": {
+"lang": "ja",
+"text": "彼は誰にもお金を貸しません。"
+},
+"3d4af99fc18ff6da": {
+"lang": "ko",
+"text": "그는 누구에게도 돈을 빌려주지 않습니다."
+},
+"d3eb2a53f94f4939": {
+"lang": "ja",
+"text": "ペン"
+},
+"bb3f86f42d864c04": {
+"lang": "ko",
+"text": "펜"
+},
+"2cf92ee899f556fb": {
+"lang": "ja",
+"text": "貸してあげる"
+},
+"a8c52039a3630259": {
+"lang": "ko",
+"text": "빌려주다 (해 주다)"
+},
+"f38d40a34a69924b": {
+"lang": "ja",
+"text": "ペンを貸してあげましょうか。"
+},
+"55ea3620a23d4dd8": {
+"lang": "ko",
+"text": "펜을 빌려줄까요?"
+},
+"d479119dd2bfc38c": {
+"lang": "ja",
+"text": "よく"
+},
+"89fd1bdabb5a1f3f": {
+"lang": "ko",
+"text": "자주, 잘"
+},
+"4fcf4f2e8b7b993e": {
+"lang": "ja",
+"text": "間違える"
+},
+"5f2ce88d1b8e28a8": {
+"lang": "ko",
+"text": "틀리다, 잘못하다"
+},
+"0371240346e73022": {
+"lang": "ja",
+"text": "「借りる」と「貸す」はよく間違えます。"
+},
+"1ca6ba6f12316050": {
+"lang": "ko",
+"text": "'빌리다'와 '빌려주다'는 자주 틀립니다."
+},
+"b9b092b5cb1fbf58": {
+"lang": "ja",
+"text": "考える"
+},
+"6417d533059f4d0b": {
+"lang": "ko",
+"text": "생각하다"
+},
+"926648c70d2fcf07": {
+"lang": "ja",
+"text": "将来"
+},
+"f7761905ba398d29": {
+"lang": "ko",
+"text": "장래"
+},
+"cfc1f40a88c6cff5": {
+"lang": "ja",
+"text": "将来のことをよく考えます。"
+},
+"cdc27d4d845b4719": {
+"lang": "ko",
+"text": "장래에 대해 자주 생각합니다."
+},
+"339e24b5e4fa455b": {
+"lang": "ja",
+"text": "もう少し"
+},
+"c341e225a1f9a8d7": {
+"lang": "ko",
+"text": "조금 더"
+},
+"4c7671ed7daaa532": {
+"lang": "ja",
+"text": "考えてから"
+},
+"ba8ab80d9b25eee4": {
+"lang": "ko",
+"text": "생각하고 나서"
+},
+"4d0bbd2d5a15f968": {
+"lang": "ja",
+"text": "答える"
+},
+"4cbea5bd5e48e69e": {
+"lang": "ko",
+"text": "대답하다"
+},
+"37adda878f3973f9": {
+"lang": "ja",
+"text": "もう少し考えてから答えます。"
+},
+"7a0a9b1546a6637d": {
+"lang": "ko",
+"text": "조금 더 생각하고 나서 대답하겠습니다."
+},
+"abd8865a67687e4e": {
+"lang": "ja",
+"text": "なに"
+},
+"621f35134bc48873": {
+"lang": "ko",
+"text": "무엇"
+},
+"22468620f39dac8b": {
+"lang": "ja",
+"text": "考えている"
+},
+"8b87e11aaa41bf17": {
+"lang": "ko",
+"text": "생각하고 있다"
+},
+"abdeac316507a310": {
+"lang": "ja",
+"text": "なにを考えているんですか。"
+},
+"0d13cbfb397ddfe2": {
+"lang": "ko",
+"text": "무엇을 생각하고 있는 거예요?"
+},
+"1831de8d5adb6e94": {
+"lang": "ja",
+"text": "問題"
+},
+"7609f7cd676c6741": {
+"lang": "ko",
+"text": "문제"
+},
+"3acdd42a31499a25": {
+"lang": "ja",
+"text": "考えれば"
+},
+"515ceab0a9050c1e": {
+"lang": "ko",
+"text": "생각하면"
+},
+"9b9cb28ba0ff2273": {
+"lang": "ja",
+"text": "わかる"
+},
+"8771c7480348cbce": {
+"lang": "ko",
+"text": "알다, 이해하다"
+},
+"7464bb32552547db": {
+"lang": "ja",
+"text": "この問題は考えればわかります。"
+},
+"e6e26380b15ceecd": {
+"lang": "ko",
+"text": "이 문제는 생각하면 알 수 있습니다."
+},
+"1a48b441b1ec71cd": {
+"lang": "ja",
+"text": "旅行"
+},
+"010756d4d2549a6a": {
+"lang": "ko",
+"text": "여행"
+},
+"6388836b4fa43306": {
+"lang": "ja",
+"text": "計画"
+},
+"4ddb3f4436fdc488": {
+"lang": "ko",
+"text": "계획"
+},
+"5d862105e80adb09": {
+"lang": "ja",
+"text": "一緒に"
+},
+"a9a8a149903db94a": {
+"lang": "ko",
+"text": "함께"
+},
+"a7e6c132416d4b09": {
+"lang": "ja",
+"text": "旅行の計画を一緒に考えましょう。"
+},
+"ba3587df43c909ba": {
+"lang": "ko",
+"text": "여행 계획을 함께 생각해 봅시다."
+},
+"1809d566d13d39ed": {
+"lang": "ja",
+"text": "運ぶ"
+},
+"d347e4528eac65b7": {
+"lang": "ko",
+"text": "옮기다, 나르다"
+},
+"d3e66fdc320323b2": {
+"lang": "ja",
+"text": "二階"
+},
+"f4857baea2b7c216": {
+"lang": "ko",
+"text": "2층"
+},
+"ecbd483fa60aeb19": {
+"lang": "ko",
+"text": "옮기다"
+},
+"2a1a6fe7d8f79b8d": {
+"lang": "ja",
+"text": "運んでください"
+},
+"1612a8852b0c6780": {
+"lang": "ko",
+"text": "옮겨 주세요"
+},
+"778410297ef8509c": {
+"lang": "ja",
+"text": "この荷物を二階まで運んでください。"
+},
+"94a82b09e984c540": {
+"lang": "ko",
+"text": "이 짐을 2층까지 옮겨 주세요."
+},
+"5481c19e55fada6b": {
+"lang": "ja",
+"text": "重い"
+},
+"2ae545ce47aee516": {
+"lang": "ko",
+"text": "무겁다"
+},
+"b060012922307376": {
+"lang": "ja",
+"text": "机"
+},
+"aa148e869af92c13": {
+"lang": "ko",
+"text": "책상"
+},
+"f2f5ee63973e1a40": {
+"lang": "ja",
+"text": "ふたり"
+},
+"5bb0e803a0e31e51": {
+"lang": "ko",
+"text": "두 사람"
+},
+"93f196dac7ef2247": {
+"lang": "ja",
+"text": "重い机をふたりで運びました。"
+},
+"03ccbbf67b67b9e4": {
+"lang": "ko",
+"text": "무거운 책상을 둘이서 옮겼습니다."
+},
+"587be85c6f09b42a": {
+"lang": "ja",
+"text": "料理"
+},
+"0e48d340cc876aed": {
+"lang": "ko",
+"text": "요리"
+},
+"04195c384c7df004": {
+"lang": "ja",
+"text": "テーブル"
+},
+"a4c967d8824b6b19": {
+"lang": "ko",
+"text": "테이블"
+},
+"5ed011cf46c38ee4": {
+"lang": "ko",
+"text": "나르다"
+},
+"67403bc46fdad441": {
+"lang": "ja",
+"text": "料理をテーブルに運びます。"
+},
+"dad35eb2901f12b2": {
+"lang": "ko",
+"text": "요리를 테이블로 나릅니다."
+},
+"6b8f98a311dec2af": {
+"lang": "ja",
+"text": "船"
+},
+"0f10b8ec70dd0e14": {
+"lang": "ko",
+"text": "배"
+},
+"297004be36c5e70c": {
+"lang": "ja",
+"text": "こめ"
+},
+"9099c60953b5d04b": {
+"lang": "ko",
+"text": "쌀"
+},
+"738e631c73a9551e": {
+"lang": "ko",
+"text": "운반하다"
+},
+"81ddcd5a43c13a9b": {
+"lang": "ja",
+"text": "船でこめを運んでいます。"
+},
+"79e894a3d3fe2895": {
+"lang": "ko",
+"text": "배로 쌀을 운반하고 있습니다."
+},
+"48b3580596f60916": {
+"lang": "ja",
+"text": "はこ"
+},
+"bb0d1daff738c712": {
+"lang": "ko",
+"text": "상자"
+},
+"5fa0765916e68c14": {
+"lang": "ja",
+"text": "手伝う"
+},
+"ae20d9832a3955df": {
+"lang": "ko",
+"text": "돕다"
+},
+"81b7ebfc39f67d48": {
+"lang": "ja",
+"text": "手伝ってくれませんか"
+},
+"b347dfab9c63fe30": {
+"lang": "ko",
+"text": "도와주지 않겠습니까"
+},
+"a3016f4f1b3979b2": {
+"lang": "ja",
+"text": "はこを運ぶのを手伝ってくれませんか。"
+},
+"5fd46c11ee63e1d2": {
+"lang": "ko",
+"text": "상자 나르는 것을 도와주지 않겠어요?"
+},
+"d0c8ee6bc38f2354": {
+"lang": "ja",
+"text": "働く"
+},
+"f3302891ac567e2d": {
+"lang": "ko",
+"text": "일하다"
+},
+"6257e72edab9a80e": {
+"lang": "ja",
+"text": "父"
+},
+"40332b6b5ce918a0": {
+"lang": "ko",
+"text": "아버지 (자기 아버지)"
+},
+"a4a1d806b870f1ac": {
+"lang": "ja",
+"text": "銀行"
+},
+"0989920da82f2fa5": {
+"lang": "ko",
+"text": "은행"
+},
+"75e76e0425673854": {
+"lang": "ja",
+"text": "働いている"
+},
+"b63b93f840be2b48": {
+"lang": "ko",
+"text": "일하고 있다"
+},
+"9e193af98c52682a": {
+"lang": "ja",
+"text": "父は銀行で働いています。"
+},
+"d5d1c378b0a4b437": {
+"lang": "ko",
+"text": "아버지는 은행에서 일하고 있습니다."
+},
+"99d9e117bd5134c6": {
+"lang": "ja",
+"text": "毎日"
+},
+"ca7b6a79ca2eb9d8": {
+"lang": "ko",
+"text": "매일"
+},
+"f9d33ab4acbbf98a": {
+"lang": "ja",
+"text": "十時間"
+},
+"cf66e56201b14364": {
+"lang": "ko",
+"text": "10시간"
+},
+"40b6097b18d9b768": {
+"lang": "ja",
+"text": "毎日十時間も働きます。"
+},
+"6e0fb8201b037e3e": {
+"lang": "ko",
+"text": "매일 10시간이나 일합니다."
+},
+"318125c6d8e32bc5": {
+"lang": "ja",
+"text": "にほんご"
+},
+"e735785ae22fd719": {
+"lang": "ko",
+"text": "일본어"
+},
+"414345acddf157af": {
+"lang": "ja",
+"text": "働くために"
+},
+"5105bff8d15e93ac": {
+"lang": "ko",
+"text": "일하기 위해"
+},
+"64ba55a77197a57b": {
+"lang": "ja",
+"text": "勉強"
+},
+"1fcf3d0718479147": {
+"lang": "ko",
+"text": "공부"
+},
+"e38f5f083fd67ebe": {
+"lang": "ja",
+"text": "にほんで働くために、にほんごを勉強しています。"
+},
+"d68875d67b43d55b": {
+"lang": "ko",
+"text": "일본에서 일하기 위해 일본어를 공부하고 있습니다."
+},
+"8df2d9ba1edcead2": {
+"lang": "ja",
+"text": "働きすぎる"
+},
+"2c1c502d3ffae0a6": {
+"lang": "ko",
+"text": "너무 일하다"
+},
+"67ff4f320ae96154": {
+"lang": "ja",
+"text": "壊す"
+},
+"6fbb76c15134061c": {
+"lang": "ko",
+"text": "망가뜨리다"
+},
+"91affae96ace095d": {
+"lang": "ja",
+"text": "体を壊す"
+},
+"0328d9b148b9764d": {
+"lang": "ko",
+"text": "건강을 해치다"
+},
+"849ccae790fa83e1": {
+"lang": "ja",
+"text": "働きすぎて、体を壊しました。"
+},
+"c3542703b855f8d5": {
+"lang": "ko",
+"text": "일을 너무 해서 건강을 해쳤습니다."
+},
+"9640066d15fc48d6": {
+"lang": "ja",
+"text": "週末"
+},
+"870e2f335731f00d": {
+"lang": "ko",
+"text": "주말"
+},
+"d89cb2209ced0a17": {
+"lang": "ja",
+"text": "働かない"
+},
+"d8bf0546108dd8d6": {
+"lang": "ko",
+"text": "일하지 않다"
+},
+"dfd6f5af08a31706": {
+"lang": "ja",
+"text": "ないことにする"
+},
+"d7386678226782a9": {
+"lang": "ko",
+"text": "하지 않기로 하다"
+},
+"ca92d29dffe7ab2e": {
+"lang": "ja",
+"text": "週末は働かないことにしました。"
+},
+"7a84a9fa7c59dc83": {
+"lang": "ko",
+"text": "주말에는 일하지 않기로 했습니다."
+},
+"029baf9b8cfc51fa": {
+"lang": "ja",
+"text": "住む"
+},
+"c8d3b1dcb183775b": {
+"lang": "ko",
+"text": "살다, 거주하다"
+},
+"8cd1127cc19dcf03": {
+"lang": "ja",
+"text": "わたし"
+},
+"0c2896845da6b09c": {
+"lang": "ko",
+"text": "나, 저"
+},
+"a7b5d831989389f6": {
+"lang": "ja",
+"text": "東京"
+},
+"196b6663edb569a3": {
+"lang": "ko",
+"text": "도쿄"
+},
+"bb69dbf9f7641e1b": {
+"lang": "ko",
+"text": "살다"
+},
+"7322e7d310e22b68": {
+"lang": "ja",
+"text": "住んでいる"
+},
+"4358c105f49bd47f": {
+"lang": "ko",
+"text": "살고 있다"
+},
+"9046354a09d7b37f": {
+"lang": "ja",
+"text": "わたしは東京に住んでいます。"
+},
+"7a6d17edc7487590": {
+"lang": "ko",
+"text": "저는 도쿄에 살고 있습니다."
+},
+"2447ebd2d5516a1d": {
+"lang": "ja",
+"text": "海"
+},
+"da6fcbacad82f5f0": {
+"lang": "ko",
+"text": "바다"
+},
+"c23f35b3d191589f": {
+"lang": "ja",
+"text": "近く"
+},
+"f9e93e2c9308283e": {
+"lang": "ko",
+"text": "근처"
+},
+"e53701b061fd91c7": {
+"lang": "ja",
+"text": "住みたい"
+},
+"286a3ee86b22e941": {
+"lang": "ko",
+"text": "살고 싶다"
+},
+"dc18f2110084d1ef": {
+"lang": "ja",
+"text": "将来、海の近くに住みたいです。"
+},
+"e1c36a77cf70df90": {
+"lang": "ko",
+"text": "장래에 바다 근처에 살고 싶습니다."
+},
+"21554937fb5d83b6": {
+"lang": "ja",
+"text": "町"
+},
+"d07b83b3f3b293e5": {
+"lang": "ko",
+"text": "동네, 거리"
+},
+"2d28a60aa279aa74": {
+"lang": "ja",
+"text": "住みやすい"
+},
+"15070a11d61ea8eb": {
+"lang": "ko",
+"text": "살기 편하다"
+},
+"686b4c6787755c8f": {
+"lang": "ja",
+"text": "この町は住みやすいです。"
+},
+"091f29ae9a9e7540": {
+"lang": "ko",
+"text": "이 동네는 살기 편합니다."
+},
+"9f028ffae68e9c99": {
+"lang": "ja",
+"text": "祖母"
+},
+"99358f46f8e9ebc1": {
+"lang": "ko",
+"text": "할머니 (자기 할머니)"
+},
+"12cf7b3fa4c1adcb": {
+"lang": "ja",
+"text": "ひとりで"
+},
+"a0fd237a2fd74ae6": {
+"lang": "ko",
+"text": "혼자서"
+},
+"5baf323bedf07f11": {
+"lang": "ja",
+"text": "祖母はひとりで住んでいます。"
+},
+"f3fc3b5bccf1cad8": {
+"lang": "ko",
+"text": "할머니는 혼자 살고 계십니다."
+},
+"2bcaae2d15ac42b5": {
+"lang": "ja",
+"text": "前"
+},
+"2570ea3cf03f647d": {
+"lang": "ko",
+"text": "전, 앞"
+},
+"a069954c59eb9720": {
+"lang": "ja",
+"text": "アパート"
+},
+"a9dfe32a90359f16": {
+"lang": "ko",
+"text": "아파트"
+},
+"a164bb4581e38c26": {
+"lang": "ja",
+"text": "遠い"
+},
+"bc7841c2eecbd6b5": {
+"lang": "ko",
+"text": "멀다"
+},
+"35edde01b474cf97": {
+"lang": "ja",
+"text": "遠かった"
+},
+"9f42bf0d604bb152": {
+"lang": "ko",
+"text": "멀었다"
+},
+"ac714d65db2f64de": {
+"lang": "ja",
+"text": "前に住んでいたアパートは駅から遠かったです。"
+},
+"611b9a32c5cb8d34": {
+"lang": "ko",
+"text": "전에 살던 아파트는 역에서 멀었습니다."
+},
+"f9a9cb16d4edf034": {
+"lang": "ja",
+"text": "着く"
+},
+"ec476ef1a0455469": {
+"lang": "ko",
+"text": "도착하다"
+},
+"80b59bdb5456ec4b": {
+"lang": "ja",
+"text": "飛行機"
+},
+"8ca94bbfa432acb8": {
+"lang": "ko",
+"text": "비행기"
+},
+"be6534bf5e560a32": {
+"lang": "ja",
+"text": "三時"
+},
+"8f6e5ee29faf6d70": {
+"lang": "ko",
+"text": "3시"
+},
+"f78d3546b1ac9c5f": {
+"lang": "ja",
+"text": "飛行機は三時に着きます。"
+},
+"701f8d1529a2c50e": {
+"lang": "ko",
+"text": "비행기는 3시에 도착합니다."
+},
+"d5eebcbf3e0e553c": {
+"lang": "ja",
+"text": "着いたら"
+},
+"bddd0d1da208ff7d": {
+"lang": "ko",
+"text": "도착하면"
+},
+"f168a10de4fb29fd": {
+"lang": "ja",
+"text": "電話"
+},
+"7df9812d18bca0f8": {
+"lang": "ko",
+"text": "전화"
+},
+"92c08b22a25634d3": {
+"lang": "ja",
+"text": "駅に着いたら、電話してください。"
+},
+"eb15bbeee5286aa1": {
+"lang": "ko",
+"text": "역에 도착하면 전화해 주세요."
+},
+"47bed2bdace64560": {
+"lang": "ko",
+"text": "벌써, 이미"
+},
+"b83063e7a769c4a9": {
+"lang": "ja",
+"text": "荷物はもう着きましたか。"
+},
+"8f9025add6f2708f": {
+"lang": "ko",
+"text": "짐은 벌써 도착했습니까?"
+},
+"9f182258ce19de20": {
+"lang": "ja",
+"text": "道"
+},
+"50a6faed8bcf1b59": {
+"lang": "ko",
+"text": "길"
+},
+"4709e4cd77eea9ff": {
+"lang": "ja",
+"text": "こむ"
+},
+"a290c68a43456456": {
+"lang": "ko",
+"text": "붐비다, 막히다"
+},
+"46a0d8ffdcddcadb": {
+"lang": "ja",
+"text": "なかなか"
+},
+"2e2dee1a3fd1ae3a": {
+"lang": "ko",
+"text": "좀처럼 (~않다)"
+},
+"9a584906d260bece": {
+"lang": "ja",
+"text": "道が込んでいて、なかなか着きません。"
+},
+"1dee4dbf3d6a5f75": {
+"lang": "ko",
+"text": "길이 막혀서 좀처럼 도착하지 않습니다."
+},
+"b1b53980a6763dca": {
+"lang": "ja",
+"text": "すぐ"
+},
+"d27aaa9e8151ee06": {
+"lang": "ko",
+"text": "곧, 바로"
+},
+"bf4c28b5553d25e2": {
+"lang": "ja",
+"text": "寝る"
+},
+"c7c93a10ecb636f2": {
+"lang": "ko",
+"text": "자다"
+},
+"dead7b3669773623": {
+"lang": "ja",
+"text": "着くと"
+},
+"c3f16bce7ba69d6a": {
+"lang": "ko",
+"text": "도착하자"
+},
+"b49eed5ca87e8394": {
+"lang": "ja",
+"text": "いえに着くと、すぐ寝ました。"
+},
+"5688e19109089b61": {
+"lang": "ko",
+"text": "집에 도착하자 바로 잤습니다."
+},
+"acff7b96177735b1": {
+"lang": "ja",
+"text": "集まる"
+},
+"6e98b223982610cc": {
+"lang": "ko",
+"text": "모이다"
+},
+"8e470d833d8a1826": {
+"lang": "ja",
+"text": "ひと"
+},
+"b0d730ebb4e6cb84": {
+"lang": "ko",
+"text": "사람"
+},
+"599783d3802795e9": {
+"lang": "ja",
+"text": "たくさん"
+},
+"4203a108d344335f": {
+"lang": "ko",
+"text": "많이"
+},
+"5f753461923046fd": {
+"lang": "ja",
+"text": "集まっている"
+},
+"b63794374bfe64f9": {
+"lang": "ko",
+"text": "모여 있다"
+},
+"6cb7f14c0c2fce6f": {
+"lang": "ja",
+"text": "駅の前にひとがたくさん集まっています。"
+},
+"251b346c7052bc1f": {
+"lang": "ko",
+"text": "역 앞에 사람이 많이 모여 있습니다."
+},
+"2875e9a0d28cf458": {
+"lang": "ja",
+"text": "くじ"
+},
+"eb67a172bd20190d": {
+"lang": "ko",
+"text": "9시"
+},
+"99002bb7c148171e": {
+"lang": "ja",
+"text": "学校"
+},
+"d420afb7be76e647": {
+"lang": "ko",
+"text": "학교"
+},
+"546776c594aa6016": {
+"lang": "ja",
+"text": "集まってください"
+},
+"89e0e4b90802e8ac": {
+"lang": "ko",
+"text": "모여 주세요"
+},
+"db77e41257156e82": {
+"lang": "ja",
+"text": "あした、くじに学校に集まってください。"
+},
+"58b02ce22c2d3029": {
+"lang": "ko",
+"text": "내일 9시에 학교에 모여 주세요."
+},
+"45d3caae31eb7f51": {
+"lang": "ja",
+"text": "お正月"
+},
+"2d94dbf83c3b911a": {
+"lang": "ko",
+"text": "설날"
+},
+"fcc8880850512800": {
+"lang": "ja",
+"text": "家族"
+},
+"a464ea7645da657f": {
+"lang": "ko",
+"text": "가족"
+},
+"b9e16853848b77d5": {
+"lang": "ja",
+"text": "お正月には家族が集まります。"
+},
+"b4b7d6052dc96a2f": {
+"lang": "ko",
+"text": "설날에는 가족이 모입니다."
+},
+"39599be3d181acdf": {
+"lang": "ja",
+"text": "会議"
+},
+"9f14312c513c9d9d": {
+"lang": "ko",
+"text": "회의"
+},
+"3de44ab3a05aba4f": {
+"lang": "ja",
+"text": "十人"
+},
+"90bc0bea5a1c8db4": {
+"lang": "ko",
+"text": "10명"
+},
+"e8c3f628fe0e465d": {
+"lang": "ja",
+"text": "会議に十人集まりました。"
+},
+"90d13d5a9cf64493": {
+"lang": "ko",
+"text": "회의에 10명이 모였습니다."
+},
+"de8a073861351214": {
+"lang": "ja",
+"text": "切手"
+},
+"c2b9a90da52c4bcf": {
+"lang": "ko",
+"text": "우표"
+},
+"552ab57861908488": {
+"lang": "ja",
+"text": "集める"
+},
+"8cb0e5204ee86563": {
+"lang": "ko",
+"text": "모으다 (타동사)"
+},
+"dcf5e911b8106aa6": {
+"lang": "ja",
+"text": "趣味"
+},
+"88cb2529bb53e72c": {
+"lang": "ko",
+"text": "취미"
+},
+"67c9a98988e5955c": {
+"lang": "ja",
+"text": "切手を集めるのが趣味です。"
+},
+"ccd5321146ad6b6f": {
+"lang": "ko",
+"text": "우표를 모으는 것이 취미입니다."
+},
+"623cd23f9e11db58": {
+"lang": "ja",
+"text": "始まる"
+},
+"2f5f0c9af1421746": {
+"lang": "ko",
+"text": "시작되다"
+},
+"5e305aea457297b2": {
+"lang": "ja",
+"text": "授業"
+},
+"ed62bfa7a0324197": {
+"lang": "ko",
+"text": "수업"
+},
+"30af4cd0ef670c39": {
+"lang": "ko",
+"text": "시작되다 (자동사)"
+},
+"0f63361d7979cb0f": {
+"lang": "ja",
+"text": "授業はくじに始まります。"
+},
+"84ef3a8b30040c6a": {
+"lang": "ko",
+"text": "수업은 9시에 시작됩니다."
+},
+"40b01086034c937f": {
+"lang": "ja",
+"text": "映画"
+},
+"bc1e08e111496c38": {
+"lang": "ko",
+"text": "영화"
+},
+"7662674ef2ce3c9c": {
+"lang": "ja",
+"text": "もうすぐ"
+},
+"93204848ccabd8c6": {
+"lang": "ko",
+"text": "이제 곧"
+},
+"b0008b4c48b2e6b6": {
+"lang": "ja",
+"text": "映画がもうすぐ始まります。"
+},
+"756191b125cd3a6a": {
+"lang": "ko",
+"text": "영화가 곧 시작됩니다."
+},
+"0ceec24e7dae68cd": {
+"lang": "ja",
+"text": "夏休み"
+},
+"6e08f763b2581fe5": {
+"lang": "ko",
+"text": "여름방학"
+},
+"5a0ebffb35894c05": {
+"lang": "ja",
+"text": "始まって"
+},
+"82fa478108f816e7": {
+"lang": "ko",
+"text": "시작되어"
+},
+"d830e4432e93bd02": {
+"lang": "ja",
+"text": "楽しい"
+},
+"cd46708da4dd6695": {
+"lang": "ko",
+"text": "즐겁다"
+},
+"6f9fc431667e8176": {
+"lang": "ja",
+"text": "夏休みが始まって、毎日楽しいです。"
+},
+"7eecd069a28aa16b": {
+"lang": "ko",
+"text": "여름방학이 시작되어 매일 즐겁습니다."
+},
+"5617515ee2d43818": {
+"lang": "ja",
+"text": "始める"
+},
+"cd0bdb820cbce1c9": {
+"lang": "ko",
+"text": "시작하다 (타동사)"
+},
+"748f5d6a092a6a72": {
+"lang": "ja",
+"text": "では、会議を始めましょう。"
+},
+"6d6c735caa6f91e9": {
+"lang": "ko",
+"text": "그럼 회의를 시작합시다."
+},
+"7ebb57a4bc9aab50": {
+"lang": "ja",
+"text": "降る"
+},
+"bda5dffd801bf61d": {
+"lang": "ko",
+"text": "(비, 눈이) 내리다"
+},
+"35896a17df12743a": {
+"lang": "ko",
+"text": "시작하다"
+},
+"dde5ed9dd239fd30": {
+"lang": "ja",
+"text": "降り始める"
+},
+"916b546cc7927985": {
+"lang": "ko",
+"text": "내리기 시작하다"
+},
+"388b7a26c6497c47": {
+"lang": "ja",
+"text": "雨が降り始めました。"
+},
+"d3e07a5403599552": {
+"lang": "ko",
+"text": "비가 내리기 시작했습니다."
+},
+"1d806501b26eb14b": {
+"lang": "ja",
+"text": "かばん"
+},
+"dfd1ed6bd399d250": {
+"lang": "ko",
+"text": "가방"
+},
+"2fbb69726ac90cca": {
+"lang": "ja",
+"text": "とても"
+},
+"ebbef6766538b79b": {
+"lang": "ko",
+"text": "매우"
+},
+"b6a3dceb569262c9": {
+"lang": "ja",
+"text": "このかばんはとても重いです。"
+},
+"c99449d3d2cb2183": {
+"lang": "ko",
+"text": "이 가방은 매우 무겁습니다."
+},
+"a2fef02269e5e21d": {
+"lang": "ja",
+"text": "持つ"
+},
+"53200e83120ee5d4": {
+"lang": "ko",
+"text": "들다, 가지다"
+},
+"eaf360387355b5c5": {
+"lang": "ja",
+"text": "階段"
+},
+"734649e2b78522d4": {
+"lang": "ko",
+"text": "계단"
+},
+"7cc37e07d21728dc": {
+"lang": "ja",
+"text": "のぼる"
+},
+"dd5cc985492c0549": {
+"lang": "ko",
+"text": "오르다"
+},
+"dc467a95addaab37": {
+"lang": "ja",
+"text": "重い荷物を持って、階段をのぼりました。"
+},
+"9e7df9d6f935cb1a": {
+"lang": "ko",
+"text": "무거운 짐을 들고 계단을 올라갔습니다."
+},
+"1f6dc64acf1c1dda": {
+"lang": "ja",
+"text": "風邪"
+},
+"2b08a6acb74128e7": {
+"lang": "ko",
+"text": "감기"
+},
+"67945a1f3893baca": {
+"lang": "ja",
+"text": "頭"
+},
+"80fb7820d2e522d4": {
+"lang": "ko",
+"text": "머리"
+},
+"61b407f80098e168": {
+"lang": "ja",
+"text": "風邪で頭が重いです。"
+},
+"40ad1a9989cb33e8": {
+"lang": "ko",
+"text": "감기 때문에 머리가 무겁습니다."
+},
+"db05348879b8ea07": {
+"lang": "ja",
+"text": "思う"
+},
+"d30a876611f18e26": {
+"lang": "ja",
+"text": "思ったより"
+},
+"973f8bf340548a07": {
+"lang": "ko",
+"text": "생각보다"
+},
+"743ce927e4b29798": {
+"lang": "ja",
+"text": "重くなかった"
+},
+"5037d9ddcac374fa": {
+"lang": "ko",
+"text": "무겁지 않았다"
+},
+"792bae4f7480a3ad": {
+"lang": "ja",
+"text": "思ったより重くなかったです。"
+},
+"2b0589bfb53cb862": {
+"lang": "ko",
+"text": "생각보다 무겁지 않았습니다."
+},
+"25f152c713f33f40": {
+"lang": "ja",
+"text": "した"
+},
+"21b195594f7a9eb1": {
+"lang": "ko",
+"text": "아래"
+},
+"ad38156625a62565": {
+"lang": "ja",
+"text": "いれる"
+},
+"f58ca8f233785530": {
+"lang": "ko",
+"text": "넣다"
+},
+"7596a7c5d8a9afe1": {
+"lang": "ja",
+"text": "重い物はしたにいれてください。"
+},
+"7c87171fc8326ef7": {
+"lang": "ko",
+"text": "무거운 물건은 아래에 넣어 주세요."
+},
+"ba04b86012c0961f": {
+"lang": "ja",
+"text": "暑い"
+},
+"a23c4d86ce762508": {
+"lang": "ko",
+"text": "덥다"
+},
+"bc8f9bcbb92a15bf": {
+"lang": "ja",
+"text": "きょう"
+},
+"6ea3a4eed240bde2": {
+"lang": "ko",
+"text": "오늘"
+},
+"78cd4f501c201c29": {
+"lang": "ja",
+"text": "本当に"
+},
+"20ec8dcb3e869c14": {
+"lang": "ko",
+"text": "정말로"
+},
+"a3b235bb96603a65": {
+"lang": "ja",
+"text": "きょうは本当に暑いですね。"
+},
+"ed033aa5083b3b10": {
+"lang": "ko",
+"text": "오늘은 정말 덥네요."
+},
+"6249f06dfc42d0cc": {
+"lang": "ja",
+"text": "窓"
+},
+"c8699680bced2b88": {
+"lang": "ko",
+"text": "창문"
+},
+"976ade993dec0096": {
+"lang": "ja",
+"text": "開ける"
+},
+"94c440a85aad5470": {
+"lang": "ko",
+"text": "열다"
+},
+"0bce6b7670ee08ec": {
+"lang": "ja",
+"text": "暑いので、窓を開けてもいいですか。"
+},
+"94be62ede373f27c": {
+"lang": "ko",
+"text": "더워서 창문을 열어도 될까요?"
+},
+"360f48809b70a421": {
+"lang": "ja",
+"text": "夏"
+},
+"79dc67c2a9d8d524": {
+"lang": "ko",
+"text": "여름"
+},
+"76679cd3da1cf687": {
+"lang": "ja",
+"text": "暑かった"
+},
+"dfdf22fbf2a8a4e0": {
+"lang": "ko",
+"text": "더웠다"
+},
+"3826b4e922057ddd": {
+"lang": "ja",
+"text": "去年の夏はとても暑かったです。"
+},
+"8d5d30020a806f0d": {
+"lang": "ko",
+"text": "작년 여름은 매우 더웠습니다."
+},
+"cf5afc1d54b6fb31": {
+"lang": "ja",
+"text": "夜"
+},
+"573c58e3bf4099c9": {
+"lang": "ko",
+"text": "밤"
+},
+"8b7af3e742db8e59": {
+"lang": "ja",
+"text": "眠る"
+},
+"a73f183e0673e04c": {
+"lang": "ja",
+"text": "眠れない"
+},
+"be31525459293873": {
+"lang": "ko",
+"text": "잠들 수 없다"
+},
+"8c6c8cd2f43b4ce0": {
+"lang": "ja",
+"text": "暑くて、夜よく眠れませんでした。"
+},
+"fbaa7f3f1e92594a": {
+"lang": "ko",
+"text": "더워서 밤에 잘 자지 못했습니다."
+},
+"b7891cd1d361133e": {
+"lang": "ja",
+"text": "天気"
+},
+"18347bf78d2b692c": {
+"lang": "ko",
+"text": "날씨"
+},
+"a7148098abbc7a43": {
+"lang": "ja",
+"text": "熱い"
+},
+"5df8c6b11abc8818": {
+"lang": "ko",
+"text": "뜨겁다"
+},
+"fd4aa2f4b91a9326": {
+"lang": "ja",
+"text": "使う"
+},
+"a0f12762e235d77d": {
+"lang": "ko",
+"text": "사용하다"
+},
+"6834a365ac0d8f69": {
+"lang": "ja",
+"text": "「暑い」は天気、「熱い」は物に使います。"
+},
+"b7c0d52675f1509a": {
+"lang": "ko",
+"text": "'暑い'는 날씨에, '熱い'는 물건에 씁니다."
+},
+"8c5d442d23f99456": {
+"lang": "ja",
+"text": "広い"
+},
+"0c9e3c8b679e41c4": {
+"lang": "ko",
+"text": "넓다"
+},
+"200f7561baf22a6c": {
+"lang": "ja",
+"text": "あまり"
+},
+"b6554f3ea3901d26": {
+"lang": "ko",
+"text": "별로 (~않다)"
+},
+"07d8ec05e1ac3669": {
+"lang": "ja",
+"text": "広くない"
+},
+"095271a80c24f7fa": {
+"lang": "ko",
+"text": "넓지 않다"
+},
+"9cce34dd447db4da": {
+"lang": "ja",
+"text": "わたしの部屋はあまり広くないです。"
+},
+"979aa99fb35d149b": {
+"lang": "ko",
+"text": "제 방은 별로 넓지 않습니다."
+},
+"0739c32bac584123": {
+"lang": "ja",
+"text": "きれい"
+},
+"369c6fe36aff4470": {
+"lang": "ko",
+"text": "깨끗함, 예쁨"
+},
+"6ba3cd4b274d8524": {
+"lang": "ja",
+"text": "この公園は広くて、きれいです。"
+},
+"36684275efc333d8": {
+"lang": "ko",
+"text": "이 공원은 넓고 깨끗합니다."
+},
+"5e1a1631c575195a": {
+"lang": "ja",
+"text": "広いいえに住みたいです。"
+},
+"f2ba74ecc29a54dc": {
+"lang": "ko",
+"text": "넓은 집에 살고 싶습니다."
+},
+"821baf7ef672c1ce": {
+"lang": "ja",
+"text": "知り合い"
+},
+"1ddd2b40c6bc2d0e": {
+"lang": "ko",
+"text": "아는 사람, 지인"
+},
+"840357717ae41af4": {
+"lang": "ja",
+"text": "多い"
+},
+"6a91f90cd97c2528": {
+"lang": "ko",
+"text": "많다"
+},
+"a0fb6ce663324bde": {
+"lang": "ja",
+"text": "顔が広い"
+},
+"9893cafc93049a34": {
+"lang": "ko",
+"text": "발이 넓다"
+},
+"6dcdf2d43392c964": {
+"lang": "ja",
+"text": "彼は知り合いが多くて、顔が広いです。"
+},
+"480ae50e2c7ae9e8": {
+"lang": "ko",
+"text": "그는 아는 사람이 많아서 발이 넓습니다."
+},
+"37a7853fd61afb0d": {
+"lang": "ja",
+"text": "広くなる"
+},
+"cb07b2d580e0ca95": {
+"lang": "ko",
+"text": "넓어지다"
+},
+"05c253f9a642f866": {
+"lang": "ja",
+"text": "道が広くなりました。"
+},
+"be4ddd83effde289": {
+"lang": "ko",
+"text": "길이 넓어졌습니다."
+},
+"08adcdbf0858f864": {
+"lang": "ja",
+"text": "古い"
+},
+"08a78f2e89344c70": {
+"lang": "ko",
+"text": "오래되다, 낡다"
+},
+"fc171d0b132f4cfb": {
+"lang": "ja",
+"text": "おてら"
+},
+"1cd17ebf6051ee62": {
+"lang": "ko",
+"text": "절"
+},
+"8d9dfb152b6b7c66": {
+"lang": "ko",
+"text": "오래되다"
+},
+"92a16ad91ea0175a": {
+"lang": "ja",
+"text": "このおてらはとても古いです。"
+},
+"d0f867a3ff6212a2": {
+"lang": "ko",
+"text": "이 절은 매우 오래되었습니다."
+},
+"825f9d317ca89744": {
+"lang": "ja",
+"text": "パソコン"
+},
+"10a6b14c37623429": {
+"lang": "ko",
+"text": "컴퓨터"
+},
+"8e64cdee564b0034": {
+"lang": "ja",
+"text": "捨てる"
+},
+"2f4e6ef9870fe426": {
+"lang": "ko",
+"text": "버리다"
+},
+"042a3505e0b25ee7": {
+"lang": "ja",
+"text": "古いパソコンを捨てました。"
+},
+"8b80d94f338b0acc": {
+"lang": "ko",
+"text": "낡은 컴퓨터를 버렸습니다."
+},
+"1423d9d1cb927149": {
+"lang": "ja",
+"text": "牛乳"
+},
+"3ad92933a5027091": {
+"lang": "ko",
+"text": "우유"
+},
+"ef688dcfe71df439": {
+"lang": "ja",
+"text": "飲む"
+},
+"c84090ba4822776e": {
+"lang": "ko",
+"text": "마시다"
+},
+"f36533de74332140": {
+"lang": "ja",
+"text": "飲まないでください"
+},
+"858cd05f8bd90194": {
+"lang": "ko",
+"text": "마시지 마세요"
+},
+"216b76b2fc4424fc": {
+"lang": "ja",
+"text": "この牛乳は古いから、飲まないでください。"
+},
+"8fc3ee34aa8922ad": {
+"lang": "ko",
+"text": "이 우유는 오래됐으니 마시지 마세요."
+},
+"d0f344cf36346508": {
+"lang": "ja",
+"text": "久しぶりに"
+},
+"5b96f814417f33a4": {
+"lang": "ko",
+"text": "오랜만에"
+},
+"5f51543f5ea47c13": {
+"lang": "ja",
+"text": "会う"
+},
+"07bebcecf8c79cde": {
+"lang": "ko",
+"text": "만나다"
+},
+"578e374b3001a9a3": {
+"lang": "ja",
+"text": "古い友達に久しぶりに会いました。"
+},
+"ebebce739a7aab16": {
+"lang": "ko",
+"text": "오랜 친구를 오랜만에 만났습니다."
+},
+"888527ebaebf9cf8": {
+"lang": "ja",
+"text": "反対"
+},
+"11773a2bf5515b9f": {
+"lang": "ko",
+"text": "반대"
+},
+"af18414106babcd9": {
+"lang": "ja",
+"text": "新しい"
+},
+"e59e275fe2bf2629": {
+"lang": "ko",
+"text": "새롭다"
+},
+"d79610a4fbafdccc": {
+"lang": "ja",
+"text": "「古い」の反対は「新しい」です。"
+},
+"ae7f2c2c738e2ca2": {
+"lang": "ko",
+"text": "'古い'의 반대는 '新しい'입니다."
+},
+"e1dad552964fb6df": {
+"lang": "ja",
+"text": "きのう"
+},
+"bd9c02edc9a6e511": {
+"lang": "ko",
+"text": "어제"
+},
+"feaf7d2081d7520a": {
+"lang": "ja",
+"text": "パーティー"
+},
+"1ddcef126aa460d7": {
+"lang": "ko",
+"text": "파티"
+},
+"9a8d374b714486af": {
+"lang": "ja",
+"text": "楽しかった"
+},
+"38c9086d40c30f78": {
+"lang": "ko",
+"text": "즐거웠다"
+},
+"278184c52e26456a": {
+"lang": "ja",
+"text": "きのうのパーティーは楽しかったです。"
+},
+"ea186f9653fecfbb": {
+"lang": "ko",
+"text": "어제 파티는 즐거웠습니다."
+},
+"94bf7fef4d0623d3": {
+"lang": "ja",
+"text": "にほんごの勉強は楽しいです。"
+},
+"f5b93b90fe332029": {
+"lang": "ko",
+"text": "일본어 공부는 즐겁습니다."
+},
+"9ee3856a752105c2": {
+"lang": "ja",
+"text": "楽しく"
+},
+"ba91b62f7785e518": {
+"lang": "ko",
+"text": "즐겁게"
+},
+"5cfc00cc47fb8594": {
+"lang": "ja",
+"text": "話す"
+},
+"62a118e14fe7f9b1": {
+"lang": "ko",
+"text": "이야기하다"
+},
+"c79827d4464e7b20": {
+"lang": "ja",
+"text": "友達と楽しく話しました。"
+},
+"8179729c6ada46f6": {
+"lang": "ko",
+"text": "친구와 즐겁게 이야기했습니다."
+},
+"667fdc3d1a86dc97": {
+"lang": "ja",
+"text": "楽しみ"
+},
+"c4eb044c81eac8d1": {
+"lang": "ko",
+"text": "기대, 즐거움"
+},
+"80531e93bebfcd8d": {
+"lang": "ja",
+"text": "楽しみにする"
+},
+"bcd13948b2483d21": {
+"lang": "ko",
+"text": "기대하다"
+},
+"fd6e115b047bdfd3": {
+"lang": "ja",
+"text": "旅行を楽しみにしています。"
+},
+"736fa1852eed89b1": {
+"lang": "ko",
+"text": "여행을 기대하고 있습니다."
+},
+"02a021c9294b3745": {
+"lang": "ko",
+"text": "빨리"
+},
+"6d63a1d166201bf4": {
+"lang": "ja",
+"text": "過ぎる"
+},
+"c8d22b2e28426408": {
+"lang": "ko",
+"text": "지나가다"
+},
+"86fca9a95ddcc5e8": {
+"lang": "ja",
+"text": "楽しい時間は早く過ぎます。"
+},
+"94105aa84e2625a6": {
+"lang": "ko",
+"text": "즐거운 시간은 빨리 지나갑니다."
+},
+"c4399aed22b21b1b": {
+"lang": "ja",
+"text": "珍しい"
+},
+"07c320b78ce1c2ae": {
+"lang": "ko",
+"text": "드물다, 진귀하다"
+},
+"f3ac6d6914faf912": {
+"lang": "ja",
+"text": "雪"
+},
+"a3d400b52bb3fcf5": {
+"lang": "ko",
+"text": "눈"
+},
+"8a9e1a9f8f02b79a": {
+"lang": "ko",
+"text": "드물다"
+},
+"49e2f1303b20aa13": {
+"lang": "ja",
+"text": "ここで雪が降るのは珍しいです。"
+},
+"825485d5d251df09": {
+"lang": "ko",
+"text": "여기서 눈이 내리는 것은 드뭅니다."
+},
+"55ecd7f3ce39510b": {
+"lang": "ja",
+"text": "鳥"
+},
+"1d2a348d0ad64e93": {
+"lang": "ko",
+"text": "새"
+},
+"09a92b4c7814293d": {
+"lang": "ja",
+"text": "見る"
+},
+"90f4083291927cd1": {
+"lang": "ko",
+"text": "보다"
+},
+"e1a91cdd38eab8f1": {
+"lang": "ja",
+"text": "公園で珍しい鳥を見ました。"
+},
+"4a6d1db6f6498bdf": {
+"lang": "ko",
+"text": "공원에서 희귀한 새를 보았습니다."
+},
+"46804b8781cc62e1": {
+"lang": "ja",
+"text": "遅れる"
+},
+"0cdb885b1f2c1804": {
+"lang": "ko",
+"text": "늦다"
+},
+"643d8c937e8cdbf4": {
+"lang": "ja",
+"text": "なんて"
+},
+"6921bc546510935d": {
+"lang": "ko",
+"text": "~하다니"
+},
+"2954dd7e3e33fa9a": {
+"lang": "ja",
+"text": "彼が遅れるなんて、珍しいですね。"
+},
+"92a8ae0690958d03": {
+"lang": "ko",
+"text": "그가 늦다니 별일이네요."
+},
+"7923546c7f49f800": {
+"lang": "ja",
+"text": "店"
+},
+"2e8783615ec6e0c3": {
+"lang": "ko",
+"text": "가게"
+},
+"0d82e94cc32cc4f0": {
+"lang": "ja",
+"text": "果物"
+},
+"8c1ed8a5b321f5e9": {
+"lang": "ko",
+"text": "과일"
+},
+"a9a3af4e7639a5d5": {
+"lang": "ja",
+"text": "この店には珍しい果物があります。"
+},
+"b3d42f86da0983fe": {
+"lang": "ko",
+"text": "이 가게에는 진귀한 과일이 있습니다."
+},
+"fb6bb8cad21cdcb4": {
+"lang": "ja",
+"text": "珍しく"
+},
+"49d50a278348a339": {
+"lang": "ko",
+"text": "드물게, 웬일로"
+},
+"b64fe8ae2ea8a7b8": {
+"lang": "ja",
+"text": "朝"
+},
+"944b0de9ef401d8e": {
+"lang": "ko",
+"text": "아침"
+},
+"7093f1003bb5381b": {
+"lang": "ja",
+"text": "起きる"
+},
+"22e723bad09c7c94": {
+"lang": "ko",
+"text": "일어나다"
+},
+"1b0e581d5347c319": {
+"lang": "ja",
+"text": "きょうは珍しく朝早く起きました。"
+},
+"88f452a5913ba30c": {
+"lang": "ko",
+"text": "오늘은 웬일로 아침 일찍 일어났습니다."
+},
+"31c70ae125f8217e": {
+"lang": "ja",
+"text": "親切"
+},
+"200cf0efe3074a27": {
+"lang": "ko",
+"text": "친절함"
+},
+"ab0399754eafabbf": {
+"lang": "ja",
+"text": "駅員"
+},
+"b51100c0cc745997": {
+"lang": "ko",
+"text": "역무원"
+},
+"c9ccdf6fde3c1536": {
+"lang": "ja",
+"text": "親切に"
+},
+"58f846886d678efb": {
+"lang": "ko",
+"text": "친절하게"
+},
+"42912502a14680ae": {
+"lang": "ja",
+"text": "教える"
+},
+"079ce8e5b500da63": {
+"lang": "ko",
+"text": "가르치다, 알려 주다"
+},
+"824a070ff8bc95ad": {
+"lang": "ja",
+"text": "駅員さんが親切に教えてくれました。"
+},
+"b2facdea8e6a4e83": {
+"lang": "ko",
+"text": "역무원이 친절하게 가르쳐 주었습니다."
+},
+"80b6c69e32011537": {
+"lang": "ja",
+"text": "隣"
+},
+"7b1e6c3a5917f4ff": {
+"lang": "ko",
+"text": "옆, 이웃"
+},
+"e438d64a217b09d0": {
+"lang": "ja",
+"text": "隣のひとはとても親切です。"
+},
+"5f9f09ed962e2952": {
+"lang": "ko",
+"text": "이웃 사람은 매우 친절합니다."
+},
+"e27fdded6d2deb75": {
+"lang": "ja",
+"text": "店員"
+},
+"ea26b1e4163874ca": {
+"lang": "ko",
+"text": "점원"
+},
+"8c9be0730329879e": {
+"lang": "ja",
+"text": "親切な"
+},
+"f1c9d97ed9e0ae2a": {
+"lang": "ko",
+"text": "친절한"
+},
+"db62b1c6b7665cea": {
+"lang": "ja",
+"text": "親切な店員さんでした。"
+},
+"508178332aacaa4c": {
+"lang": "ko",
+"text": "친절한 점원이었습니다."
+},
+"1e4c215b03d20cdc": {
+"lang": "ja",
+"text": "困る"
+},
+"c42722d0360ccd79": {
+"lang": "ko",
+"text": "곤란하다"
+},
+"6a144240fcb8c260": {
+"lang": "ja",
+"text": "親切にする"
+},
+"57638d24059c926a": {
+"lang": "ko",
+"text": "친절하게 대하다"
+},
+"f8e65c1aa29bc60c": {
+"lang": "ja",
+"text": "困っているひとには親切にしましょう。"
+},
+"f6b35e9dcfe66a4e": {
+"lang": "ko",
+"text": "곤란한 사람에게는 친절하게 대합시다."
+},
+"8e1a59913807deba": {
+"lang": "ja",
+"text": "ご親切に"
+},
+"1c7ced116f8c435d": {
+"lang": "ko",
+"text": "친절하게 (정중한 표현)"
+},
+"2ca94e11d3792b42": {
+"lang": "ja",
+"text": "ご親切にありがとうございます。"
+},
+"11c20e12e5fcddb2": {
+"lang": "ko",
+"text": "친절하게 대해 주셔서 감사합니다."
+},
+"ffbb6e986b47d901": {
+"lang": "ja",
+"text": "有名"
+},
+"fb02ec1e18731ce6": {
+"lang": "ko",
+"text": "유명함"
+},
+"0a33a85b9aebe8e5": {
+"lang": "ja",
+"text": "このおてらはとても有名です。"
+},
+"1eea1a219d9f958d": {
+"lang": "ko",
+"text": "이 절은 매우 유명합니다."
+},
+"1fe66a928e32904e": {
+"lang": "ja",
+"text": "京都"
+},
+"09f4c416563d63b2": {
+"lang": "ko",
+"text": "교토"
+},
+"6e46a8a790a4713d": {
+"lang": "ja",
+"text": "で有名だ"
+},
+"8415a0aeffb70ecb": {
+"lang": "ko",
+"text": "~로 유명하다"
+},
+"e3e6ab73a5272473": {
+"lang": "ja",
+"text": "京都は古いおてらで有名です。"
+},
+"5e68173ace6ef46e": {
+"lang": "ko",
+"text": "교토는 오래된 절로 유명합니다."
+},
+"830f276c9fa45692": {
+"lang": "ja",
+"text": "歌手"
+},
+"909bfe7bd775ff01": {
+"lang": "ko",
+"text": "가수"
+},
+"824119b0f45d185a": {
+"lang": "ja",
+"text": "に会う"
+},
+"88ac1a99fa4bf6c1": {
+"lang": "ko",
+"text": "~을 만나다"
+},
+"5462dbf1d94657c9": {
+"lang": "ja",
+"text": "有名な歌手に会いました。"
+},
+"b98d01a53eed0c2c": {
+"lang": "ko",
+"text": "유명한 가수를 만났습니다."
+},
+"e97c968bad34cea3": {
+"lang": "ja",
+"text": "有名になる"
+},
+"b5be3c00fea8e24c": {
+"lang": "ko",
+"text": "유명해지다"
+},
+"9139a0a3af77c07b": {
+"lang": "ja",
+"text": "そうだ"
+},
+"dbbe0db2665a892e": {
+"lang": "ko",
+"text": "~라고 한다 (전문)"
+},
+"0108a52428fafd1b": {
+"lang": "ja",
+"text": "彼は有名になりたいそうです。"
+},
+"bc39b8c8ba9648d7": {
+"lang": "ko",
+"text": "그는 유명해지고 싶다고 합니다."
+},
+"6a03ca3754b4e60e": {
+"lang": "ja",
+"text": "ラーメン"
+},
+"abc836fba35e3e7b": {
+"lang": "ko",
+"text": "라면"
+},
+"780122ba42859600": {
+"lang": "ja",
+"text": "高い"
+},
+"5109819a7e8799dd": {
+"lang": "ko",
+"text": "비싸다, 높다"
+},
+"c80fd80dc2c8d8a2": {
+"lang": "ja",
+"text": "この店のラーメンは有名ですが、高いです。"
+},
+"b49f66047210bfaa": {
+"lang": "ko",
+"text": "이 가게 라면은 유명하지만 비쌉니다."
+},
+"e5b5b02f3fd19262": {
+"lang": "ja",
+"text": "気分"
+},
+"28bb0465d3ae20b4": {
+"lang": "ko",
+"text": "기분"
+},
+"a2a8ff99c21a1619": {
+"lang": "ja",
+"text": "いい"
+},
+"97fcea52c29b31c1": {
+"lang": "ko",
+"text": "좋다"
+},
+"d7bd99bd4f60bca8": {
+"lang": "ja",
+"text": "きょうは気分がいいです。"
+},
+"6588e525829eae5b": {
+"lang": "ko",
+"text": "오늘은 기분이 좋습니다."
+},
+"ec5dfc4b02e00c73": {
+"lang": "ja",
+"text": "気分が悪い"
+},
+"e1ae271c034329a8": {
+"lang": "ko",
+"text": "속이 안 좋다, 기분이 나쁘다"
+},
+"17704ac651b72c90": {
+"lang": "ja",
+"text": "少し"
+},
+"fd1575977714362d": {
+"lang": "ko",
+"text": "조금"
+},
+"7595711b3565980b": {
+"lang": "ja",
+"text": "休む"
+},
+"17e2533e66da1ff1": {
+"lang": "ko",
+"text": "쉬다"
+},
+"e16cbaa78d2a8cd4": {
+"lang": "ja",
+"text": "気分が悪いので、少し休みます。"
+},
+"1654c9ed402bccf2": {
+"lang": "ko",
+"text": "몸이 안 좋아서 조금 쉬겠습니다."
+},
+"9158cb819d36e9b6": {
+"lang": "ja",
+"text": "音楽"
+},
+"3b4549253bf5dac9": {
+"lang": "ko",
+"text": "음악"
+},
+"8030fab4cf1fea7b": {
+"lang": "ja",
+"text": "聞く"
+},
+"82c481a2310afcae": {
+"lang": "ko",
+"text": "듣다"
+},
+"09fce9c41641e8c6": {
+"lang": "ja",
+"text": "変わる"
+},
+"97f866b07f92f5ef": {
+"lang": "ko",
+"text": "바뀌다"
+},
+"032feceb99ea4141": {
+"lang": "ja",
+"text": "音楽を聞くと、気分が変わります。"
+},
+"1ee707622c92c6c9": {
+"lang": "ko",
+"text": "음악을 들으면 기분이 바뀝니다."
+},
+"e033095599e0b81b": {
+"lang": "ja",
+"text": "散歩"
+},
+"ab6d02bb3d1dcbe6": {
+"lang": "ko",
+"text": "산책"
+},
+"d7e5907a3e44fdc3": {
+"lang": "ja",
+"text": "旅行の気分で町を散歩しました。"
+},
+"2bb6c347e323baba": {
+"lang": "ko",
+"text": "여행하는 기분으로 동네를 산책했습니다."
+},
+"3e0100a8fbccf060": {
+"lang": "ja",
+"text": "今"
+},
+"bbf94522d10866fd": {
+"lang": "ko",
+"text": "지금"
+},
+"22628c49114f7e6f": {
+"lang": "ja",
+"text": "今は話す気分じゃないです。"
+},
+"f1835caf6f2bdd0b": {
+"lang": "ko",
+"text": "지금은 이야기할 기분이 아닙니다."
+},
+"402d9c7651622e5a": {
+"lang": "ja",
+"text": "計画を立てる"
+},
+"f5d04d3d97282adc": {
+"lang": "ko",
+"text": "계획을 세우다"
+},
+"e5a250ea807ecf14": {
+"lang": "ja",
+"text": "夏休みの計画を立てました。"
+},
+"f5df6db44927223b": {
+"lang": "ko",
+"text": "여름방학 계획을 세웠습니다."
+},
+"c853e79fad98858b": {
+"lang": "ja",
+"text": "仕事"
+},
+"24d17c09e68a4c49": {
+"lang": "ko",
+"text": "일, 업무"
+},
+"98ac869935bb2425": {
+"lang": "ja",
+"text": "どおりに"
+},
+"e4c37ded3b9cb679": {
+"lang": "ko",
+"text": "~대로"
+},
+"ab4232c82c120b08": {
+"lang": "ja",
+"text": "進む"
+},
+"8ed474b11569f3ee": {
+"lang": "ko",
+"text": "나아가다, 진행되다"
+},
+"f9176b1202f5920d": {
+"lang": "ja",
+"text": "仕事は計画どおりに進んでいます。"
+},
+"5a66540cd38c1471": {
+"lang": "ko",
+"text": "일은 계획대로 진행되고 있습니다."
+},
+"d912961c9b80c270": {
+"lang": "ja",
+"text": "来年"
+},
+"de922f96d4b49213": {
+"lang": "ko",
+"text": "내년"
+},
+"479e025a2eee80bd": {
+"lang": "ja",
+"text": "来年、にほんへ行く計画があります。"
+},
+"0d5ae117006db76d": {
+"lang": "ko",
+"text": "내년에 일본에 갈 계획이 있습니다."
+},
+"c6773f9860bf193b": {
+"lang": "ja",
+"text": "雨で計画が変わりました。"
+},
+"84a3026acf2c81f6": {
+"lang": "ko",
+"text": "비 때문에 계획이 바뀌었습니다."
+},
+"8239e7ff21cb516e": {
+"lang": "ja",
+"text": "作る"
+},
+"7ad6c17532134955": {
+"lang": "ko",
+"text": "만들다"
+},
+"a8b1bda5adc5e1f0": {
+"lang": "ja",
+"text": "町に新しい駅を作る計画です。"
+},
+"3f69e805d4a4ed98": {
+"lang": "ko",
+"text": "동네에 새 역을 만들 계획입니다."
+},
+"0acc5c89517f9a99": {
+"lang": "ja",
+"text": "質問"
+},
+"c503f9c3c94dae21": {
+"lang": "ko",
+"text": "질문"
+},
+"7f963a10bc0a223f": {
+"lang": "ja",
+"text": "手"
+},
+"6a80b65842c1e659": {
+"lang": "ko",
+"text": "손"
+},
+"9504b92f97247277": {
+"lang": "ja",
+"text": "あげる"
+},
+"5437883d4128bb8a": {
+"lang": "ko",
+"text": "올리다, 들다"
+},
+"266bffcf03b116e5": {
+"lang": "ja",
+"text": "質問があるひとは手をあげてください。"
+},
+"226635947a2e40bb": {
+"lang": "ko",
+"text": "질문이 있는 사람은 손을 들어 주세요."
+},
+"96acc272ff5c2954": {
+"lang": "ja",
+"text": "先生"
+},
+"f6bcc14430392bd3": {
+"lang": "ko",
+"text": "선생님"
+},
+"c912c6bb9f20de5f": {
+"lang": "ja",
+"text": "質問する"
+},
+"423f244a5a8b8c31": {
+"lang": "ko",
+"text": "질문하다"
+},
+"050dd8d352c81755": {
+"lang": "ja",
+"text": "先生に質問しました。"
+},
+"3e351528d5ca052d": {
+"lang": "ko",
+"text": "선생님께 질문했습니다."
+},
+"014b9914b2d13d5a": {
+"lang": "ja",
+"text": "答えられない"
+},
+"169b0d8f13c83970": {
+"lang": "ko",
+"text": "대답할 수 없다"
+},
+"e73101b3842c6d77": {
+"lang": "ja",
+"text": "その質問には答えられません。"
+},
+"673b93e6eec4754f": {
+"lang": "ko",
+"text": "그 질문에는 대답할 수 없습니다."
+},
+"2c65b54af08425d6": {
+"lang": "ja",
+"text": "なにか"
+},
+"f158c71ee29de652": {
+"lang": "ko",
+"text": "무언가"
+},
+"ed7af50e5593297b": {
+"lang": "ja",
+"text": "なにか質問はありますか。"
+},
+"117bc422dbc7900e": {
+"lang": "ko",
+"text": "뭔가 질문 있습니까?"
+},
+"3bf69a4e4c379e39": {
+"lang": "ja",
+"text": "簡単"
+},
+"8a266ba212052e6e": {
+"lang": "ko",
+"text": "간단함"
+},
+"02270a408662faf9": {
+"lang": "ja",
+"text": "簡単な質問から始めましょう。"
+},
+"3587f151a3b91629": {
+"lang": "ko",
+"text": "간단한 질문부터 시작합시다."
+},
+"3ee3ac2b32ec41ce": {
+"lang": "ja",
+"text": "準備"
+},
+"e0ee0098dc432e41": {
+"lang": "ko",
+"text": "준비"
+},
+"82318703e1247a82": {
+"lang": "ja",
+"text": "終わる"
+},
+"ac851ac501229f75": {
+"lang": "ko",
+"text": "끝나다"
+},
+"e950184aef3394e1": {
+"lang": "ja",
+"text": "旅行の準備はもう終わりましたか。"
+},
+"e2d33e230b7b34d4": {
+"lang": "ko",
+"text": "여행 준비는 벌써 끝났습니까?"
+},
+"9da86a9db6adedc6": {
+"lang": "ja",
+"text": "晩ごはん"
+},
+"1f06aca583af1db2": {
+"lang": "ko",
+"text": "저녁밥"
+},
+"1e125437782f41aa": {
+"lang": "ja",
+"text": "晩ごはんの準備を手伝います。"
+},
+"174d7d334cef6a7a": {
+"lang": "ko",
+"text": "저녁 식사 준비를 돕습니다."
+},
+"c873d13aaf5238e5": {
+"lang": "ja",
+"text": "試験"
+},
+"6c923f4d0d1a586d": {
+"lang": "ko",
+"text": "시험"
+},
+"66db69b2afd69a88": {
+"lang": "ja",
+"text": "忙しい"
+},
+"d13288504190ee86": {
+"lang": "ko",
+"text": "바쁘다"
+},
+"3734f5b87730b89b": {
+"lang": "ja",
+"text": "試験の準備で忙しいです。"
+},
+"682ccc86380f5dfb": {
+"lang": "ko",
+"text": "시험 준비로 바쁩니다."
+},
+"a9633981a71bc7b2": {
+"lang": "ja",
+"text": "資料"
+},
+"423714c88009ef10": {
+"lang": "ko",
+"text": "자료"
+},
+"52902aa5b4bb06d9": {
+"lang": "ja",
+"text": "ておく"
+},
+"065811586ca3020d": {
+"lang": "ko",
+"text": "~해 두다"
+},
+"e33751737c59eef6": {
+"lang": "ja",
+"text": "会議の前に、資料を準備しておきます。"
+},
+"a83cdc6227a1e1f2": {
+"lang": "ko",
+"text": "회의 전에 자료를 준비해 두겠습니다."
+},
+"11720524688b23b3": {
+"lang": "ja",
+"text": "準備ができる"
+},
+"b78fdaa6f5394a41": {
+"lang": "ko",
+"text": "준비가 되다"
+},
+"6d80a96fbc3b2e21": {
+"lang": "ja",
+"text": "出発"
+},
+"f8b61034b86a3130": {
+"lang": "ko",
+"text": "출발"
+},
+"2eff4cdd194945e6": {
+"lang": "ja",
+"text": "準備ができたら、出発しましょう。"
+},
+"f701285b950502bf": {
+"lang": "ko",
+"text": "준비가 되면 출발합시다."
+},
+"f079c0a988e604c3": {
+"lang": "ja",
+"text": "予約"
+},
+"47046a173f664452": {
+"lang": "ko",
+"text": "예약"
+},
+"0ec59ee256042a67": {
+"lang": "ja",
+"text": "レストラン"
+},
+"1bc231ff77dd0d31": {
+"lang": "ko",
+"text": "레스토랑"
+},
+"3715f2ecd91aa29b": {
+"lang": "ja",
+"text": "予約する"
+},
+"b3b61be8308de8da": {
+"lang": "ko",
+"text": "예약하다"
+},
+"6405442fcb693158": {
+"lang": "ja",
+"text": "レストランを予約しました。"
+},
+"a14bfff8c372900a": {
+"lang": "ko",
+"text": "레스토랑을 예약했습니다."
+},
+"449175815bd5d49d": {
+"lang": "ja",
+"text": "ホテル"
+},
+"ca8b13d3559e809e": {
+"lang": "ko",
+"text": "호텔"
+},
+"2cc996521ac48e19": {
+"lang": "ja",
+"text": "変える"
+},
+"c6dec9e0db2181ff": {
+"lang": "ko",
+"text": "바꾸다 (타동사)"
+},
+"477d812540a2d457": {
+"lang": "ja",
+"text": "ホテルの予約を変えたいです。"
+},
+"a74f5fc1b19db9e8": {
+"lang": "ko",
+"text": "호텔 예약을 바꾸고 싶습니다."
+},
+"da9587ac5ccbe5d4": {
+"lang": "ja",
+"text": "病院"
+},
+"3d81d1e2ec6d6981": {
+"lang": "ko",
+"text": "병원"
+},
+"afc22b59ed7a3c92": {
+"lang": "ja",
+"text": "必要"
+},
+"d08b599d2c7664ff": {
+"lang": "ko",
+"text": "필요함"
+},
+"2a83b3cf9c1c15f9": {
+"lang": "ja",
+"text": "この病院は予約が必要です。"
+},
+"abeceedcbdb24f5c": {
+"lang": "ko",
+"text": "이 병원은 예약이 필요합니다."
+},
+"8ddd8004df7bdc27": {
+"lang": "ja",
+"text": "予約できる"
+},
+"fbce8c8f38f488c5": {
+"lang": "ko",
+"text": "예약할 수 있다"
+},
+"e1db1e1982e52c52": {
+"lang": "ja",
+"text": "電話で予約できますか。"
+},
+"b3d584f8a3d0ca6f": {
+"lang": "ko",
+"text": "전화로 예약할 수 있습니까?"
+},
+"2574b3de082a5c56": {
+"lang": "ja",
+"text": "ないで"
+},
+"e9e8ba82d6450af6": {
+"lang": "ko",
+"text": "~하지 않고"
+},
+"29486a6bb3659817": {
+"lang": "ja",
+"text": "はいる"
+},
+"728260e2b5567eaa": {
+"lang": "ko",
+"text": "들어가다"
+},
+"c7b201537632fc60": {
+"lang": "ja",
+"text": "はいれない"
+},
+"ca000df8e1584a67": {
+"lang": "ko",
+"text": "들어갈 수 없다"
+},
+"6f60090cec8a6b1b": {
+"lang": "ja",
+"text": "予約しないで行ったら、はいれませんでした。"
+},
+"9113b5483b10b00f": {
+"lang": "ko",
+"text": "예약하지 않고 갔더니 들어갈 수 없었습니다."
+},
+"06a5b025f1c4b90d": {
+"lang": "ja",
+"text": "連絡"
+},
+"afeae1b65f510f4e": {
+"lang": "ko",
+"text": "연락"
+},
+"580114b7de3525bd": {
+"lang": "ja",
+"text": "連絡する"
+},
+"32f8466a1fd91e9b": {
+"lang": "ko",
+"text": "연락하다"
+},
+"248e2f1b73dd1dd3": {
+"lang": "ja",
+"text": "着いたら連絡してください。"
+},
+"e41dbe300b14fae1": {
+"lang": "ko",
+"text": "도착하면 연락해 주세요."
+},
+"5a08d730f7991e2e": {
+"lang": "ja",
+"text": "彼から連絡がありません。"
+},
+"82f917095bbc64a0": {
+"lang": "ko",
+"text": "그에게서 연락이 없습니다."
+},
+"81ccabf041b6fc3b": {
+"lang": "ja",
+"text": "とき"
+},
+"7e1a018c072f2999": {
+"lang": "ko",
+"text": "때"
+},
+"d2e4cb816bba906a": {
+"lang": "ja",
+"text": "必ず"
+},
+"1f1067b341a36f0d": {
+"lang": "ko",
+"text": "반드시"
+},
+"d85fb7860992cd97": {
+"lang": "ja",
+"text": "遅れるときは必ず連絡します。"
+},
+"2635e51d73d3606a": {
+"lang": "ko",
+"text": "늦을 때는 반드시 연락하겠습니다."
+},
+"c7d4a179c2446697": {
+"lang": "ja",
+"text": "連絡先"
+},
+"98cbb246591d59a2": {
+"lang": "ko",
+"text": "연락처"
+},
+"7639625039386522": {
+"lang": "ja",
+"text": "連絡先を教えてください。"
+},
+"2e8bf871a7e18d11": {
+"lang": "ko",
+"text": "연락처를 알려 주세요."
+},
+"518db4c67dac65a7": {
+"lang": "ja",
+"text": "連絡を取る"
+},
+"a33f80fc8bd2cf62": {
+"lang": "ko",
+"text": "연락을 취하다"
+},
+"b7f4cc26a73d9bb3": {
+"lang": "ja",
+"text": "メールで連絡を取りましょう。"
+},
+"caddbc76dccded85": {
+"lang": "ko",
+"text": "메일로 연락을 주고받읍시다."
+},
+"35831472ce333a39": {
+"lang": "ja",
+"text": "急に"
+},
+"c6c58df6f771ee76": {
+"lang": "ko",
+"text": "갑자기"
+},
+"dd887a8976446d94": {
+"lang": "ja",
+"text": "降ってくる"
+},
+"841225a870eb8a63": {
+"lang": "ja",
+"text": "急に雨が降ってきました。"
+},
+"a5ef8eab4a366194": {
+"lang": "ko",
+"text": "갑자기 비가 내리기 시작했습니다."
+},
+"c26a6265b436753b": {
+"lang": "ja",
+"text": "用事"
+},
+"68c0c6062dc37bdd": {
+"lang": "ko",
+"text": "볼일"
+},
+"e193164c3a5410af": {
+"lang": "ja",
+"text": "できる"
+},
+"c1fd36033da67f8b": {
+"lang": "ko",
+"text": "생기다, 할 수 있다"
+},
+"46504ad3c5a9fd3b": {
+"lang": "ja",
+"text": "行けなくなる"
+},
+"25b4fa9cfe5c30d8": {
+"lang": "ko",
+"text": "못 가게 되다"
+},
+"60a42fe28bde0651": {
+"lang": "ja",
+"text": "急に用事ができて、行けなくなりました。"
+},
+"26ec53ca52b481cb": {
+"lang": "ko",
+"text": "갑자기 볼일이 생겨서 못 가게 되었습니다."
+},
+"8d9003b6d65c069d": {
+"lang": "ja",
+"text": "止まる"
+},
+"4976d0efe9c5c2c4": {
+"lang": "ko",
+"text": "멈추다"
+},
+"6338d74847d1dbcc": {
+"lang": "ja",
+"text": "車が急に止まりました。"
+},
+"cd9f8978087fe901": {
+"lang": "ko",
+"text": "차가 갑자기 멈췄습니다."
+},
+"8320a44d9775c48d": {
+"lang": "ja",
+"text": "寒い"
+},
+"b50b039ce4c9be0f": {
+"lang": "ko",
+"text": "춥다"
+},
+"cbe999ed1a653243": {
+"lang": "ja",
+"text": "寒くなる"
+},
+"122da346ede34228": {
+"lang": "ko",
+"text": "추워지다"
+},
+"05ca0d0707a654f4": {
+"lang": "ja",
+"text": "急に寒くなりましたね。"
+},
+"bf5d915866c50690": {
+"lang": "ko",
+"text": "갑자기 추워졌네요."
+},
+"2cd4279280ec96fb": {
+"lang": "ja",
+"text": "同じ"
+},
+"a3ff3fd414b60e51": {
+"lang": "ko",
+"text": "같음"
+},
+"2cffc8d8ddb97398": {
+"lang": "ja",
+"text": "漢字"
+},
+"37de51ea3aaa6f05": {
+"lang": "ko",
+"text": "한자"
+},
+"190739a904a500bf": {
+"lang": "ja",
+"text": "「急に」と「急ぐ」は同じ漢字です。"
+},
+"a18509d165d6a985": {
+"lang": "ko",
+"text": "'急に'와 '急ぐ'는 같은 한자입니다."
+},
+"7601b9177146c7ef": {
+"lang": "ja",
+"text": "特に"
+},
+"27ee49bfb8495dae": {
+"lang": "ko",
+"text": "특히"
+},
+"772f3ce680b9981e": {
+"lang": "ja",
+"text": "にほんりょうり"
+},
+"6b2eb06519caa87c": {
+"lang": "ko",
+"text": "일본 요리"
+},
+"5c1c0ee08cc8f8a2": {
+"lang": "ja",
+"text": "寿司"
+},
+"60d957ea303f53c6": {
+"lang": "ko",
+"text": "초밥"
+},
+"97746325539c6fdc": {
+"lang": "ja",
+"text": "好き"
+},
+"659a59d4f9fe1875": {
+"lang": "ko",
+"text": "좋아함"
+},
+"9a6ee7107861244c": {
+"lang": "ja",
+"text": "にほんりょうりのなかで、特に寿司が好きです。"
+},
+"c89d4be47311657c": {
+"lang": "ko",
+"text": "일본 요리 중에서 특히 초밥을 좋아합니다."
+},
+"1a006b9a2cc2cf03": {
+"lang": "ja",
+"text": "きょうは特に寒いです。"
+},
+"6a5f1f66b11b7d38": {
+"lang": "ko",
+"text": "오늘은 특히 춥습니다."
+},
+"794cb3211579e582": {
+"lang": "ko",
+"text": "특별히 (~없다)"
+},
+"d6698a3d03d7d572": {
+"lang": "ja",
+"text": "特に問題はありません。"
+},
+"967dac04a0d55d23": {
+"lang": "ko",
+"text": "특별히 문제는 없습니다."
+},
+"0b75227684b5594f": {
+"lang": "ja",
+"text": "なにも"
+},
+"285ce30312344a1f": {
+"lang": "ko",
+"text": "아무것도 (~않다)"
+},
+"50db12bd095a0a19": {
+"lang": "ja",
+"text": "週末は特になにもしませんでした。"
+},
+"ddf34c9a629bccea": {
+"lang": "ko",
+"text": "주말에는 특별히 아무것도 하지 않았습니다."
+},
+"78bca76376fdda78": {
+"lang": "ja",
+"text": "子供"
+},
+"454d03d12bf4e1cb": {
+"lang": "ko",
+"text": "아이"
+},
+"e208497af2a44a3f": {
+"lang": "ja",
+"text": "注意"
+},
+"4aac9a84f8d1a75d": {
+"lang": "ko",
+"text": "주의"
+},
+"c463b6294f5d8e6d": {
+"lang": "ja",
+"text": "注意する"
+},
+"3b58b3850dfe1bf3": {
+"lang": "ko",
+"text": "주의하다"
+},
+"35dd4ff7c812fb1e": {
+"lang": "ja",
+"text": "子供には特に注意してください。"
+},
+"a19e8ecc9df64796": {
+"lang": "ko",
+"text": "아이에게는 특히 주의해 주세요."
+},
+"d4f5b864e2e62525": {
+"lang": "ja",
+"text": "やっと"
+},
+"b46d3d24b500cf07": {
+"lang": "ko",
+"text": "겨우, 드디어"
+},
+"930f131ca133ae17": {
+"lang": "ja",
+"text": "宿題"
+},
+"4b9b39494ba2fb9e": {
+"lang": "ko",
+"text": "숙제"
+},
+"986dc183eef1eca6": {
+"lang": "ja",
+"text": "やっと宿題が終わりました。"
+},
+"b40a0729cf514c02": {
+"lang": "ko",
+"text": "겨우 숙제가 끝났습니다."
+},
+"ce0ac6f6925e999d": {
+"lang": "ja",
+"text": "さんじゅっぷん"
+},
+"ee5c7bff9ae95859": {
+"lang": "ko",
+"text": "30분"
+},
+"63d1bbe5def7a7c7": {
+"lang": "ja",
+"text": "待つ"
+},
+"b8d14c907693f2f3": {
+"lang": "ko",
+"text": "기다리다"
+},
+"728b1f50688fb463": {
+"lang": "ja",
+"text": "くる"
+},
+"e8c7277119e25861": {
+"lang": "ko",
+"text": "오다"
+},
+"9b1278c451696bd2": {
+"lang": "ja",
+"text": "きました"
+},
+"cfe46dd8213e2907": {
+"lang": "ko",
+"text": "왔습니다"
+},
+"e1e20ec60ccfd803": {
+"lang": "ja",
+"text": "さんじゅっぷん待って、やっとバスがきました。"
+},
+"ffcfb9295189758a": {
+"lang": "ko",
+"text": "30분 기다려서 겨우 버스가 왔습니다."
+},
+"154f32023062f19e": {
+"lang": "ja",
+"text": "春"
+},
+"1ad5fe54bb8f99d2": {
+"lang": "ko",
+"text": "봄"
+},
+"f402821ae4d5f9ae": {
+"lang": "ja",
+"text": "やっと春になりましたね。"
+},
+"65a524a22c597585": {
+"lang": "ko",
+"text": "드디어 봄이 되었네요."
+},
+"1954f39365b61049": {
+"lang": "ja",
+"text": "なんども"
+},
+"3b0caa8e3ae29aeb": {
+"lang": "ko",
+"text": "몇 번이나"
+},
+"58a2f5f24490f9d3": {
+"lang": "ja",
+"text": "練習"
+},
+"6ee1224e21726fa1": {
+"lang": "ko",
+"text": "연습"
+},
+"06daf78f260c74f7": {
+"lang": "ja",
+"text": "なんども練習して、やっとできました。"
+},
+"d4786402d93e2220": {
+"lang": "ko",
+"text": "몇 번이나 연습해서 겨우 해냈습니다."
+},
+"1c1d2dddec2ec106": {
+"lang": "ja",
+"text": "長い"
+},
+"7a3410b61d33afc3": {
+"lang": "ko",
+"text": "길다"
+},
+"924f83e4c7fdef1a": {
+"lang": "ja",
+"text": "長い会議がやっと終わりました。"
+},
+"d0fa5649f38e79c8": {
+"lang": "ko",
+"text": "긴 회의가 드디어 끝났습니다."
+},
+"3bda409813f3ea01": {
+"lang": "ja",
+"text": "なるべく"
+},
+"800cf3f3e8583dd3": {
+"lang": "ko",
+"text": "되도록, 가능한 한"
+},
+"8df5a561bc4ae9fa": {
+"lang": "ko",
+"text": "되도록"
+},
+"3e5e04816277e97c": {
+"lang": "ja",
+"text": "きてください"
+},
+"5711e4735b7fb983": {
+"lang": "ko",
+"text": "와 주세요"
+},
+"cbadaa144f23e3b2": {
+"lang": "ja",
+"text": "なるべく早くきてください。"
+},
+"d855e291a5f1bf6a": {
+"lang": "ko",
+"text": "되도록 빨리 와 주세요."
+},
+"1a9a9dc125a63c67": {
+"lang": "ja",
+"text": "野菜"
+},
+"d4a99779e29dc91b": {
+"lang": "ko",
+"text": "야채"
+},
+"78376f4f176daa60": {
+"lang": "ja",
+"text": "野菜をなるべくたくさん食べましょう。"
+},
+"583f5a0bdecff023": {
+"lang": "ko",
+"text": "야채를 되도록 많이 먹읍시다."
+},
+"8dc6d840745db0a3": {
+"lang": "ja",
+"text": "ようにする"
+},
+"af9a10c9e1c4cd96": {
+"lang": "ko",
+"text": "~하도록 하다"
+},
+"bc5623dec0d0bdbc": {
+"lang": "ja",
+"text": "なるべく電車で行くようにしています。"
+},
+"a5fc4c2bb89c6741": {
+"lang": "ko",
+"text": "되도록 전철로 가려고 하고 있습니다."
+},
+"83b821399f8192a9": {
+"lang": "ja",
+"text": "静か"
+},
+"a25b18a0d168a94c": {
+"lang": "ko",
+"text": "조용함"
+},
+"8af85eb159882d59": {
+"lang": "ja",
+"text": "静かにする"
+},
+"11d8997e5f06f62a": {
+"lang": "ko",
+"text": "조용히 하다"
+},
+"67ee9fee1b0bcc6b": {
+"lang": "ja",
+"text": "夜はなるべく静かにしてください。"
+},
+"22483d4353763ecb": {
+"lang": "ko",
+"text": "밤에는 되도록 조용히 해 주세요."
+},
+"11f3f11016673b36": {
+"lang": "ja",
+"text": "少ない"
+},
+"1bf16518b44bda0f": {
+"lang": "ko",
+"text": "적다"
+},
+"ac5e135cf2b0b228": {
+"lang": "ja",
+"text": "少なくする"
+},
+"09a8fcaab9b77217": {
+"lang": "ko",
+"text": "적게 하다, 줄이다"
+},
+"46481a59f7d5775d": {
+"lang": "ja",
+"text": "荷物はなるべく少なくしたいです。"
+},
+"c14dff3dc1a76440": {
+"lang": "ko",
+"text": "짐은 되도록 줄이고 싶습니다."
+}
+}

@@ -1,0 +1,15 @@
+{
+  "deck": "n4_sample",
+  "autoMode": false,
+  "jaRepeat": 1,
+  "readKoTranslation": false,
+  "pauseMs": 1500,
+  "recallDelayMs": 0,
+  "showHangul": true,
+  "showKo": true,
+  "textScale": 1.0,
+  "swipeInvert": false,
+  "showKeyDebug": true,
+  "ttsRateJa": 0.9,
+  "ttsRateKo": 1.0
+}
