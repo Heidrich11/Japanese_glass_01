@@ -12,12 +12,14 @@ def f(frac, bold=False): return ImageFont.truetype(BOLD if bold else FONT, int(W
 
 def wrap(d, text, font, width):
     lines = []
+    import re
     for para in text.split('\n'):
         cur = ''
-        for ch in para:
-            if d.textlength(cur + ch, font=font) > width and cur:
-                lines.append(cur); cur = ch
-            else: cur += ch
+        for unit in re.findall(r'(?:.\u2060)+.|.', para):   # word joiner 묶음은 한 덩어리
+            u = unit.replace('\u2060', '')
+            if d.textlength(cur + u, font=font) > width and cur:
+                lines.append(cur); cur = u
+            else: cur += u
         lines.append(cur)
     return lines
 

@@ -76,7 +76,7 @@ data class Deck(val id: String, val title: String, val level: String, val words:
 
 /** /sdcard/Android/data/com.will.jlptglass/files/config.json 으로 덮어쓸 수 있는 설정 */
 data class Config(
-    val deck: String = "n4_sample",
+    val deck: String = "n4",
     val autoMode: Boolean = false,        // true: 오디오가 끝나면 자동으로 다음 (라디오 모드)
     val jaRepeat: Int = 1,                // 일본어 문장 반복 횟수
     val readKoTranslation: Boolean = false, // 문장 뒤에 한국어 번역도 읽기

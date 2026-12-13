@@ -1,6 +1,6 @@
 """content_src/*.txt (markup) → deck JSON + 오디오 manifest
 
-사용법:  python tools/build_content.py content_src/n4_sample.txt out/decks/n4_sample.json
+사용법:  python tools/build_content.py content_src/n4_sample.txt,content_src/n4_part01.txt out/decks/n4.json N4 "JLPT N4"
 """
 import sys, re, json, hashlib, os
 sys.path.insert(0, os.path.dirname(__file__))
@@ -82,7 +82,8 @@ def tts_text(toks):
 
 def render(markup):
     toks = tokens(markup)
-    disp = ''.join(f'{s}({r})' if (r and not p) else s for s, r, p in toks)
+    WJ = '\u2060'  # word joiner: 한자(읽기) 묶음 안에서 줄바꿈 금지
+    disp = ''.join(WJ.join(f'{s}({r})') if (r and not p) else s for s, r, p in toks)
     plain = ''.join(s for s, r, p in toks)
     tts = tts_text(toks)
     kana = ''.join((r if (r and not p) else s) for s, r, p in toks)   # 표기용 읽기 (は 그대로)
@@ -102,9 +103,14 @@ def render(markup):
     return dict(disp=disp, plain=plain, tts=tts, kana=kata2hira(kana).replace('_', ''), hangul=to_hangul(spaced))
 
 
-def parse(path):
+def parse(paths):
+    """paths: 파일 하나 또는 쉼표로 구분한 여러 파일 (순서대로 이어 붙임)"""
+    lines = []
+    for path in str(paths).split(','):
+        lines += [(path, i, l) for i, l in enumerate(open(path.strip(), encoding='utf-8'), 1)]
     words, cur, sent = [], None, None
-    for ln_no, raw in enumerate(open(path, encoding='utf-8'), 1):
+    seen = set()
+    for path, ln_no, raw in lines:
         line = raw.rstrip('\n')
         if not line.strip() or line.startswith('##') or (line.startswith('#') and not line.startswith('# ')):
             continue
@@ -113,7 +119,12 @@ def parse(path):
             if len(parts) < 2:
                 continue  # 설명 주석
             cur = dict(markup=parts[0], ko=parts[1], pos=parts[2] if len(parts) > 2 else '', sentences=[])
-            words.append(cur); sent = None
+            if parts[0] in seen:
+                print(f'중복 단어 건너뜀: {parts[0]} ({path}:{ln_no})')
+                cur = dict(markup='', ko='', pos='', sentences=[])  # 버림용
+            else:
+                seen.add(parts[0]); words.append(cur)
+            sent = None
         elif line.startswith('S:'):
             sent = dict(markup=line[2:].strip(), ko='', notes=[]); cur['sentences'].append(sent)
         elif line.startswith('K:'):
