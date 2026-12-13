@@ -1,0 +1,843 @@
+level,word,reading,markup,meaning_ko,meaning_en,kichul,source
+N5,会う,あう,会[あ]う,만나다,"to meet, to see",1,open-jlpt+기출
+N5,青い,あおい,青[あお]い,파랗다,blue,1,open-jlpt+기출
+N5,赤い,あかい,赤[あか]い,"빨갛다, 붉다",red,1,open-jlpt+기출
+N5,明るい,あかるい,明[あか]るい,밝다,bright (in reference to personality or weather); cheerful,1,open-jlpt+기출
+N5,秋,あき,秋[あき],가을,fall (season),1,open-jlpt+기출
+N5,開ける,あける,開[あ]ける,(문을) 열다,to open (v.t.),1,open-jlpt+기출
+N5,上げる,あげる,上[あ]げる,"올리다, 주다","to raise, to lift",1,open-jlpt+기출
+N5,朝,あさ,朝[あさ],아침,morning,1,open-jlpt+기출
+N5,暖かい,あたたかい,暖[あたた]かい,따뜻하다 (기온),warm,1,open-jlpt+기출
+N5,頭,あたま,頭[あたま],머리,head,1,open-jlpt+기출
+N5,新しい,あたらしい,新[あたら]しい,새롭다,new,1,open-jlpt+기출
+N5,暑い,あつい,暑[あつ]い,덥다,"hot (in reference to weather), warm",1,open-jlpt+기출
+N5,厚い,あつい,厚[あつ]い,두껍다,"kind, warm(hearted), thick, deep",1,open-jlpt+기출
+N5,後,あと,後[あと],"뒤, 나중",afterwards (later); in the future; the rest; since then,1,open-jlpt+기출
+N5,兄,あに,兄[あに],형,(my) older brother (humble),1,open-jlpt+기출
+N5,姉,あね,姉[あね],"언니, 누나",(my) older sister (humble),1,open-jlpt+기출
+N5,アパート,アパート,アパート,아파트,apartment (abbr.),1,open-jlpt+기출
+N5,雨,あめ,雨[あめ],비,rain,1,open-jlpt+기출
+N5,洗う,あらう,洗[あら]う,씻다,to wash,1,open-jlpt+기출
+N5,歩く,あるく,歩[ある]く,걷다,to walk,1,open-jlpt+기출
+N5,言う,いう,言[い]う,말하다,to say,1,open-jlpt+기출
+N5,行く,いく; ゆく,行[いく; ゆ]く,가다,to go,1,open-jlpt+기출
+N5,いくら,いくら,いくら,얼마(값),"how much, how many",1,open-jlpt+기출
+N5,池,いけ,池[いけ],연못,pond,1,open-jlpt+기출
+N5,医者,いしゃ,医者[いしゃ],의사,doctor; physician,1,open-jlpt+기출
+N5,痛い,いたい,痛[いた]い,아프다,hurt; painful; sore,1,open-jlpt+기출
+N5,犬,いぬ,犬[いぬ],개,dog,1,open-jlpt+기출
+N5,妹,いもうと,妹[いもうと],여동생,younger sister (humble),1,open-jlpt+기출
+N5,色,いろ,色[いろ],색,color,1,open-jlpt+기출
+N5,上,うえ,上[うえ],위,"above (up, top, etc.), over, on top of",1,open-jlpt+기출
+N5,歌,うた,歌[うた],노래,a song,1,open-jlpt+기출
+N5,生まれる,うまれる,生[う]まれる,태어나다,to be born,1,open-jlpt+기출
+N5,海,うみ,海[うみ],바다,"sea, beach",1,open-jlpt+기출
+N5,売る,うる,売[う]る,팔다,to sell (v.t.),1,open-jlpt+기출
+N5,英語,えいご,英語[えいご],영어,English (language),1,open-jlpt+기출
+N5,駅,えき,駅[えき],역,station,1,open-jlpt+기출
+N5,エレベーター,エレベーター,エレベーター,엘리베이터,elevator,1,open-jlpt+기출
+N5,多い,おおい,多[おお]い,많다,many; there are a lot,1,open-jlpt+기출
+N5,大きい,おおきい,大[おお]きい,크다,"big, large",1,open-jlpt+기출
+N5,お金,おかね,お金[かね],돈,money,1,open-jlpt+기출
+N5,起きる,おきる,起[お]きる,일어나다,"to get up (e.g., from sleeping); to happen",1,open-jlpt+기출
+N5,奥さん,おくさん,奥[おく]さん,(남의) 부인,(someone else's) wife (hon.),1,open-jlpt+기출
+N5,教える,おしえる,教[おし]える,가르치다,"to teach, to inform, to instruct",1,open-jlpt+기출
+N5,押す,おす,押[お]す,누르다,"to push, to press, to stamp (e.g., a passport)",1,open-jlpt+기출
+N5,遅い,おそい,遅[おそ]い,"느리다, 늦다",slow; (to be) late,1,open-jlpt+기출
+N5,弟,おとうと,弟[おとうと],남동생,younger brother,1,open-jlpt+기출
+N5,男,おとこ,男[おとこ],남자,"man, male",1,open-jlpt+기출
+N5,男の子,おとこのこ,男[おとこ]の子[こ],남자아이,boy,1,open-jlpt+기출
+N5,おととし,おととし,おととし,재작년,year before last,1,open-jlpt+기출
+N5,同じ,おなじ,同[おな]じ,"같음, 동일함","same, identical",1,open-jlpt+기출
+N5,お姉さん,おねえさん,お姉[ねえ]さん,"누나, 누님",older sister (formal),1,open-jlpt+기출
+N5,覚える,おぼえる,覚[おぼ]える,"기억하다, 외우다","to learn, to commit to memory, to remember, to memorize",1,open-jlpt+기출
+N5,重い,おもい,重[おも]い,무겁다,heavy; serious,1,open-jlpt+기출
+N5,降りる,おりる,降[お]りる,내리다,to get off,1,open-jlpt+기출
+N5,音楽,おんがく,音楽[おんがく],음악,Music,1,open-jlpt+기출
+N5,女の子,おんなのこ,女[おんな]の子[こ],여자아이,girl,1,open-jlpt+기출
+N5,会社,かいしゃ,会社[かいしゃ],회사,"company, corporation",1,open-jlpt+기출
+N5,買う,かう,買[か]う,사다,to buy,1,open-jlpt+기출
+N5,返す,かえす,返[かえ]す,돌려주다,to return something,1,open-jlpt+기출
+N5,帰る,かえる,帰[かえ]る,돌아가(오)다,"to go back, to go home, to return",1,open-jlpt+기출
+N5,かかる,かかる,かかる,"(시간·비용이)들다,걸리다","it takes (amount of time, money) (v.i.)",1,open-jlpt+기출
+N5,書く,かく,書[か]く,"쓰다, 적다",to write,1,open-jlpt+기출
+N5,掛ける,かける,掛[か]ける,걸다,"to put on (e.g., glasses); to hang (e.g., on a wall)",1,open-jlpt+기출
+N5,かける,かける,かける,(안경을) 쓰다,"to dial/call (e.g., phone); to sit down",1,open-jlpt+기출
+N5,貸す,かす,貸[か]す,빌려주다,to lend,1,open-jlpt+기출
+N5,風,かぜ,風[かぜ],바람,"wind, breeze",1,open-jlpt+기출
+N5,家族,かぞく,家族[かぞく],가족,"family, members of a family",1,open-jlpt+기출
+N5,学校,がっこう,学校[がっこう],학교,a school,1,open-jlpt+기출
+N5,花瓶,かびん,花瓶[かびん],꽃병,(flower) vase,1,open-jlpt+기출
+N5,かぶる,かぶる,かぶる,(모자를) 쓰다,"to wear, to put on (e.g., a hat on the head)",1,open-jlpt+기출
+N5,辛い,からい,辛[から]い,맵다,hot and spicy; salty,1,open-jlpt+기출
+N5,体,からだ,体[からだ],몸,body; health,1,open-jlpt+기출
+N5,借りる,かりる,借[か]りる,빌리다,"to borrow, to owe",1,open-jlpt+기출
+N5,木,き,木[き],나무,"tree, wood, timber",1,open-jlpt+기출
+N5,聞く,きく,聞[き]く,듣다,"to hear, to listen, to ask",1,open-jlpt+기출
+N5,北,きた,北[きた],북(쪽),north,1,open-jlpt+기출
+N5,汚い,きたない,汚[きたな]い,더럽다,"dirty, unclean, filthy",1,open-jlpt+기출
+N5,切符,きっぷ,切符[きっぷ],표,a ticket,1,open-jlpt+기출
+N5,牛肉,ぎゅうにく,牛肉[ぎゅうにく],쇠고기,beef,1,open-jlpt+기출
+N5,教室,きょうしつ,教室[きょうしつ],교실,classroom,1,open-jlpt+기출
+N5,兄弟,きょうだい,兄弟[きょうだい],형제,"siblings (humble), brothers and sisters",1,open-jlpt+기출
+N5,去年,きょねん,去年[きょねん],작년,last year,1,open-jlpt+기출
+N5,着る,きる,着[き]る,(옷을) 입다,to put on (clothes above your waist); to wear,1,open-jlpt+기출
+N5,綺麗,きれい,綺麗[きれい],"예쁘다, 깨끗하다","pretty, clean, tidy",1,open-jlpt+기출
+N5,銀行,ぎんこう,銀行[ぎんこう],은행,bank,1,open-jlpt+기출
+N5,国,くに,国[くに],나라,country; place of origin,1,open-jlpt+기출
+N5,曇り,くもり,曇[くも]り,흐림,"cloudiness, cloudy weather",1,open-jlpt+기출
+N5,暗い,くらい,暗[くら]い,어둡다,"dark, gloomy",1,open-jlpt+기출
+N5,来る,くる,来[く]る,오다,to come,1,open-jlpt+기출
+N5,車,くるま,車[くるま],자동차,"car, vehicle",1,open-jlpt+기출
+N5,黒い,くろい,黒[くろ]い,검다,black; dark,1,open-jlpt+기출
+N5,消す,けす,消[け]す,"끄다, 지우다","to erase, to delete, to turn off power",1,open-jlpt+기출
+N5,元気,げんき,元気[げんき],건강함,"health(y), energetic",1,open-jlpt+기출
+N5,公園,こうえん,公園[こうえん],공원,a park,1,open-jlpt+기출
+N5,交番,こうばん,交番[こうばん],파출소,police box,1,open-jlpt+기출
+N5,声,こえ,声[こえ],목소리,voice,1,open-jlpt+기출
+N5,午後,ごご,午後[ごご],오후,"afternoon, P.M.",1,open-jlpt+기출
+N5,午前,ごぜん,午前[ごぜん],오전,"morning, A.M.",1,open-jlpt+기출
+N5,答える,こたえる,答[こた]える,대답하다,"to answer, to reply",1,open-jlpt+기출
+N5,こちら,こちら,こちら,"이쪽, 이 분, 이 사람",this person (polite); this way (polite),1,open-jlpt+기출
+N5,困る,こまる,困[こま]る,곤란하다,"to be bothered, to have difficulty",1,open-jlpt+기출
+N5,今月,こんげつ,今月[こんげつ],이번 달,this month,1,open-jlpt+기출
+N5,今週,こんしゅう,今週[こんしゅう],이번 주,this week,1,open-jlpt+기출
+N5,魚,さかな,魚[さかな],"생선, 물고기",fish,1,open-jlpt+기출
+N5,雑誌,ざっし,雑誌[ざっし],잡지,"magazine, journal",1,open-jlpt+기출
+N5,寒い,さむい,寒[さむ]い,춥다,cold (in reference to weather),1,open-jlpt+기출
+N5,塩,しお,塩[しお],소금,salt,1,open-jlpt+기출
+N5,時間,じかん,時間[じかん],시간,time,1,open-jlpt+기출
+N5,仕事,しごと,仕事[しごと],"일, 업무","work, job, occupation, employment",1,open-jlpt+기출
+N5,下,した,下[した],"아래, 밑","under, below, beneath",1,open-jlpt+기출
+N5,質問,しつもん,質問[しつもん],질문,"question, inquiry",1,open-jlpt+기출
+N5,自転車,じてんしゃ,自転車[じてんしゃ],자전거,bicycle,1,open-jlpt+기출
+N5,死ぬ,しぬ,死[し]ぬ,죽다,to die,1,open-jlpt+기출
+N5,自分,じぶん,自分[じぶん],"자기, 자신","myself, oneself",1,open-jlpt+기출
+N5,閉める,しめる,閉[し]める,닫다 (타동사),"to close, to shut",1,open-jlpt+기출
+N5,～中,～じゅう,～中[じゅう],"안, 속","during, while",1,open-jlpt+기출
+N5,授業,じゅぎょう,授業[じゅぎょう],수업,a class (of school),1,open-jlpt+기출
+N5,食堂,しょくどう,食堂[しょくどう],식당,"cafeteria, dining hall",1,open-jlpt+기출
+N5,知る,しる,知[し]る,알다,"to know, to understand",1,open-jlpt+기출
+N5,白い,しろい,白[しろ]い,"희다, 하얗다",white,1,open-jlpt+기출
+N5,～人,～じん,～人[じん],사람,counter for people,1,open-jlpt+기출
+N5,スカート,スカート,スカート,"스커트, 치마",skirt,1,open-jlpt+기출
+N5,すぐに,すぐに,すぐに,"곧, 바로","immediately, soon",1,open-jlpt+기출
+N5,涼しい,すずしい,涼[すず]しい,시원하다,"cool, refreshing (in reference to weather)",1,open-jlpt+기출
+N5,ストーブ,ストーブ,ストーブ,"스토브, 난로",heater (lit: stove),1,open-jlpt+기출
+N5,住む,すむ,住[す]む,"살다, 주거하다","to reside, to live in",1,open-jlpt+기출
+N5,セーター,セーター,セーター,스웨터,sweater,1,open-jlpt+기출
+N5,先週,せんしゅう,先週[せんしゅう],지난주,last week,1,open-jlpt+기출
+N5,先生,せんせい,先生[せんせい],선생님,"teacher, professor; master; doctor",1,open-jlpt+기출
+N5,洗濯,せんたく,洗濯[せんたく],세탁,"washing, laundry",1,open-jlpt+기출
+N5,全部,ぜんぶ,全部[ぜんぶ],전부,"all, entire, whole",1,open-jlpt+기출
+N5,外,そと,外[そと],밖,"outside, exterior",1,open-jlpt+기출
+N5,そば,そば,そば,"옆, 곁","near, close, beside; Japanese traditional buckwheat noodle",1,open-jlpt+기출
+N5,空,そら,空[そら],하늘,sky,1,open-jlpt+기출
+N5,それから,それから,それから,그 다음에 (접속사),"and then, after that",1,open-jlpt+기출
+N5,それでは,それでは,それでは,그럼,"in that situation, well then...",1,open-jlpt+기출
+N5,大学,だいがく,大学[だいがく],대학,college; university,1,open-jlpt+기출
+N5,台所,だいどころ,台所[だいどころ],부엌,kitchen,1,open-jlpt+기출
+N5,高い,たかい,高[たか]い,"비싸다, 높다, (키가) 크다","tall, high; expensive",1,open-jlpt+기출
+N5,出す,だす,出[だ]す,"내다, 제출하다",to take (something) out; to hand in (something),1,open-jlpt+기출
+N5,建物,たてもの,建物[たてもの],건물,building,1,open-jlpt+기출
+N5,楽しい,たのしい,楽[たの]しい,즐겁다,"enjoyable, fun",1,open-jlpt+기출
+N5,食べる,たべる,食[た]べる,먹다,to eat,1,open-jlpt+기출
+N5,段々,だんだん,段々[だんだん],점점,"gradually, by degrees",1,open-jlpt+기출
+N5,小さい,ちいさい,小[ちい]さい,(크기가) 작다,"small, little",1,open-jlpt+기출
+N5,違う,ちがう,違[ちが]う,"다르다, 틀리다",to be different; to differ; wrong,1,open-jlpt+기출
+N5,地下鉄,ちかてつ,地下鉄[ちかてつ],지하철,"underground train, subway",1,open-jlpt+기출
+N5,地図,ちず,地図[ちず],지도,a map,1,open-jlpt+기출
+N5,父,ちち,父[ちち],"아빠, 아버지",(my) father,1,open-jlpt+기출
+N5,茶色,ちゃいろ,茶色[ちゃいろ],갈색,brown,1,open-jlpt+기출
+N5,使う,つかう,使[つか]う,사용하다,to use,1,open-jlpt+기출
+N5,疲れる,つかれる,疲[つか]れる,피로하다,to get (become) tired; to become fatigued,1,open-jlpt+기출
+N5,着く,つく,着[つ]く,도착하다,"to arrive at, to reach",1,open-jlpt+기출
+N5,作る,つくる,作[つく]る,만들다,"to make, to create",1,open-jlpt+기출
+N5,勤める,つとめる,勤[つと]める,근무하다,to work (for),1,open-jlpt+기출
+N5,強い,つよい,強[つよ]い,"강하다, 세다","strong, powerful",1,open-jlpt+기출
+N5,手,て,手[て],손,hand,1,open-jlpt+기출
+N5,手紙,てがみ,手紙[てがみ],편지,letter,1,open-jlpt+기출
+N5,デパート,デパート,デパート,백화점,(abbr.) department store,1,open-jlpt+기출
+N5,でも,でも,でも,"하지만, 그렇지만","but, however",1,open-jlpt+기출
+N5,出る,でる,出[で]る,나가(오)다,"to appear, to leave",1,open-jlpt+기출
+N5,天気,てんき,天気[てんき],날씨,weather,1,open-jlpt+기출
+N5,電気,でんき,電気[でんき],전기,"electricity, (electric) light",1,open-jlpt+기출
+N5,電車,でんしゃ,電車[でんしゃ],전철,electric train,1,open-jlpt+기출
+N5,電話,でんわ,電話[でんわ],전화,a telephone,1,open-jlpt+기출
+N5,どうぞ,どうぞ,どうぞ,、,"please, kindly, by all means",1,open-jlpt+기출
+N5,十日,とおか,十日[とおか],일,ten days; tenth day of the month,1,open-jlpt+기출
+N5,時計,とけい,時計[とけい],시계,a watch; a clock,1,open-jlpt+기출
+N5,図書館,としょかん,図書館[としょかん],도서관,library,1,open-jlpt+기출
+N5,どちら,どちら,どちら,"어느 쪽, 어느 분",which (one) (way); where (polite),1,open-jlpt+기출
+N5,とても,とても,とても,매우 (부사),"very (much), greatly, exceedingly",1,open-jlpt+기출
+N5,隣,となり,隣[となり],"옆, 이웃","next to, next door to",1,open-jlpt+기출
+N5,飛ぶ,とぶ,飛[と]ぶ,날다,"to fly, to hop",1,open-jlpt+기출
+N5,止まる,とまる,止[と]まる,멈추다,to come to a halt,1,open-jlpt+기출
+N5,鳥,とり,鳥[とり],새,"chicken (lit., bird)",1,open-jlpt+기출
+N5,どれ,どれ,どれ,어느 것 (대명사),which one,1,open-jlpt+기출
+N5,ナイフ,ナイフ,ナイフ,"나이프, 칼",knife,1,open-jlpt+기출
+N5,長い,ながい,長[なが]い,길다,"long, lengthy",1,open-jlpt+기출
+N5,無くす,なくす,無[な]くす,"잃다, 없애다",to lose something,1,open-jlpt+기출
+N5,夏,なつ,夏[なつ],여름,summer,1,open-jlpt+기출
+N5,名前,なまえ,名前[なまえ],이름,name,1,open-jlpt+기출
+N5,習う,ならう,習[なら]う,"익히다, 배우다",to learn,1,open-jlpt+기출
+N5,西,にし,西[にし],서(쪽),west,1,open-jlpt+기출
+N5,荷物,にもつ,荷物[にもつ],짐,luggage; baggage,1,open-jlpt+기출
+N5,登る,のぼる,登[のぼ]る,오르다,to climb,1,open-jlpt+기출
+N5,飲む,のむ,飲[の]む,"마시다, 삼키다",to drink,1,open-jlpt+기출
+N5,歯,は,歯[は],"이, 치아",tooth,1,open-jlpt+기출
+N5,パーティー,パーティー,パーティー,파티,a party,1,open-jlpt+기출
+N5,入る,はいる,入[はい]る,들어가(오)다,"to enter, to contain, to hold",1,open-jlpt+기출
+N5,葉書,はがき,葉書[はがき],엽서,postcard,1,open-jlpt+기출
+N5,はく,はく,はく,(바지를) 입다,to put on (items below your waist),1,open-jlpt+기출
+N5,橋,はし,橋[はし],다리,bridge,1,open-jlpt+기출
+N5,始まる,はじまる,始[はじ]まる,시작되다,(something) begins,1,open-jlpt+기출
+N5,走る,はしる,走[はし]る,달리다,to run,1,open-jlpt+기출
+N5,働く,はたらく,働[はたら]く,일하다,to work,1,open-jlpt+기출
+N5,花,はな,花[はな],꽃,flower,1,open-jlpt+기출
+N5,母,はは,母[はは],엄마,(my) mother,1,open-jlpt+기출
+N5,早い,はやい,早[はや]い,"이르다, 빠르다",early,1,open-jlpt+기출
+N5,速い,はやい,速[はや]い,빠르다,"fast, quick",1,open-jlpt+기출
+N5,春,はる,春[はる],봄,spring,1,open-jlpt+기출
+N5,貼る,はる,貼[は]る,붙이다,to post; to paste; to attach,1,open-jlpt+기출
+N5,半分,はんぶん,半分[はんぶん],"반, 절반",half,1,open-jlpt+기출
+N5,東,ひがし,東[ひがし],동쪽,east,1,open-jlpt+기출
+N5,引く,ひく,引[ひ]く,"당기다, 끌다","to pull, to draw; subtract",1,open-jlpt+기출
+N5,弾く,ひく,弾[ひ]く,치다 (악기),to play (a string instrument or piano),1,open-jlpt+기출
+N5,左,ひだり,左[ひだり],왼쪽,left hand side,1,open-jlpt+기출
+N5,病院,びょういん,病院[びょういん],병원,hospital,1,open-jlpt+기출
+N5,広い,ひろい,広[ひろ]い,넓다,spacious; wide; broad,1,open-jlpt+기출
+N5,プール,プール,プール,"풀, 수영장",swimming pool,1,open-jlpt+기출
+N5,服,ふく,服[ふく],옷,clothes,1,open-jlpt+기출
+N5,古い,ふるい,古[ふる]い,"오래되다, 낡다","old (in reference to objects, not people), aged, ancient",1,open-jlpt+기출
+N5,文章,ぶんしょう,文章[ぶんしょう],문장,"sentence, text",1,open-jlpt+기출
+N5,ページ,ページ,ページ,"페이지, 쪽",a page,1,open-jlpt+기출
+N5,勉強,べんきょう (する),勉強[べんきょう (する)],공부,study,1,open-jlpt+기출
+N5,細い,ほそい,細[ほそ]い,가늘다,"thin, slender, fine",1,open-jlpt+기출
+N5,本,ほん,本[ほん],책,book,1,open-jlpt+기출
+N5,本当,ほんとう,本当[ほんとう],사실,"real, true",1,open-jlpt+기출
+N5,毎朝,まいあさ,毎朝[まいあさ],매일 아침,every morning,1,open-jlpt+기출
+N5,毎日,まいにち,毎日[まいにち],매일,every day,1,open-jlpt+기출
+N5,前,まえ,前[まえ],앞 한자 표기,"before, in front",1,open-jlpt+기출
+N5,また,また,また,또,and; furthermore,1,open-jlpt+기출
+N5,町,まち,町[まち],"도회, 거리, 번화가 한자 표기",town; city,1,open-jlpt+기출
+N5,待つ,まつ,待[ま]つ,기다리다,to wait,1,open-jlpt+기출
+N5,まっすぐ,まっすぐ,まっすぐ,"똑바로, 곧장","straight (ahead), direct",1,open-jlpt+기출
+N5,窓,まど,窓[まど],창문,window,1,open-jlpt+기출
+N5,右,みぎ,右[みぎ],오른쪽,right hand side,1,open-jlpt+기출
+N5,短い,みじかい,短[みじか]い,짧다,short (length),1,open-jlpt+기출
+N5,水,みず,水[みず],물,water,1,open-jlpt+기출
+N5,店,みせ,店[みせ],가게,"store, shop",1,open-jlpt+기출
+N5,見せる,みせる,見[み]せる,"보이다, 보여 주다","to show, to display",1,open-jlpt+기출
+N5,道,みち,道[みち],길,"road, street; way, directions",1,open-jlpt+기출
+N5,緑,みどり,緑[みどり],"초록, 녹색",green,1,open-jlpt+기출
+N5,皆さん,みなさん,皆[みな]さん,여러분 (대명사),"all of you, everyone",1,open-jlpt+기출
+N5,南,みなみ,南[みなみ],남(쪽),South,1,open-jlpt+기출
+N5,耳,みみ,耳[みみ],귀,ear,1,open-jlpt+기출
+N5,見る,みる,見[み]る,보다,"to see, to look",1,open-jlpt+기출
+N5,六日,むいか,六日[むいか],일,six days; sixth day of month,1,open-jlpt+기출
+N5,持つ,もつ,持[も]つ,"가지다, 들다","to hold, to carry; to possess",1,open-jlpt+기출
+N5,もっと,もっと,もっと,"좀 더, 더",more,1,open-jlpt+기출
+N5,野菜,やさい,野菜[やさい],야채,vegetable,1,open-jlpt+기출
+N5,安い,やすい,安[やす]い,(값이) 싸다,inexpensive; cheap (things),1,open-jlpt+기출
+N5,休む,やすむ,休[やす]む,쉬다,"to rest, to have a break, to get time off",1,open-jlpt+기출
+N5,山,やま,山[やま],산,mountain,1,open-jlpt+기출
+N5,夕方,ゆうがた,夕方[ゆうがた],저녁,"late afternoon (typically just before dinner time), evening",1,open-jlpt+기출
+N5,夕飯,ゆうはん,夕飯[ゆうはん],저녁 식사,"dinner, supper, evening meal",1,open-jlpt+기출
+N5,郵便局,ゆうびんきょく,郵便局[ゆうびんきょく],우체국,post office,1,open-jlpt+기출
+N5,有名,ゆうめい,有名[ゆうめい],유명함,famous,1,open-jlpt+기출
+N5,ゆっくりと,ゆっくりと,ゆっくりと,천천히,"slowly, at ease",1,open-jlpt+기출
+N5,洋服,ようふく,洋服[ようふく],"양복, 서양식 옷",Western-style clothes,1,open-jlpt+기출
+N5,横,よこ,横[よこ],"옆, 가로",beside; side; width,1,open-jlpt+기출
+N5,呼ぶ,よぶ,呼[よ]ぶ,부르다,to call (one's name); to invite,1,open-jlpt+기출
+N5,読む,よむ,読[よ]む,읽다,to read,1,open-jlpt+기출
+N5,夜,よる,夜[よる],밤,"evening, night",1,open-jlpt+기출
+N5,弱い,よわい,弱[よわ]い,약하다,weak,1,open-jlpt+기출
+N5,来週,らいしゅう,来週[らいしゅう],다음 주,next week,1,open-jlpt+기출
+N5,ラジオ,ラジオ,ラジオ,라디오,radio,1,open-jlpt+기출
+N5,りっぱ,りっぱ,りっぱ,훌륭함,"splendid, fine",1,open-jlpt+기출
+N5,料理,りょうり,料理[りょうり],요리,cooking; cuisine,1,open-jlpt+기출
+N5,旅行,りょこう,旅行[りょこう],여행,"travel, trip",1,open-jlpt+기출
+N5,冷蔵庫,れいぞうこ,冷蔵庫[れいぞうこ],냉장고,refrigerator,1,open-jlpt+기출
+N5,若い,わかい,若[わか]い,젊다,young,1,open-jlpt+기출
+N5,渡す,わたす,渡[わた]す,건네주다,to hand (something) over (v.t.); to get across,1,open-jlpt+기출
+N5,悪い,わるい,悪[わる]い,"나쁘다, 안 좋다","bad, sinful; inferior",1,open-jlpt+기출
+N5,火よう日,かようび,火[か]よう日[び],화요일,,1,기출
+N5,川,かわ,川[かわ],강,,1,기출
+N5,入り口,いりぐち,入[い]り口[ぐち],입구,,1,기출
+N5,金よう日,きんようび,金[きん]よう日[び],금요일,,1,기출
+N5,四月,しがつ,四月[しがつ],월,,1,기출
+N5,七月,しちがつ,七月[しちがつ],월,,1,기출
+N5,七時,しちじ,七時[しちじ],시,,1,기출
+N5,千円,せんえん,千円[せんえん],엔,,1,기출
+N5,友だち,ともだち,友[とも]だち,친구,,1,기출
+N5,土よう日,どようび,土[ど]よう日[び],토요일,,1,기출
+N5,何人,なんにん,何人[なんにん],몇 명,,1,기출
+N5,木よう日,もくようび,木[もく]よう日[び],목요일,,1,기출
+N5,子ども,こども,子[こ]ども,"아이, 어린이",,1,기출
+N5,いちだい,いちだい,いちだい,한 대(자전거),,1,기출
+N5,あし,あし,あし,"발, 다리",,1,기출
+N5,いちど,いちど,いちど,한 번,,1,기출
+N5,あした,あした,あした,내일,,1,기출
+N5,いつつ,いつつ,いつつ,"다섯, 다섯 개",,1,기출
+N5,あそぶ,あそぶ,あそぶ,놀다,,1,기출
+N5,いぬ,いぬ,いぬ,개,,1,기출
+N5,あたたかい,あたたかい,あたたかい,따뜻하다,,1,기출
+N5,いれる,いれる,いれる,넣다,,1,기출
+N5,あたらしい,あたらしい,あたらしい,새롭다,,1,기출
+N5,いろいろ,いろいろ,いろいろ,여러 가지임,,1,기출
+N5,あに,あに,あに,"오빠, 형",,1,기출
+N5,うすい,うすい,うすい,얇다,,1,기출
+N5,うまれる,うまれる,うまれる,태어나다,,1,기출
+N5,あぶない,あぶない,あぶない,위험하다,,1,기출
+N5,えらぶ,えらぶ,えらぶ,"고르다, 선택하다",,1,기출
+N5,あまい,あまい,あまい,달다,,1,기출
+N5,あらう,あらう,あらう,씻다,,1,기출
+N5,おいしい,おいしい,おいしい,맛있다,,1,기출
+N5,あるく,あるく,あるく,걷다,,1,기출
+N5,おおぜい,おおぜい,おおぜい,많이,,1,기출
+N5,おきる,おきる,おきる,일어나다,,1,기출
+N5,いそがしい,いそがしい,いそがしい,바쁘다,,1,기출
+N5,おく,おく,おく,"놓다, 두다",,1,기출
+N5,いたい,いたい,いたい,아프다,,1,기출
+N5,おじさん,おじさん,おじさん,"아저씨, 삼촌",,1,기출
+N5,おす,おす,おす,"누르다, 밀다",,1,기출
+N5,かど,かど,かど,모퉁이,,1,기출
+N5,おとな,おとな,おとな,어른,,1,기출
+N5,おふろにはいるからい,おふろにはいるからい,おふろにはいるからい,맵다,,1,기출
+N5,おぼえる,おぼえる,おぼえる,"기억하다, 암기하다",,1,기출
+N5,きたない,きたない,きたない,"더럽다, 지저분하다",,1,기출
+N5,おもい,おもい,おもい,무겁다,,1,기출
+N5,きって,きって,きって,우표,,1,기출
+N5,おもしろい,おもしろい,おもしろい,재미있다,,1,기출
+N5,きっぷ,きっぷ,きっぷ,"표, 티켓",,1,기출
+N5,およぐ,およぐ,およぐ,헤엄치다,,1,기출
+N5,おりる,おりる,おりる,내리다,,1,기출
+N5,くらい,くらい,くらい,어둡다,,1,기출
+N5,かう,かう,かう,"사다, 구입하다",,1,기출
+N5,かえす,かえす,かえす,되돌려주다,,1,기출
+N5,かぜ,かぜ,かぜ,감기,,1,기출
+N5,かぜをひく,かぜをひく,かぜをひく,감기에 들다,,1,기출
+N5,かぞく,かぞく,かぞく,가족,,1,기출
+N5,けす,けす,けす,(불을) 끄다,,1,기출
+N5,けっこう,けっこう,けっこう,"충분함, 이제 됐음",,1,기출
+N5,しゃしん,しゃしん,しゃしん,사진,,1,기출
+N5,けっこんする,けっこんする,けっこんする,결혼하다,,1,기출
+N5,げんき,げんき,げんき,건강함,,1,기출
+N5,じょうず,じょうず,じょうず,"능숙함, 잘함",,1,기출
+N5,こうえん,こうえん,こうえん,공원,,1,기출
+N5,じょうぶ,じょうぶ,じょうぶ,튼튼함,,1,기출
+N5,こうちゃ,こうちゃ,こうちゃ,홍차,,1,기출
+N5,すう,すう,すう,(담배를) 피우다,,1,기출
+N5,すき,すき,すき,좋아함,,1,기출
+N5,さす,さす,さす,"(우산을) 쓰다, 받다",,1,기출
+N5,さんかい,さんかい,さんかい,"회, 세 번",,1,기출
+N5,さんさつ,さんさつ,さんさつ,세 권(책),,1,기출
+N5,じしょ,じしょ,じしょ,사전,,1,기출
+N5,しずかに,しずかに,しずかに,조용히,,1,기출
+N5,しつもんする,しつもんする,しつもんする,질문하다,,1,기출
+N5,だいじょうぶ,だいじょうぶ,だいじょうぶ,괜찮음,,1,기출
+N5,つめたい,つめたい,つめたい,차갑다,,1,기출
+N5,たいせつ,たいせつ,たいせつ,"중요함, 소중함",,1,기출
+N5,つよい,つよい,つよい,"강하다, 세다",,1,기출
+N5,たいてい,たいてい,たいてい,대체로,,1,기출
+N5,てがみ,てがみ,てがみ,편지,,1,기출
+N5,たいへん,たいへん,たいへん,"힘듦, 큰일임",,1,기출
+N5,たくさん,たくさん,たくさん,많이,,1,기출
+N5,でる,でる,でる,나가(오)다,,1,기출
+N5,たのしい,たのしい,たのしい,즐겁다,,1,기출
+N5,てんき,てんき,てんき,날씨,,1,기출
+N5,たぶん,たぶん,たぶん,아마,,1,기출
+N5,でんわ,でんわ,でんわ,전화,,1,기출
+N5,だんだん,だんだん,だんだん,"점점, 점차",,1,기출
+N5,ちいさい,ちいさい,ちいさい,작다,,1,기출
+N5,ちかい,ちかい,ちかい,가깝다 잘 부탁합니다,,1,기출
+N5,ちがいます,ちがいます,ちがいます,"아닙니다,틀립니다",,1,기출
+N5,とおい,とおい,とおい,멀다,,1,기출
+N5,ちず,ちず,ちず,지도,,1,기출
+N5,ときどき,ときどき,ときどき,때때로,,1,기출
+N5,ちょうど,ちょうど,ちょうど,"정각, 정확히",,1,기출
+N5,つかれる,つかれる,つかれる,"피곤하다, 지치다",,1,기출
+N5,とぶ,とぶ,とぶ,날다,,1,기출
+N5,つく,つく,つく,(전기가) 켜지다,,1,기출
+N5,とまる,とまる,とまる,멈추다,,1,기출
+N5,とる,とる,とる,"집다, 잡다",,1,기출
+N5,はし,はし,はし,"다리, 교량",,1,기출
+N5,ならう,ならう,ならう,"배우다, 익히다",,1,기출
+N5,はじめて,はじめて,はじめて,처음으로,,1,기출
+N5,ならべる,ならべる,ならべる,진열하다,,1,기출
+N5,はたち,はたち,はたち,"세, 스무 살",,1,기출
+N5,なんこ,なんこ,なんこ,몇 개,,1,기출
+N5,はちじゅうえん,はちじゅうえん,はちじゅうえん,엔,,1,기출
+N5,にかい,にかい,にかい,층,,1,기출
+N5,はる,はる,はる,붙이다,,1,기출
+N5,にキロ,にキロ,にキロ,킬로미터,,1,기출
+N5,にさつ,にさつ,にさつ,두 권(잡지),,1,기출
+N5,ひま,ひま,ひま,"틈, 짬, 여가",,1,기출
+N5,にだい,にだい,にだい,두 대(자전거),,1,기출
+N5,にひき,にひき,にひき,두 마리(고양이),,1,기출
+N5,ふく,ふく,ふく,(바람이) 불다,,1,기출
+N5,のぼる,のぼる,のぼる,(산을) 오르다,,1,기출
+N5,ふつか,ふつか,ふつか,"일, 초이틀",,1,기출
+N5,のみもの,のみもの,のみもの,마실 것,,1,기출
+N5,のむ,のむ,のむ,"마시다, 삼키다",,1,기출
+N5,のる,のる,のる,"(차, 비행기를) 타다",,1,기출
+N5,べんり,べんり,べんり,편리함,,1,기출
+N5,ゆっくり,ゆっくり,ゆっくり,천천히,,1,기출
+N5,ぼうし,ぼうし,ぼうし,모자,,1,기출
+N5,ようか,ようか,ようか,"일, 여드레",,1,기출
+N5,ほしい,ほしい,ほしい,가지고 싶다,,1,기출
+N5,ほそい,ほそい,ほそい,가늘다,,1,기출
+N5,ほんや,ほんや,ほんや,"책방, 서점",,1,기출
+N5,りょうり,りょうり,りょうり,요리,,1,기출
+N5,まいしゅう,まいしゅう,まいしゅう,매주,,1,기출
+N5,わかい,わかい,わかい,젊다,,1,기출
+N5,まがる,まがる,まがる,"돌다, (방향을) 틀다",,1,기출
+N5,わすれる,わすれる,わすれる,잊다,,1,기출
+N5,わたす,わたす,わたす,건네다,,1,기출
+N5,わたる,わたる,わたる,건너다,,1,기출
+N5,まど,まど,まど,창문,,1,기출
+N5,みがく,みがく,みがく,(이를) 닦다,,1,기출
+N5,みち,みち,みち,길,,1,기출
+N5,やさい,やさい,やさい,야채,,1,기출
+N5,ゆうべ,ゆうべ,ゆうべ,어젯밤,,1,기출
+N5,ああ,ああ,ああ,,"Ah!, Oh!",0,open-jlpt
+N5,青,あお,青[あお],,blue,0,open-jlpt
+N5,赤,あか,赤[あか],,red,0,open-jlpt
+N5,開く,あく,開[あ]く,,"to open, to become open",0,open-jlpt
+N5,朝御飯,あさごはん,朝御飯[あさごはん],,breakfast,0,open-jlpt
+N5,明後日,あさって,明後日[あさって],,day after tomorrow,0,open-jlpt
+N5,足; 脚,あし,,,foot; leg,0,open-jlpt
+N5,明日,あした,明日[あした],,tomorrow,0,open-jlpt
+N5,あそこ,あそこ,あそこ,,"there, over there, that place",0,open-jlpt
+N5,遊ぶ,あそぶ,遊[あそ]ぶ,,to play; to spend time pleasantly; to hang out,0,open-jlpt
+N5,あちら,あちら,あちら,,this way (polite),0,open-jlpt
+N5,熱い,あつい,熱[あつ]い,,hot (objects),0,open-jlpt
+N5,あっち,あっち,あっち,,over there,0,open-jlpt
+N5,あなた,あなた,あなた,,you,0,open-jlpt
+N5,あの,あの,あの,,"that over there; like that, that way; um...",0,open-jlpt
+N5,浴びる,あびる,浴[あ]びる,,"to bathe, to shower",0,open-jlpt
+N5,危ない,あぶない,危[あぶ]ない,,"dangerous, critical",0,open-jlpt
+N5,甘い,あまい,甘[あま]い,,"generous, sweet",0,open-jlpt
+N5,余り,あまり,余[あま]り,,not very; surplus,0,open-jlpt
+N5,飴,あめ,飴[あめ],,(hard) candy,0,open-jlpt
+N5,在る,ある,在[あ]る,,"to be, to have",0,open-jlpt
+N5,有る,ある,有[あ]る,,"to be, to have",0,open-jlpt
+N5,あれ,あれ,あれ,,that one (over there),0,open-jlpt
+N5,いい; よい,いい; よい,いい; よい,,good,0,open-jlpt
+N5,いいえ,いいえ,いいえ,,"no, not at all",0,open-jlpt
+N5,家,いえ,家[いえ],,"house, home",0,open-jlpt
+N5,いかが,いかが,いかが,,"how, in what way",0,open-jlpt
+N5,いくつ,いくつ,いくつ,,"how many, how old",0,open-jlpt
+N5,椅子,いす,椅子[いす],,chair,0,open-jlpt
+N5,忙しい,いそがしい,忙[いそが]しい,,"busy (people, days)",0,open-jlpt
+N5,一,いち,一[いち],,one,0,open-jlpt
+N5,一日,いちにち,一日[いちにち],,one day (duration),0,open-jlpt
+N5,一番,いちばん,一番[いちばん],,"best (most), first, number one",0,open-jlpt
+N5,いつ,いつ,いつ,,when,0,open-jlpt
+N5,五日,いつか,五日[いつか],,five days; fifth day of the month,0,open-jlpt
+N5,一緒,いっしょ,一緒[いっしょ],,together,0,open-jlpt
+N5,五つ,いつつ,五[いつ]つ,,five things,0,open-jlpt
+N5,いつも,いつも,いつも,,"always, usually, every time, never (with neg. verb)",0,open-jlpt
+N5,今,いま,今[いま],,now,0,open-jlpt
+N5,意味,いみ,意味[いみ],,"meaning, significance",0,open-jlpt
+N5,嫌,いや,嫌[いや],,"disagreeable, detestable, unpleasant",0,open-jlpt
+N5,入口,いりぐち,入口[いりぐち],,entrance,0,open-jlpt
+N5,居る,いる,居[い]る,,"(humble) to be (animate), to exist",0,open-jlpt
+N5,要る,いる,要[い]る,,to need,0,open-jlpt
+N5,入れる,いれる,入[い]れる,,to put in,0,open-jlpt
+N5,色々,いろいろ,色々[いろいろ],,various,0,open-jlpt
+N5,後ろ,うしろ,後[うし]ろ,,"back, behind, rear",0,open-jlpt
+N5,薄い,うすい,薄[うす]い,,"thin, weak",0,open-jlpt
+N5,歌う,うたう,歌[うた]う,,to sing,0,open-jlpt
+N5,うち,うち,うち,,home; house; my place,0,open-jlpt
+N5,うるさい,うるさい,うるさい,,noisy; annoying,0,open-jlpt
+N5,上着,うわぎ,上着[うわぎ],,"coat, jacket",0,open-jlpt
+N5,絵,え,絵[え],,a painting; a picture; a drawing,0,open-jlpt
+N5,映画,えいが,映画[えいが],,"movie, film",0,open-jlpt
+N5,映画館,えいがかん,映画館[えいがかん],,"movie theater, cinema",0,open-jlpt
+N5,ええ,ええ,ええ,,yes,0,open-jlpt
+N5,～円,～えん,～円[えん],,Yen,0,open-jlpt
+N5,鉛筆,えんぴつ,鉛筆[えんぴつ],,pencil,0,open-jlpt
+N5,お～,お～,お～,,honorable ~ (honorific),0,open-jlpt
+N5,美味しい,おいしい,美味[おい]しい,,"delicious, tasty",0,open-jlpt
+N5,大きな,おおきな,大[おお]きな,,big,0,open-jlpt
+N5,大勢,おおぜい,大勢[おおぜい],,great number of people,0,open-jlpt
+N5,お母さん,おかあさん,お母[かあ]さん,,mother (formal),0,open-jlpt
+N5,お菓子,おかし,お菓子[かし],,"confections, sweets, snack",0,open-jlpt
+N5,置く,おく,置[お]く,,to put; to lay; to place,0,open-jlpt
+N5,お酒,おさけ,お酒[さけ],,sake; alcohol,0,open-jlpt
+N5,お皿,おさら,お皿[さら],,"plate, dish",0,open-jlpt
+N5,伯父; 叔父さん,おじさん,,,"uncle, middle-aged man",0,open-jlpt
+N5,おじいさん,おじいさん,おじいさん,,"grandfather, male senior citizen",0,open-jlpt
+N5,お茶,おちゃ,お茶[ちゃ],,(green) tea,0,open-jlpt
+N5,お手洗い,おてあらい,お手洗[てあら]い,,"toilet, restroom, bathroom (lit., a place to wash one's hands)",0,open-jlpt
+N5,お父さん,おとうさん,お父[とう]さん,,father (formal),0,open-jlpt
+N5,一昨日,おととい,一昨日[おととい],,the day before yesterday,0,open-jlpt
+N5,大人,おとな,大人[おとな],,adult,0,open-jlpt
+N5,お腹,おなか,お腹[なか],,stomach,0,open-jlpt
+N5,お兄さん,おにいさん,お兄[にい]さん,,(someone else's) older brother (formal),0,open-jlpt
+N5,伯母さん; 叔母さん,おばさん,,,aunt,0,open-jlpt
+N5,おばあさん,おばあさん,おばあさん,,"grandmother, female senior-citizen",0,open-jlpt
+N5,お風呂,おふろ,お風呂[ふろ],,a bath,0,open-jlpt
+N5,お弁当,おべんとう,お弁当[べんとう],,a boxed lunch,0,open-jlpt
+N5,おまわりさん,おまわりさん,おまわりさん,,policeman (friendly term),0,open-jlpt
+N5,面白い,おもしろい,面白[おもしろ]い,,"interesting, amusing",0,open-jlpt
+N5,泳ぐ,およぐ,泳[およ]ぐ,,to swim,0,open-jlpt
+N5,終る,おわる,終[おわ]る,,"to finish, to close",0,open-jlpt
+N5,女,おんな,女[おんな],,"woman, female",0,open-jlpt
+N5,～回,～かい,～回[かい],,counter for occurrences (~ times),0,open-jlpt
+N5,～階,～かい,～階[かい],,counter for stories (floors) of a building,0,open-jlpt
+N5,外国,がいこく,外国[がいこく],,foreign country; abroad,0,open-jlpt
+N5,外国人,がいこくじん,外国人[がいこくじん],,foreigner,0,open-jlpt
+N5,階段,かいだん,階段[かいだん],,stairs,0,open-jlpt
+N5,買い物,かいもの,買[か]い物[もの],,shopping,0,open-jlpt
+N5,顔,かお,顔[かお],,face (body part),0,open-jlpt
+N5,鍵,かぎ,鍵[かぎ],,a lock; a key,0,open-jlpt
+N5,学生,がくせい,学生[がくせい],,student,0,open-jlpt
+N5,～か月,～かげつ,～か月[げつ],,(number of) months,0,open-jlpt
+N5,傘,かさ,傘[かさ],,"umbrella, parasol",0,open-jlpt
+N5,風邪,かぜ,風邪[かぜ],,"cold, flu",0,open-jlpt
+N5,方,かた,方[かた],,-- honorific form for 人 (ひと) --; way of doing,0,open-jlpt
+N5,片仮名,かたかな,片仮名[かたかな],,katakana,0,open-jlpt
+N5,～月,～がつ,～月[がつ],,month of year,0,open-jlpt
+N5,カップ,カップ,カップ,,cup,0,open-jlpt
+N5,家庭,かてい,家庭[かてい],,home; family,0,open-jlpt
+N5,角,かど,角[かど],,"corner (e.g., desk, pavement)",0,open-jlpt
+N5,かばん,かばん,かばん,,"bag, basket",0,open-jlpt
+N5,紙,かみ,紙[かみ],,paper,0,open-jlpt
+N5,カメラ,カメラ,カメラ,,camera,0,open-jlpt
+N5,火曜日,かようび,火曜日[かようび],,Tuesday,0,open-jlpt
+N5,～がる,～がる,～がる,,feel,0,open-jlpt
+N5,軽い,かるい,軽[かる]い,,"light, non-serious, minor",0,open-jlpt
+N5,カレー,カレー,カレー,,curry (abbr. for curry and rice),0,open-jlpt
+N5,カレンダー,カレンダー,カレンダー,,calendar,0,open-jlpt
+N5,川; 河,かわ,,,river,0,open-jlpt
+N5,～側,～がわ,～側[がわ],,~ side,0,open-jlpt
+N5,可愛い,かわいい,可愛[かわい]い,,"cute, adorable",0,open-jlpt
+N5,漢字,かんじ,漢字[かんじ],,kanji; Chinese character,0,open-jlpt
+N5,黄色,きいろ,黄色[きいろ],,yellow,0,open-jlpt
+N5,黄色い,きいろい,黄色[きいろ]い,,yellow,0,open-jlpt
+N5,消える,きえる,消[き]える,,"to vanish, to disappear",0,open-jlpt
+N5,ギター,ギター,ギター,,guitar,0,open-jlpt
+N5,喫茶店,きっさてん,喫茶店[きっさてん],,café,0,open-jlpt
+N5,切手,きって,切手[きって],,postal (postage) stamps,0,open-jlpt
+N5,昨日,きのう,昨日[きのう],,yesterday,0,open-jlpt
+N5,九,きゅう,九[きゅう],,nine,0,open-jlpt
+N5,牛乳,ぎゅうにゅう,牛乳[ぎゅうにゅう],,milk,0,open-jlpt
+N5,今日,きょう,今日[きょう],,"today, this day",0,open-jlpt
+N5,嫌い,きらい,嫌[きら]い,,dislike,0,open-jlpt
+N5,切る,きる,切[き]る,,to cut; to hang up (a phone),0,open-jlpt
+N5,キロ; キログラム,キロ; キログラム,キロ; キログラム,,(abbr.) kilo (kilogram),0,open-jlpt
+N5,キロ; キロメートル,キロ; キロメートル,キロ; キロメートル,,(abbr.) kilo (kilometer),0,open-jlpt
+N5,金曜日,きんようび,金曜日[きんようび],,Friday,0,open-jlpt
+N5,薬,くすり,薬[くすり],,medicine,0,open-jlpt
+N5,下さい,ください,下[くだ]さい,,(with te-form verb) please do for me,0,open-jlpt
+N5,果物,くだもの,果物[くだもの],,fruit,0,open-jlpt
+N5,口,くち,口[くち],,job opening; mouth,0,open-jlpt
+N5,靴,くつ,靴[くつ],,"shoes, footwear",0,open-jlpt
+N5,靴下,くつした,靴下[くつした],,socks,0,open-jlpt
+N5,曇る,くもる,曇[くも]る,,"to become cloudy, to become dim",0,open-jlpt
+N5,～くらい; ぐらい,～くらい; ぐらい,～くらい; ぐらい,,approximate (quantity),0,open-jlpt
+N5,クラス,クラス,クラス,,a class,0,open-jlpt
+N5,グラム,グラム,グラム,,gram,0,open-jlpt
+N5,黒,くろ,黒[くろ],,black,0,open-jlpt
+N5,警官,けいかん,警官[けいかん],,police officer,0,open-jlpt
+N5,今朝,けさ,今朝[けさ],,this morning,0,open-jlpt
+N5,結構,けっこう,結構[けっこう],,"splendid; enough, tolerably",0,open-jlpt
+N5,結婚,けっこん (する),結婚[けっこん (する)],,marriage (get married),0,open-jlpt
+N5,月曜日,げつようび,月曜日[げつようび],,Monday,0,open-jlpt
+N5,玄関,げんかん,玄関[げんかん],,entrance (to a house or a building),0,open-jlpt
+N5,～個,～こ,～個[こ],,"counter for small items (e.g., fruits, cups)",0,open-jlpt
+N5,五,ご,五[ご],,five,0,open-jlpt
+N5,～語,～ご,～語[ご],,"word, language",0,open-jlpt
+N5,交差点,こうさてん,交差点[こうさてん],,intersection,0,open-jlpt
+N5,紅茶,こうちゃ,紅茶[こうちゃ],,black tea,0,open-jlpt
+N5,コート,コート,コート,,"coat; court (e.g., tennis)",0,open-jlpt
+N5,コーヒー,コーヒー,コーヒー,,coffee,0,open-jlpt
+N5,ここ,ここ,ここ,,"here, this place",0,open-jlpt
+N5,九日,ここのか,九日[ここのか],,nine days; ninth day of the month,0,open-jlpt
+N5,九つ,ここのつ,九[ここの]つ,,nine things,0,open-jlpt
+N5,こっち,こっち,こっち,,this person; this direction; this side,0,open-jlpt
+N5,コップ,コップ,コップ,,a tumbler; a glass,0,open-jlpt
+N5,今年,ことし,今年[ことし],,this year,0,open-jlpt
+N5,言葉,ことば,言葉[ことば],,language; word(s); expression(s),0,open-jlpt
+N5,子供,こども,子供[こども],,child(ren),0,open-jlpt
+N5,この,この,この,,this,0,open-jlpt
+N5,御飯,ごはん,御飯[ごはん],,rice (cooked); meal,0,open-jlpt
+N5,コピーする,コピーする,コピーする,,to copy,0,open-jlpt
+N5,これ,これ,これ,,this one,0,open-jlpt
+N5,～ころ; ～ごろ,～ころ; ～ごろ,～ころ; ～ごろ,,"about, toward, approximately (time)",0,open-jlpt
+N5,こんな,こんな,こんな,,"such, like this",0,open-jlpt
+N5,今晩,こんばん,今晩[こんばん],,"tonight, this evening",0,open-jlpt
+N5,さあ,さあ,さあ,,"come now, well",0,open-jlpt
+N5,～歳,～さい,～歳[さい],,~ years old,0,open-jlpt
+N5,財布,さいふ,財布[さいふ],,wallet,0,open-jlpt
+N5,先,さき,先[さき],,"future; recent, previous",0,open-jlpt
+N5,咲く,さく,咲[さ]く,,to bloom,0,open-jlpt
+N5,作文,さくぶん,作文[さくぶん],,essay; composition,0,open-jlpt
+N5,差す,さす,差[さ]す,,"to raise (stretch out) hands, to raise (e.g., umbrella)",0,open-jlpt
+N5,～冊,～さつ,～冊[さつ],,counter for books,0,open-jlpt
+N5,砂糖,さとう,砂糖[さとう],,sugar,0,open-jlpt
+N5,さ来年,さらいねん,さ来年[らいねん],,year after next,0,open-jlpt
+N5,～さん,～さん,～さん,,"Mr. ~, Ms. ~",0,open-jlpt
+N5,三,さん,三[さん],,three,0,open-jlpt
+N5,散歩,さんぽ (する),散歩[さんぽ (する)],,"walk, stroll",0,open-jlpt
+N5,四,し,四[し],,four,0,open-jlpt
+N5,～時,～じ,～時[じ],,~ o'clock (time),0,open-jlpt
+N5,しかし,しかし,しかし,,however; but,0,open-jlpt
+N5,辞書,じしょ,辞書[じしょ],,dictionary,0,open-jlpt
+N5,静か,しずか,静[しず]か,,"quiet, calm",0,open-jlpt
+N5,七,しち,七[しち],,seven,0,open-jlpt
+N5,自動車,じどうしゃ,自動車[じどうしゃ],,automobile,0,open-jlpt
+N5,字引,じびき,字引[じびき],,dictionary,0,open-jlpt
+N5,閉まる,しまる,閉[し]まる,,"to close, to be closed",0,open-jlpt
+N5,締める,しめる,締[し]める,,"to tie, to fasten, to tighten",0,open-jlpt
+N5,じゃ; じゃあ,じゃ; じゃあ,じゃ; じゃあ,,"well, well then",0,open-jlpt
+N5,写真,しゃしん,写真[しゃしん],,a picture; a photograph,0,open-jlpt
+N5,シャツ,シャツ,シャツ,,shirt,0,open-jlpt
+N5,シャワー,シャワー,シャワー,,shower,0,open-jlpt
+N5,十,じゅう,十[じゅう],,ten,0,open-jlpt
+N5,～週間,～しゅうかん,～週間[しゅうかん],,~ weeks,0,open-jlpt
+N5,宿題,しゅくだい,宿題[しゅくだい],,homework,0,open-jlpt
+N5,上手,じょうず,上手[じょうず],,"be good at, skillful",0,open-jlpt
+N5,丈夫,じょうぶ,丈夫[じょうぶ],,"strong, solid, durable",0,open-jlpt
+N5,醤油,しょうゆ,醤油[しょうゆ],,soy sauce,0,open-jlpt
+N5,白,しろ,白[しろ],,white,0,open-jlpt
+N5,新聞,しんぶん,新聞[しんぶん],,newspaper,0,open-jlpt
+N5,水曜日,すいようび,水曜日[すいようび],,Wednesday,0,open-jlpt
+N5,吸う,すう,吸[す]う,,"to breathe in, to suck",0,open-jlpt
+N5,好き,すき,好[す]き,,"liking, fondness, love",0,open-jlpt
+N5,～すぎ,～すぎ,～すぎ,,"past; to exceed, ~ too much",0,open-jlpt
+N5,少ない,すくない,少[すく]ない,,a little; a few,0,open-jlpt
+N5,少し,すこし,少[すこ]し,,"little, few",0,open-jlpt
+N5,～ずつ,～ずつ,～ずつ,,at a time,0,open-jlpt
+N5,スプーン,スプーン,スプーン,,spoon,0,open-jlpt
+N5,スポーツ,スポーツ,スポーツ,,sport(s),0,open-jlpt
+N5,ズボン,ズボン,ズボン,,trousers,0,open-jlpt
+N5,する,する,する,,"to do, to try; to wear small items (e.g., necktie, watch, etc.)",0,open-jlpt
+N5,座る,すわる,座[すわ]る,,to sit,0,open-jlpt
+N5,背,せい,背[せい],,"(one's) height, stature",0,open-jlpt
+N5,生徒,せいと,生徒[せいと],,student; pupil,0,open-jlpt
+N5,石鹸,せっけん,石鹸[せっけん],,soap,0,open-jlpt
+N5,背広,せびろ,背広[せびろ],,men's suit,0,open-jlpt
+N5,狭い,せまい,狭[せま]い,,narrow; not spacious,0,open-jlpt
+N5,ゼロ,ゼロ,ゼロ,,zero,0,open-jlpt
+N5,千,せん,千[せん],,thousand,0,open-jlpt
+N5,先月,せんげつ,先月[せんげつ],,last month,0,open-jlpt
+N5,そう; そうです,そう; そうです,そう; そうです,,"yes; appears, to be the case",0,open-jlpt
+N5,掃除,そうじ (する),掃除[そうじ (する)],,"cleaning, sweeping",0,open-jlpt
+N5,そうして; そして,そうして; そして,そうして; そして,,"and, like that",0,open-jlpt
+N5,そこ,そこ,そこ,,"that place, there; bottom, sole",0,open-jlpt
+N5,そちら,そちら,そちら,,over there,0,open-jlpt
+N5,そっち,そっち,そっち,,over there,0,open-jlpt
+N5,その,その,その,,that,0,open-jlpt
+N5,それ,それ,それ,,that one,0,open-jlpt
+N5,～台,～だい,～台[だい],,counter for vehicles; machines,0,open-jlpt
+N5,大使館,たいしかん,大使館[たいしかん],,embassy,0,open-jlpt
+N5,大丈夫,だいじょうぶ,大丈夫[だいじょうぶ],,It's ok (all right); No need to worry; Everything is under control,0,open-jlpt
+N5,大好き,だいすき,大好[だいす]き,,"very like-able, like very much",0,open-jlpt
+N5,大切,たいせつ,大切[たいせつ],,important,0,open-jlpt
+N5,大変,たいへん,大変[たいへん],,"very; difficult, hard",0,open-jlpt
+N5,～だけ,～だけ,～だけ,,"only ~, just ~, as ~",0,open-jlpt
+N5,沢山,たくさん,沢山[たくさん],,"many, much",0,open-jlpt
+N5,タクシー,タクシー,タクシー,,taxi,0,open-jlpt
+N5,～たち,～たち,～たち,,plural suffix,0,open-jlpt
+N5,立つ,たつ,立[た]つ,,to stand up,0,open-jlpt
+N5,たて,たて,たて,,"length, height",0,open-jlpt
+N5,頼む,たのむ,頼[たの]む,,"to request, to ask (a favor)",0,open-jlpt
+N5,たばこ,たばこ,たばこ,,"tobacco, cigarettes",0,open-jlpt
+N5,多分,たぶん,多分[たぶん],,"perhaps, probably, maybe",0,open-jlpt
+N5,食べ物,たべもの,食[た]べ物[もの],,food,0,open-jlpt
+N5,卵,たまご,卵[たまご],,egg,0,open-jlpt
+N5,誰,だれ,誰[だれ],,who,0,open-jlpt
+N5,誰か,だれか,誰[だれ]か,,someone,0,open-jlpt
+N5,誕生日,たんじょうび,誕生日[たんじょうび],,birthday,0,open-jlpt
+N5,小さな,ちいさな,小[ちい]さな,,"small, little",0,open-jlpt
+N5,近い,ちかい,近[ちか]い,,"near, close by, short",0,open-jlpt
+N5,近く,ちかく,近[ちか]く,,nearby; in the neighborhood,0,open-jlpt
+N5,茶碗,ちゃわん,茶碗[ちゃわん],,rice bowl,0,open-jlpt
+N5,丁度,ちょうど,丁度[ちょうど],,"just, right, exactly",0,open-jlpt
+N5,ちょっと,ちょっと,ちょっと,,"a little, somewhat; just a little, somewhat",0,open-jlpt
+N5,次,つぎ,次[つぎ],,next,0,open-jlpt
+N5,机,つくえ,机[つくえ],,desk,0,open-jlpt
+N5,つける,つける,つける,,"to turn on (e.g., a light); to take",0,open-jlpt
+N5,つまらない,つまらない,つまらない,,"boring, dull; insignificant",0,open-jlpt
+N5,冷たい,つめたい,冷[つめ]たい,,"cold (things, people)",0,open-jlpt
+N5,テープ,テープ,テープ,,tape,0,open-jlpt
+N5,テープレコーダー,テープレコーダー,テープレコーダー,,tape recorder,0,open-jlpt
+N5,テーブル,テーブル,テーブル,,table,0,open-jlpt
+N5,出かける,でかける,出[で]かける,,to go out; to depart,0,open-jlpt
+N5,できる,できる,できる,,to be able to (to accomplish),0,open-jlpt
+N5,出口,でぐち,出口[でぐち],,an exit,0,open-jlpt
+N5,テスト,テスト,テスト,,test,0,open-jlpt
+N5,では,では,では,,"then, well, so",0,open-jlpt
+N5,テレビ,テレビ,テレビ,,"television, TV",0,open-jlpt
+N5,戸,と,戸[と],,door (Japanese style),0,open-jlpt
+N5,～度,～ど,～度[ど],,counter for occurrences; ~ degree; ~ point,0,open-jlpt
+N5,ドア,ドア,ドア,,door (Western style),0,open-jlpt
+N5,トイレ,トイレ,トイレ,,bathroom; toilet,0,open-jlpt
+N5,どう,どう,どう,,"how, in what way",0,open-jlpt
+N5,どうして,どうして,どうして,,"why, for what reason",0,open-jlpt
+N5,動物,どうぶつ,動物[どうぶつ],,animal,0,open-jlpt
+N5,どうも,どうも,どうも,,Thank you; somehow; no matter how hard one may try,0,open-jlpt
+N5,遠い,とおい,遠[とお]い,,"far (away), distant",0,open-jlpt
+N5,時々,ときどき,時々[ときどき],,sometimes,0,open-jlpt
+N5,どこ,どこ,どこ,,"where, what place",0,open-jlpt
+N5,所,ところ,所[ところ],,place,0,open-jlpt
+N5,年,とし,年[とし],,"year, age",0,open-jlpt
+N5,どっち,どっち,どっち,,"which one, which way",0,open-jlpt
+N5,どなた,どなた,どなた,,who,0,open-jlpt
+N5,どの,どの,どの,,which,0,open-jlpt
+N5,友達,ともだち,友達[ともだち],,friend,0,open-jlpt
+N5,土曜日,どようび,土曜日[どようび],,Saturday,0,open-jlpt
+N5,鶏肉,とりにく,鶏肉[とりにく],,chicken meat,0,open-jlpt
+N5,取る,とる,取[と]る,,to take (a class); to get (a grade),0,open-jlpt
+N5,撮る,とる,撮[と]る,,"to take (a photo), to make (a film)",0,open-jlpt
+N5,どんな,どんな,どんな,,"what, what kind of",0,open-jlpt
+N5,ない,ない,ない,,"there isn't, doesn't have",0,open-jlpt
+N5,鳴く,なく,鳴[な]く,,to make sound (animal),0,open-jlpt
+N5,なぜ,なぜ,なぜ,,why (same as どうして),0,open-jlpt
+N5,夏休み,なつやすみ,夏休[なつやす]み,,summer vacation,0,open-jlpt
+N5,～など,～など,～など,,et cetera,0,open-jlpt
+N5,七つ,ななつ,七[なな]つ,,seven things,0,open-jlpt
+N5,何,なん; なに,何[なん; なに],,what,0,open-jlpt
+N5,七日,なのか,七日[なのか],,seven days; seventh day (of the month),0,open-jlpt
+N5,並ぶ,ならぶ,並[なら]ぶ,,"to line up, to stand in a line (v.i.)",0,open-jlpt
+N5,並べる,ならべる,並[なら]べる,,to put (things) side by side; to line up,0,open-jlpt
+N5,なる,なる,なる,,to become,0,open-jlpt
+N5,二,に,二[に],,two,0,open-jlpt
+N5,にぎやか,にぎやか,にぎやか,,"bustling, busy",0,open-jlpt
+N5,肉,にく,肉[にく],,meat,0,open-jlpt
+N5,～日,～にち,～日[にち],,"~ day of the month, for ~ days",0,open-jlpt
+N5,日曜日,にちようび,日曜日[にちようび],,Sunday,0,open-jlpt
+N5,ニュース,ニュース,ニュース,,news,0,open-jlpt
+N5,庭,にわ,庭[にわ],,garden,0,open-jlpt
+N5,脱ぐ,ぬぐ,脱[ぬ]ぐ,,to take off (clothes),0,open-jlpt
+N5,温い,ぬるい,温[ぬる]い,,lukewarm,0,open-jlpt
+N5,ネクタイ,ネクタイ,ネクタイ,,"tie, necktie",0,open-jlpt
+N5,猫,ねこ,猫[ねこ],,cat,0,open-jlpt
+N5,寝る,ねる,寝[ね]る,,to sleep; to go to sleep; to go to bed,0,open-jlpt
+N5,ノート,ノート,ノート,,notebook,0,open-jlpt
+N5,飲み物,のみもの,飲[の]み物[もの],,"drink, beverage",0,open-jlpt
+N5,乗る,のる,乗[の]る,,"to get on, to ride in, to board",0,open-jlpt
+N5,はい,はい,はい,,yes,0,open-jlpt
+N5,～杯,～はい,～杯[はい],,counter for cupfuls,0,open-jlpt
+N5,灰皿,はいざら,灰皿[はいざら],,ashtray,0,open-jlpt
+N5,箱,はこ,箱[はこ],,box,0,open-jlpt
+N5,箸,はし,箸[はし],,chopsticks,0,open-jlpt
+N5,初め; 始め,はじめ,,,"beginning, start",0,open-jlpt
+N5,初めて,はじめて,初[はじ]めて,,for the first time,0,open-jlpt
+N5,バス,バス,バス,,bus; bath; bass,0,open-jlpt
+N5,バター,バター,バター,,butter,0,open-jlpt
+N5,二十歳,はたち,二十歳[はたち],,20 years old,0,open-jlpt
+N5,八,はち,八[はち],,eight,0,open-jlpt
+N5,二十日,はつか,二十日[はつか],,"twenty days, twentieth (day of the month)",0,open-jlpt
+N5,鼻,はな,鼻[はな],,nose,0,open-jlpt
+N5,話,はなし,話[はなし],,"talk (chat), story",0,open-jlpt
+N5,話す,はなす,話[はな]す,,to speak,0,open-jlpt
+N5,晴れ,はれ,晴[は]れ,,clear (sunny) weather,0,open-jlpt
+N5,晴れる,はれる,晴[は]れる,,to be sunny,0,open-jlpt
+N5,半,はん,半[はん],,"half (e.g., にじはん | half-past two)",0,open-jlpt
+N5,晩,ばん,晩[ばん],,evening,0,open-jlpt
+N5,～番,～ばん,～番[ばん],,~st; ~th best,0,open-jlpt
+N5,パン,パン,パン,,bread,0,open-jlpt
+N5,ハンカチ,ハンカチ,ハンカチ,,handkerchief,0,open-jlpt
+N5,番号,ばんごう,番号[ばんごう],,"number, series of digits",0,open-jlpt
+N5,晩御飯,ばんごはん,晩御飯[ばんごはん],,"dinner, evening meal",0,open-jlpt
+N5,～匹,～ひき,～匹[ひき],,counter for small animals,0,open-jlpt
+N5,低い,ひくい,低[ひく]い,,"short, low",0,open-jlpt
+N5,飛行機,ひこうき,飛行機[ひこうき],,airplane,0,open-jlpt
+N5,一つ,ひとつ,一[ひと]つ,,one thing,0,open-jlpt
+N5,一月,ひとつき,一月[ひとつき],,one month,0,open-jlpt
+N5,一人,ひとり,一人[ひとり],,one person,0,open-jlpt
+N5,暇,ひま,暇[ひま],,"free time, leisure",0,open-jlpt
+N5,百,ひゃく,百[ひゃく],,hundred,0,open-jlpt
+N5,病気,びょうき,病気[びょうき],,illness; sickness,0,open-jlpt
+N5,平仮名,ひらがな,平仮名[ひらがな],,hiragana,0,open-jlpt
+N5,昼,ひる,昼[ひる],,"noon, daytime",0,open-jlpt
+N5,昼御飯,ひるごはん,昼御飯[ひるごはん],,"lunch, midday meal",0,open-jlpt
+N5,フィルム,フィルム,フィルム,,film (roll of),0,open-jlpt
+N5,封筒,ふうとう,封筒[ふうとう],,envelope,0,open-jlpt
+N5,フォーク,フォーク,フォーク,,fork,0,open-jlpt
+N5,吹く,ふく,吹[ふ]く,,"to blow (wind, etc.)",0,open-jlpt
+N5,二つ,ふたつ,二[ふた]つ,,two things,0,open-jlpt
+N5,豚肉,ぶたにく,豚肉[ぶたにく],,pork,0,open-jlpt
+N5,二人,ふたり,二人[ふたり],,two people,0,open-jlpt
+N5,二日,ふつか,二日[ふつか],,two days; second day of the month,0,open-jlpt
+N5,太い,ふとい,太[ふと]い,,"fat, thick",0,open-jlpt
+N5,冬,ふゆ,冬[ふゆ],,winter,0,open-jlpt
+N5,降る,ふる,降[ふ]る,,"to precipitate, to fall (e.g., rain, snow, etc.)",0,open-jlpt
+N5,～分,～ふん,～分[ふん],,~ minutes,0,open-jlpt
+N5,下手,へた,下手[へた],,"unskillful, poor",0,open-jlpt
+N5,ベッド,ベッド,ベッド,,bed,0,open-jlpt
+N5,ペット,ペット,ペット,,pet,0,open-jlpt
+N5,部屋,へや,部屋[へや],,a room,0,open-jlpt
+N5,辺,へん,辺[へん],,"area, vicinity",0,open-jlpt
+N5,ペン,ペン,ペン,,pen,0,open-jlpt
+N5,便利,べんり,便利[べんり],,"convenient, handy",0,open-jlpt
+N5,帽子,ぼうし,帽子[ぼうし],,hat; cap,0,open-jlpt
+N5,ボールペン,ボールペン,ボールペン,,ball-point pen,0,open-jlpt
+N5,ポケット,ポケット,ポケット,,pocket,0,open-jlpt
+N5,欲しい,ほしい,欲[ほ]しい,,"to want, in need of",0,open-jlpt
+N5,ポスト,ポスト,ポスト,,"mailbox; post, position",0,open-jlpt
+N5,ボタン,ボタン,ボタン,,button,0,open-jlpt
+N5,ホテル,ホテル,ホテル,,hotel,0,open-jlpt
+N5,本棚,ほんだな,本棚[ほんだな],,bookshelf,0,open-jlpt
+N5,～枚,～まい,～枚[まい],,counter for flat things,0,open-jlpt
+N5,毎月,まいげつ; まいつき,毎月[まいげつ; まいつき],,"every month, monthly",0,open-jlpt
+N5,毎週,まいしゅう,毎週[まいしゅう],,every week,0,open-jlpt
+N5,毎年,まいねん; まいとし,毎年[まいねん; まいとし],,"every year, yearly, annually",0,open-jlpt
+N5,毎晩,まいばん,毎晩[まいばん],,every night,0,open-jlpt
+N5,曲る,まがる,曲[まが]る,,"to turn, to bend",0,open-jlpt
+N5,まずい,まずい,まずい,,"terrible (in reference to food), unappetizing, unpleasant (taste)",0,open-jlpt
+N5,まだ,まだ,まだ,,"yet, still, besides",0,open-jlpt
+N5,マッチ,マッチ,マッチ,,match,0,open-jlpt
+N5,丸い; 円い,まるい,,,"round, circular",0,open-jlpt
+N5,万,まん,万[まん],,ten thousand,0,open-jlpt
+N5,万年筆,まんねんひつ,万年筆[まんねんひつ],,fountain pen,0,open-jlpt
+N5,磨く,みがく,磨[みが]く,,to brush (teeth); to polish,0,open-jlpt
+N5,三日,みっか,三日[みっか],,"three days, third day of the month",0,open-jlpt
+N5,三つ,みっつ,三[みっ]つ,,three things,0,open-jlpt
+N5,みんな,みんな,みんな,,"all, everyone, everybody",0,open-jlpt
+N5,向こう,むこう,向[む]こう,,"beyond, over there",0,open-jlpt
+N5,難しい,むずかしい,難[むずか]しい,,difficult,0,open-jlpt
+N5,六つ,むっつ,六[むっ]つ,,six things,0,open-jlpt
+N5,村,むら,村[むら],,village,0,open-jlpt
+N5,目,め,目[め],,eye(s),0,open-jlpt
+N5,メートル,メートル,メートル,,meter,0,open-jlpt
+N5,眼鏡,めがね,眼鏡[めがね],,eye glasses,0,open-jlpt
+N5,もう,もう,もう,,already; again; more,0,open-jlpt
+N5,木曜日,もくようび,木曜日[もくようび],,Thursday,0,open-jlpt
+N5,もしもし,もしもし,もしもし,,Hello? (used on the phone),0,open-jlpt
+N5,物,もの,物[もの],,thing (concrete object),0,open-jlpt
+N5,門,もん,門[もん],,gate,0,open-jlpt
+N5,問題,もんだい,問題[もんだい],,a problem,0,open-jlpt
+N5,～屋,～や,～屋[や],,~ shop,0,open-jlpt
+N5,八百屋,やおや,八百屋[やおや],,greengrocer,0,open-jlpt
+N5,易しい,やさしい,易[やさ]しい,,"easy, plain, simple",0,open-jlpt
+N5,休み,やすみ,休[やす]み,,holiday; day off; absence,0,open-jlpt
+N5,八つ,やっつ,八[やっ]つ,,eight things,0,open-jlpt
+N5,やる,やる,やる,,"to do; to give (to pets, parents, siblings, etc.)",0,open-jlpt
+N5,昨夜,ゆうべ,昨夜[ゆうべ],,last night,0,open-jlpt
+N5,雪,ゆき,雪[ゆき],,snow,0,open-jlpt
+N5,八日,ようか,八日[ようか],,eight days; eighth day of the month,0,open-jlpt
+N5,よく,よく,よく,,"frequently, often (much); well, skillfully",0,open-jlpt
+N5,四日,よっか,四日[よっか],,four days; fourth day of the month,0,open-jlpt
+N5,四つ,よっつ,四[よっ]つ,,four things,0,open-jlpt
+N5,来月,らいげつ,来月[らいげつ],,next month,0,open-jlpt
+N5,来年,らいねん,来年[らいねん],,next year,0,open-jlpt
+N5,ラジオカセ,ラジオカセ,ラジオカセ,,radio cassette player,0,open-jlpt
+N5,留学生,りゅうがくせい,留学生[りゅうがくせい],,international student,0,open-jlpt
+N5,両親,りょうしん,両親[りょうしん],,"parents (lit., both parents)",0,open-jlpt
+N5,零,れい,零[れい],,"zero, nought",0,open-jlpt
+N5,レコード,レコード,レコード,,record,0,open-jlpt
+N5,レストラン,レストラン,レストラン,,restaurant,0,open-jlpt
+N5,練習,れんしゅう (する),練習[れんしゅう (する)],,(to) practice,0,open-jlpt
+N5,廊下,ろうか,廊下[ろうか],,corridor,0,open-jlpt
+N5,六,ろく,六[ろく],,six,0,open-jlpt
+N5,ワイシャツ,ワイシャツ,ワイシャツ,,"shirt (lit: white shirt), business shirt",0,open-jlpt
+N5,分かる,わかる,分[わ]かる,,to understand,0,open-jlpt
+N5,忘れる,わすれる,忘[わす]れる,,to forget,0,open-jlpt
+N5,私,わたし,私[わたし],,"I, myself",0,open-jlpt
+N5,渡る,わたる,渡[わた]る,,"to cross over, to go across",0,open-jlpt

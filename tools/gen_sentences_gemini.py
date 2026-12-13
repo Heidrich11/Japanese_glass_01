@@ -2,7 +2,8 @@
 
 설치:  pip install google-genai fugashi unidic-lite
 키  :  환경변수 GEMINI_API_KEY (https://aistudio.google.com 에서 발급)
-사용:  python tools/gen_sentences_gemini.py data/words_N4.csv content_src/n4_full.txt --level N4 --limit 50
+사용:  python tools/gen_sentences_gemini.py data/vocab/jlpt_N4.csv content_src/n4_full.txt --level N4 --limit 50 --batch 5
+       (--batch: 한 번의 요청에 넣을 단어 수. 무료 등급의 하루 요청 수 한도를 아끼려면 5~10)
        (이미 파일에 있는 단어는 건너뜀 → 중단 후 다시 실행해도 이어서 생성)
 
 생성 후 반드시:  python tools/build_content.py content_src/n4_full.txt out/decks/n4_full.json N4
@@ -16,6 +17,7 @@ from kana2hangul import kata2hira
 PROMPT = """너는 한국인 학습자를 위한 JLPT 교재 저자다. 아래 단어로 JLPT {level} 수준 예문 5개를 만든다.
 
 단어: {word} (읽기: {reading}) — 뜻: {meaning}
+(뜻이 영어로 주어졌으면 헤더의 뜻 칸에는 자연스러운 한국어 뜻을 쓴다.)
 
 규칙
 - 각 문장은 25자 이내의 자연스러운 일상 일본어. {level} 범위를 넘는 어휘·문법은 쓰지 않는다.
@@ -29,7 +31,7 @@ PROMPT = """너는 한국인 학습자를 위한 JLPT 교재 저자다. 아래 �
 - 조사·조동사 자체는 N: 로 쓰지 않는다.
 
 출력 형식 (설명 없이 이 형식만 출력):
-# {header} | {meaning} | {pos}
+# {header} | {meaning_ko} | {pos}
 S: (일본어 문장)
 K: (자연스러운 한국어 번역)
 N: ...
@@ -75,8 +77,9 @@ def main():
     ap.add_argument('csv'); ap.add_argument('out')
     ap.add_argument('--level', default='N4')
     ap.add_argument('--model', default='gemini-3.6-flash')
-    ap.add_argument('--limit', type=int, default=20)
-    ap.add_argument('--sleep', type=float, default=1.0)
+    ap.add_argument('--limit', type=int, default=50)
+    ap.add_argument('--sleep', type=float, default=13.0)   # 무료 등급 분당 요청 한도(약 5 RPM) 보호
+    ap.add_argument('--batch', type=int, default=5)
     a = ap.parse_args()
     try:
         from google import genai
@@ -91,24 +94,35 @@ def main():
     rows = [r for r in csv.DictReader(open(a.csv, encoding='utf-8')) if r['word'] not in done and not r['word'].startswith('～')]
     log = open(a.out + '.warnings.txt', 'a', encoding='utf-8')
     n = 0
-    for r in rows[:a.limit]:
-        header = r['markup'] if '[' in r['markup'] else r['word']
-        prompt = PROMPT.format(level=a.level, word=r['word'], reading=r['reading'], meaning=r['meaning_ko'],
-                               header=header, pos=guess_pos(r['reading']))
+    todo = rows[:a.limit]
+    for b0 in range(0, len(todo), a.batch):
+        chunk = todo[b0:b0 + a.batch]
+        prompts = []
+        for r in chunk:
+            header = r['markup'] if '[' in r.get('markup', '') else r['word']
+            meaning = r.get('meaning_ko') or r.get('meaning_en', '')
+            prompts.append(PROMPT.format(level=a.level, word=r['word'], reading=r['reading'], meaning=meaning,
+                                         meaning_ko=r.get('meaning_ko') or '(한국어 뜻)', header=header,
+                                         pos=guess_pos(r['reading'])))
+        prompt = prompts[0] if len(prompts) == 1 else (
+            f'아래 {len(prompts)}개 단어 각각에 대해 같은 규칙으로 작성하고, 단어 블록을 순서대로 이어서 출력하라.\n\n'
+            + '\n\n=====\n\n'.join(prompts))
         try:
             resp = client.models.generate_content(model=a.model, contents=prompt)
             text = resp.text.strip().strip('`')
         except Exception as e:
-            print('API 오류:', r['word'], e); time.sleep(5); continue
-        block, warns = validate(text, r['word'])
-        if block is None:
-            print('형식 오류, 건너뜀:', r['word'], warns); continue
-        with open(a.out, 'a', encoding='utf-8') as f:
-            f.write('\n' + block + '\n')
-        for w in warns:
-            log.write(f"{r['word']}\t{w}\n")
-        n += 1
-        print(f"[{n}] {r['word']} ✓" + (f'  (경고 {len(warns)}건)' if warns else ''))
+            print('API 오류:', [r['word'] for r in chunk], e); time.sleep(30); continue
+        blocks = [b for b in re.split(r'\n(?=# )', '\n' + text) if b.strip().startswith('# ')]
+        for r, blk in zip(chunk, blocks):
+            block, warns = validate(blk, r['word'])
+            if block is None:
+                print('형식 오류, 건너뜀:', r['word'], warns); continue
+            with open(a.out, 'a', encoding='utf-8') as f:
+                f.write('\n' + block + '\n')
+            for w in warns:
+                log.write(f"{r['word']}\t{w}\n")
+            n += 1
+            print(f"[{n}] {r['word']} ✓" + (f'  (경고 {len(warns)}건)' if warns else ''))
         time.sleep(a.sleep)
     print(f'완료: {n}개 단어 추가 → {a.out}  /  검토할 경고: {a.out}.warnings.txt')
 

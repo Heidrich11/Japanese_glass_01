@@ -24,7 +24,10 @@
 android/              Android Studio 프로젝트 (Kotlin, 외부 라이브러리 없음)
   app/src/main/assets/decks/n4_sample.json   ← 기본 내장 덱 (N4 30단어 × 예문 5개)
 content_src/n4_sample.txt   예문 원본 (사람이 읽고 고칠 수 있는 텍스트 형식)
-data/words_N5~N1.csv        첨부한 단어장에서 추출한 단어 목록 (N5 256 / N4 479 / N3 421 / N2 661 / N1 468)
+data/vocab/jlpt_N5~N1.csv   ★ 통합 어휘 목록 8,688개 (N5 842 / N4 760 / N3 2,168 / N2 2,006 / N1 2,912)
+                            = 공개 JLPT 목록(MIT) + 기출 단어장. 기출 단어(kichul=1)가 위쪽, 한국어 뜻 2,187개 포함
+data/sources/               공개 JLPT 목록 원본(open-anki-jlpt-decks, MIT 라이선스)
+data/words_N5~N1.csv        첨부한 기출 단어장에서 추출한 단어 목록 (N5 256 / N4 479 / N3 421 / N2 661 / N1 468)
 data/grammar_N5~N1.csv      같은 단어장의 문법 체크북 항목
 tools/
   build_content.py          예문 원본(.txt) → 앱용 덱 JSON + 오디오 목록
@@ -71,10 +74,14 @@ tools/push_to_glasses.sh                                                 # 덱·
 
 ## 4단계 — 덱 늘리기 (N4 전체 → N3 → … N1)
 
+> **비용 안전장치**: AI Studio에서 키를 만들 때 **결제(billing) 계정을 연결하지 않은 프로젝트**를 쓰면 무료 등급으로만 동작해
+> 요금이 청구될 수 없습니다. 대신 하루 요청 수 한도가 있고, 무료 등급 데이터는 Google 제품 개선에 쓰일 수 있습니다.
+> `--batch 5` 로 한 요청에 5단어씩 묶어 한도를 아낍니다. 한도에 걸리면 다음 날 같은 명령을 다시 실행하면 이어서 생성합니다.
+
 ```bash
 pip install google-genai fugashi unidic-lite
 set GEMINI_API_KEY=발급받은키            # Mac/Linux: export GEMINI_API_KEY=...
-python tools/gen_sentences_gemini.py data/words_N4.csv content_src/n4_full.txt --level N4 --limit 50
+python tools/gen_sentences_gemini.py data/vocab/jlpt_N4.csv content_src/n4_full.txt --level N4 --limit 50 --batch 5
 python tools/build_content.py content_src/n4_full.txt out/decks/n4_full.json N4 "JLPT N4 전체"
 python tools/make_audio.py out/decks/n4_full.audio.json out/audio
 tools/push_to_glasses.sh
