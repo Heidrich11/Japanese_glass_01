@@ -6,8 +6,28 @@
 [단어 카드] → [예문1: 일본어 음성 + 한글 발음 + 뜻] → [예문1 해설: 주요 단어 음성] → [예문2] … → 다음 단어
 ```
 
-| 입력 (안경 우측 터치패드) | 동작 |
+## 사용법
+
+**코스:** N5+N4 1,549단어를 60일로 나눈 일차 코스입니다 (하루 약 26단어, N5·N4 섞어서).
+예문이 아직 없는 단어는 단어 카드(단어·읽기·뜻·음성)로만 나오고, 예문이 추가되면 업데이트된 APK에 자동 반영됩니다.
+
+| 하고 싶은 것 | 방법 |
 |---|---|
+| **시작** | 안경 앱 목록에서 *JLPT Glass* 실행. 목록에 없으면 PC에서 `adb shell am start -n com.will.jlptglass/.MainActivity`. 마지막 위치에서 이어서 시작 |
+| 다음 | 앞으로 스와이프 (또는 →) |
+| **지나간 내용 다시 보기** | 뒤로 스와이프 (←): 해설 → 예문 → 이전 단어 → 전날 순으로 거슬러 올라감 |
+| 다시 듣기 | 탭 |
+| **메뉴** | 더블탭 (또는 MENU 키) → 이어서 학습 / 오늘 처음부터 / 어제 복습 / Day 선택 / 자동 모드 / 종료. 메뉴에서는 스와이프=이동, 탭=선택, 더블탭=닫기 |
+| 자동 모드 (걸을 때) | 길게 누르기, 또는 메뉴 → 자동 모드 |
+| **종료** | 메뉴 → 종료, 또는 BACK. 진행 위치는 자동 저장 |
+
+- 하루 분량을 끝내면 "Day N 완료!" 화면이 나오고, 앞으로 스와이프하면 다음 날로 넘어갑니다.
+- "이어서 학습"은 지금까지 가장 멀리 간 위치로 돌아갑니다. 복습하러 앞쪽으로 가도 진도는 그대로 남습니다.
+
+> 터치패드가 어떤 신호로 들어오는지는 기기에서 확인해야 합니다. 화면 맨 아래 `입력:` 줄에 마지막 입력이 표시되니,
+> 방향이 반대면 `config.json`의 `"swipeInvert": true`, 반응이 없으면 표시된 keycode를 알려 주세요 (매핑 추가).
+
+---|---|
 | 앞으로 스와이프 / → | 다음 |
 | 뒤로 스와이프 / ← | 이전 |
 | 탭 | 다시 듣기 (회상 모드에서는 정답 공개) |
@@ -24,7 +44,7 @@
 android/              Android Studio 프로젝트 (Kotlin, 외부 라이브러리 없음)
   (빌드 때 out/decks/*.json 이 APK에 자동 포함)
 content_src/n4_*.txt        예문 원본 (사람이 읽고 고칠 수 있는 텍스트 형식)
-out/decks/n4.json           앱용 N4 덱 — 현재 140단어 × 예문 5개 = 700문장
+out/decks/course.json       앱용 60일 코스 (tools/build_course.py 로 생성)
 data/vocab/jlpt_N5~N1.csv   ★ 통합 어휘 목록 8,688개 (N5 842 / N4 760 / N3 2,168 / N2 2,006 / N1 2,912)
                             = 공개 JLPT 목록(MIT) + 기출 단어장. 기출 단어(kichul=1)가 위쪽, 한국어 뜻 2,187개 포함
 data/sources/               공개 JLPT 목록 원본(open-anki-jlpt-decks, MIT 라이선스)
@@ -68,7 +88,7 @@ PC에서 neural 음성을 미리 만들어 넣으면 음질이 좋고 오프라�
 
 ```bash
 pip install edge-tts
-python tools/make_audio.py out/decks/n4.audio.json out/audio      # 약 2,000개 클립
+python tools/make_audio.py out/decks/course.audio.json out/audio
 tools/push_to_glasses.sh                                                 # 덱·오디오만 다시 복사
 ```
 목소리 변경: `--ja-voice ja-JP-KeitaNeural` (남성), `--ja-rate -20%` (더 느리게)
@@ -83,7 +103,7 @@ tools/push_to_glasses.sh                                                 # 덱·
 pip install google-genai fugashi unidic-lite
 set GEMINI_API_KEY=발급받은키            # Mac/Linux: export GEMINI_API_KEY=...
 python tools/gen_sentences_gemini.py data/vocab/jlpt_N4.csv content_src/n4_full.txt --level N4 --limit 50 --batch 5
-python tools/build_content.py content_src/n4_sample.txt,content_src/n4_part01.txt,content_src/n4_part02.txt,content_src/n4_full.txt out/decks/n4.json N4 "JLPT N4"
+python tools/build_course.py 60            # content_src/n5_*.txt, n4_*.txt 를 모두 모아 코스 재생성
 python tools/make_audio.py out/decks/n4_full.audio.json out/audio
 tools/push_to_glasses.sh
 ```

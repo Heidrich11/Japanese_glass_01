@@ -47,8 +47,8 @@ async def main():
     for m in a.manifest:
         items.update(json.load(open(m, encoding='utf-8')))
     sem = asyncio.Semaphore(a.jobs)
-    voices = {'ja': a.ja_voice, 'ko': a.ko_voice}
-    rates = {'ja': a.ja_rate, 'ko': a.ko_rate}
+    voices = {'ja': a.ja_voice, 'ko': a.ko_voice, 'en': 'en-US-JennyNeural'}
+    rates = {'ja': a.ja_rate, 'ko': a.ko_rate, 'en': '+0%'}
     res = await asyncio.gather(*[one(sem, cid, it, a.outdir, voices, rates) for cid, it in items.items()])
     print({k: res.count(k) for k in set(res)}, '→', a.outdir)
 

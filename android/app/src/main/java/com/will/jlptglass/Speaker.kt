@@ -30,6 +30,7 @@ class Speaker(
         private set
     var koTtsOk = false
         private set
+    private var enTtsOk = false
 
     private val assetAudio: Set<String> =
         runCatching { ctx.assets.list("audio")?.toSet() ?: emptySet() }.getOrDefault(emptySet())
@@ -45,6 +46,7 @@ class Speaker(
         if (ttsReady) {
             jaTtsOk = tts.isLanguageAvailable(Locale.JAPAN) >= TextToSpeech.LANG_AVAILABLE
             koTtsOk = tts.isLanguageAvailable(Locale.KOREA) >= TextToSpeech.LANG_AVAILABLE
+            enTtsOk = tts.isLanguageAvailable(Locale.US) >= TextToSpeech.LANG_AVAILABLE
             tts.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                 override fun onStart(utteranceId: String?) {}
                 override fun onDone(utteranceId: String?) = finished(utteranceId)
@@ -129,13 +131,13 @@ class Speaker(
 
     private fun speak(gen: Int, c: Clip) {
         if (gen != generation) return
-        val ok = if (c.lang == "ja") jaTtsOk else koTtsOk
+        val ok = when (c.lang) { "ja" -> jaTtsOk; "en" -> enTtsOk; else -> koTtsOk }
         if (!ttsReady || !ok) {
             // 음성이 없으면 글자 수에 비례해 잠시 멈춘 뒤 진행 (화면은 계속 보이도록)
             main.postDelayed({ next(gen) }, 400L + 120L * c.text.length.coerceAtMost(30))
             return
         }
-        tts.setLanguage(if (c.lang == "ja") Locale.JAPAN else Locale.KOREA)
+        tts.setLanguage(when (c.lang) { "ja" -> Locale.JAPAN; "en" -> Locale.US; else -> Locale.KOREA })
         tts.setSpeechRate(if (c.lang == "ja") rateJa else rateKo)
         tts.speak(c.text, TextToSpeech.QUEUE_FLUSH, null, "$gen:${c.id}")
     }

@@ -27,11 +27,12 @@ data class Sentence(
 )
 
 data class Word(
-    val disp: String, val hangul: String, val ko: String, val pos: String,
+    val disp: String, val hangul: String, val ko: String, val pos: String, val level: String,
     val audio: List<Clip>, val sentences: List<Sentence>
 )
 
-data class Deck(val id: String, val title: String, val level: String, val words: List<Word>) {
+/** days: 일차별 단어 index 목록. 일차 정보가 없는 덱은 전체를 1일차 하나로 본다. */
+data class Deck(val id: String, val title: String, val level: String, val words: List<Word>, val days: List<List<Int>>) {
     companion object {
         fun parse(json: String): Deck {
             val o = JSONObject(json)
@@ -44,6 +45,7 @@ data class Deck(val id: String, val title: String, val level: String, val words:
                     hangul = w.optString("hangul"),
                     ko = w.optString("ko"),
                     pos = w.optString("pos"),
+                    level = w.optString("level"),
                     audio = Clip.list(w.optJSONArray("audio")),
                     sentences = (0 until ss.length()).map { j ->
                         val s = ss.getJSONObject(j)
@@ -69,14 +71,17 @@ data class Deck(val id: String, val title: String, val level: String, val words:
                     }
                 )
             }
-            return Deck(o.optString("id"), o.optString("title"), o.optString("level"), words)
+            val ds = o.optJSONArray("days")
+            val days = if (ds == null || ds.length() == 0) listOf(words.indices.toList())
+            else (0 until ds.length()).map { d -> val a = ds.getJSONArray(d); (0 until a.length()).map { a.getInt(it) } }
+            return Deck(o.optString("id"), o.optString("title"), o.optString("level"), words, days)
         }
     }
 }
 
 /** /sdcard/Android/data/com.will.jlptglass/files/config.json 으로 덮어쓸 수 있는 설정 */
 data class Config(
-    val deck: String = "n4",
+    val deck: String = "course",
     val autoMode: Boolean = false,        // true: 오디오가 끝나면 자동으로 다음 (라디오 모드)
     val jaRepeat: Int = 1,                // 일본어 문장 반복 횟수
     val readKoTranslation: Boolean = false, // 문장 뒤에 한국어 번역도 읽기
