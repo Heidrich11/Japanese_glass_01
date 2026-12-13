@@ -41,7 +41,8 @@ config.json                 앱 설정 (adb push 로 교체)
 
 **A. GitHub Actions (설치 없이 클라우드 빌드)**
 1. 이 저장소에 push 하면 자동 빌드
-2. Actions 탭 → *Build APK* 실행 완료 → Artifacts 의 `jlpt-glass-apk` 다운로드 → 압축 해제하면 `app-debug.apk`
+2. 약 2분 뒤 저장소의 **Releases → 최신 build** 에서 `JLPT_Glass.apk` 다운로드
+   (https://github.com/Heidrich11/Japanese_glass_01/releases/latest)
 
 **B. Android Studio**
 1. Android Studio에서 `android/` 폴더 열기 (Gradle 동기화 자동 진행)
