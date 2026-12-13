@@ -29,7 +29,7 @@ N4,葉,は,葉[は],"잎, 이파리",leaf,1,open-jlpt+기출
 N4,人口,じんこう,人口[じんこう],인구,population,1,open-jlpt+기출
 N4,深い,ふかい,深[ふか]い,깊다,"deep, profound",1,open-jlpt+기출
 N4,できるだけ,できるだけ,できるだけ,가능한 한,"if at all possible, as much as possible",1,open-jlpt+기출
-N4,アルバイト,アルバイト,アルバイト,아르바이트 가족이나 친지에게 선물할 목적으로,part-time job,1,open-jlpt+기출
+N4,アルバイト,アルバイト,アルバイト,아르바이트,part-time job,1,open-jlpt+기출
 N4,噛む,かむ,噛[か]む,씹다,"to bite, to chew",1,open-jlpt+기출
 N4,浅い,あさい,浅[あさ]い,얕다,"shallow, superficial",1,open-jlpt+기출
 N4,それに,それに,それに,게다가,moreover; besides,1,open-jlpt+기출
@@ -51,7 +51,7 @@ N4,利用,りよう,利用[りよう],이용,"use, utilization",1,open-jlpt+기�
 N4,恥ずかしい,はずかしい,恥[は]ずかしい,부끄럽다,"ashamed, embarrassed",1,open-jlpt+기출
 N4,用事,ようじ,用事[ようじ],"볼일, 용무",business to take care of; tasks; errands,1,open-jlpt+기출
 N4,投げる,なげる,投[な]げる,던지다,"to pitch, to cast away",1,open-jlpt+기출
-N4,故障,こしょうする,故障[こしょうする],고장,breakdown,1,open-jlpt+기출
+N4,故障,こしょう,故障[こしょう],고장,breakdown,1,open-jlpt+기출
 N4,力,ちから,力[ちから],힘,"strength, power",1,open-jlpt+기출
 N4,気分,きぶん,気分[きぶん],기분,"feeling, mood",1,open-jlpt+기출
 N4,間違える,まちがえる,間違[まちが]える,"틀리다, 실수하다",to make a mistake,1,open-jlpt+기출
@@ -59,10 +59,10 @@ N4,星,ほし,星[ほし],별,star,1,open-jlpt+기출
 N4,場合,ばあい,場合[ばあい],경우,"case, situation",1,open-jlpt+기출
 N4,やっと,やっと,やっと,"겨우, 간신히","at last, finally",1,open-jlpt+기출
 N4,足りる,たりる,足[た]りる,"족하다, 충분하다",to be sufficient; to be enough,1,open-jlpt+기출
-N4,準備,じゅんびする,準備[じゅんびする],준비,prepare,1,open-jlpt+기출
+N4,準備,じゅんび,準備[じゅんび],준비,prepare,1,open-jlpt+기출
 N4,世界,せかい,世界[せかい],세계,world,1,open-jlpt+기출
 N4,住所,じゅうしょ,住所[じゅうしょ],주소,address; place of residence,1,open-jlpt+기출
-N4,倍,ばい,倍[ばい],(２,double,1,open-jlpt+기출
+N4,倍,ばい,倍[ばい],"배, 갑절",double,1,open-jlpt+기출
 N4,決める,きめる,決[き]める,결정하다 (타동사),to decide (v.t.),1,open-jlpt+기출
 N4,坂,さか,坂[さか],언덕,"slope, hill",1,open-jlpt+기출
 N4,連絡,れんらく,連絡[れんらく],연락,"communication, contact, connection",1,open-jlpt+기출
@@ -72,7 +72,7 @@ N4,どんどん,どんどん,どんどん,쑥쑥,quickly and steadily; at a rapi
 N4,試合,しあい,試合[しあい],시합,"match, game, competition",1,open-jlpt+기출
 N4,適当,てきとう,適当[てきとう],적당함,"fitness, suitability",1,open-jlpt+기출
 N4,壁,かべ,壁[かべ],벽,wall,1,open-jlpt+기출
-N4,お礼,おれい,お礼[れい],"감사 인사 착실하다, 다부지다",expression of gratitude; thanking; gift of appreciation; bow,1,open-jlpt+기출
+N4,お礼,おれい,お礼[れい],"감사 인사, 사례",expression of gratitude; thanking; gift of appreciation; bow,1,open-jlpt+기출
 N4,親切,しんせつ,親切[しんせつ],친절함,kindness,1,open-jlpt+기출
 N4,熱心,ねっしん,熱心[ねっしん],열심임,enthusiasm,1,open-jlpt+기출
 N4,もらう,もらう,もらう,받다,to receive,1,open-jlpt+기출
@@ -84,7 +84,7 @@ N4,辞典,じてん,辞典[じてん],사전,"encyclopedia, reference book",1,op
 N4,くれる,くれる,くれる,(나에게) 주다,"to give, to do for",1,open-jlpt+기출
 N4,原因,げんいん,原因[げんいん],원인,"cause, origin, source",1,open-jlpt+기출
 N4,驚く,おどろく,驚[おどろ]く,놀라다,"to be surprised, to be astonished",1,open-jlpt+기출
-N4,いただく,頂く,いただく,받다(겸양어),-- extra-modest expression for たべる and のむ; humble expression for もらう --,1,open-jlpt+기출
+N4,いただく,いただく,いただく,받다(겸양어),-- extra-modest expression for たべる and のむ; humble expression for もらう --,1,open-jlpt+기출
 N4,祖母,そぼ,祖母[そぼ],"조모, 할머니",grandmother,1,open-jlpt+기출
 N4,もちろん,もちろん,もちろん,물론,"certainly, of course",1,open-jlpt+기출
 N4,増える,ふえる,増[ふ]える,늘어나다 (자동사),"to increase, to multiply",1,open-jlpt+기출
@@ -102,12 +102,12 @@ N4,用意,ようい,用意[ようい],"준비, 대비, 주의",preparation,1,ope
 N4,探す,さがす,探[さが]す,찾다,"to search, to seek, to look for",1,open-jlpt+기출
 N4,旅館,りょかん,旅館[りょかん],여관,a Japanese inn,1,open-jlpt+기출
 N4,育てる,そだてる,育[そだ]てる,"기르다, 키우다",to raise (v.t.); to bring up,1,open-jlpt+기출
-N4,お祝い,おいわい,お祝[いわ]い,축하 선물 괜찮습니다,"congratulation, celebration",1,open-jlpt+기출
-N4,案内,あんないする,案内[あんないする],안내,"information, guidance",1,open-jlpt+기출
+N4,お祝い,おいわい,お祝[いわ]い,"축하, 축하 선물","congratulation, celebration",1,open-jlpt+기출
+N4,案内,あんない,案内[あんない],안내,"information, guidance",1,open-jlpt+기출
 N4,通う,かよう,通[かよ]う,"다니다, 통학하다",to go back and forth; to commute,1,open-jlpt+기출
 N4,技術,ぎじゅつ,技術[ぎじゅつ],기술,"technique, technology, skill",1,open-jlpt+기출
 N4,小鳥,ことり,小鳥[ことり],작은 새,small bird,1,open-jlpt+기출
-N4,招待,しょうたいする,招待[しょうたいする],초대,invitation,1,open-jlpt+기출
+N4,招待,しょうたい,招待[しょうたい],초대,invitation,1,open-jlpt+기출
 N4,法律,ほうりつ,法律[ほうりつ],법률,law,1,open-jlpt+기출
 N4,進む,すすむ,進[すす]む,"나아가다, 진보하다","to advance, to proceed",1,open-jlpt+기출
 N4,貿易,ぼうえき,貿易[ぼうえき],무역,trade,1,open-jlpt+기출
@@ -121,7 +121,7 @@ N4,差し上げる,さしあげる,差[さ]し上[あ]げる,드리다 (겸양�
 N4,予約,よやく,予約[よやく],예약,reservation,1,open-jlpt+기출
 N4,パソコン,パソコン,パソコン,컴퓨터,(personal) computer,1,open-jlpt+기출
 N4,足す,たす,足[た]す,더하다,to add (numbers),1,open-jlpt+기출
-N4,生産,せいさんする,生産[せいさんする],생산,production; to produce,1,open-jlpt+기출
+N4,生産,せいさん,生産[せいさん],생산,production; to produce,1,open-jlpt+기출
 N4,着物,きもの,着物[きもの],"옷, 일본의 전통 의상",kimono; Japanese traditional dress,1,open-jlpt+기출
 N4,おもちゃ,おもちゃ,おもちゃ,장난감,a toy,1,open-jlpt+기출
 N4,打つ,うつ,打[う]つ,부딪치다 딱딱하다,"to hit, to strike",1,open-jlpt+기출
@@ -137,13 +137,13 @@ N4,沸かす,わかす,沸[わ]かす,(물을) 끓이다,to boil,1,open-jlpt+기
 N4,レジ,レジ,レジ,"계산대, 레지스터",register,1,open-jlpt+기출
 N4,しばらく,しばらく,しばらく,잠시,little while,1,open-jlpt+기출
 N4,特に,とくに,特[とく]に,특히,particularly,1,open-jlpt+기출
-N4,計画,けいかくする,計画[けいかくする],계획,"plan, project, schedule",1,open-jlpt+기출
+N4,計画,けいかく,計画[けいかく],계획,"plan, project, schedule",1,open-jlpt+기출
 N4,経済,けいざい,経済[けいざい],경제,"economics, finance, economy",1,open-jlpt+기출
 N4,変わる,かわる,変[か]わる,변하다 (자동사),"to change (v.i.), to be transformed, to vary",1,open-jlpt+기출
 N4,以外,いがい,以外[いがい],이외,"other than, with the exception of, excepting",1,open-jlpt+기출
 N4,引き出し,ひきだし,引[ひ]き出[だ]し,서랍,drawer,1,open-jlpt+기출
 N4,遊び,あそび,遊[あそ]び,놀이,play,1,open-jlpt+기출
-N4,支度,したくする,支度[したくする],"준비, 채비",preparation,1,open-jlpt+기출
+N4,支度,したく,支度[したく],"준비, 채비",preparation,1,open-jlpt+기출
 N4,十分,じゅうぶん,十分[じゅうぶん],충분히,enough,1,open-jlpt+기출
 N4,折れる,おれる,折[お]れる,"꺾이다, 접히다","to break, to be folded, to give in; to turn (a corner)",1,open-jlpt+기출
 N4,正しい,ただしい,正[ただ]しい,"바르다, 옳다",correct,1,open-jlpt+기출
@@ -157,7 +157,7 @@ N4,卒業,そつぎょう,卒業[そつぎょう],졸업,graduation,1,open-jlpt+
 N4,それで,それで,それで,그래서,"and (conj.), thereupon, because of that",1,open-jlpt+기출
 N4,そろそろ,そろそろ,そろそろ,슬슬,"gradually, soon",1,open-jlpt+기출
 N4,送る,おくる,送[おく]る,보내다,"to send, to dispatch",1,open-jlpt+기출
-N4,放送,ほうそうする,放送[ほうそうする],방송,broadcasting,1,open-jlpt+기출
+N4,放送,ほうそう,放送[ほうそう],방송,broadcasting,1,open-jlpt+기출
 N4,講義,こうぎ,講義[こうぎ],강의,a lecture,1,open-jlpt+기출
 N4,腕,うで,腕[うで],팔 벽,arm (in reference to body),1,open-jlpt+기출
 N4,暖房,だんぼう,暖房[だんぼう],난방,heating,1,open-jlpt+기출
@@ -176,13 +176,13 @@ N4,安心,あんしん,安心[あんしん],안심,"peace of mind, relief",1,ope
 N4,集める,あつめる,集[あつ]める,모으다 (타동사),"to collect, to gather (v.t.), to assemble",1,open-jlpt+기출
 N4,直す,なおす,直[なお]す,고치다,to correct (v.t.); to fix,1,open-jlpt+기출
 N4,先輩,せんぱい,先輩[せんぱい],선배,senior members of a group,1,open-jlpt+기출
-N4,世話,せわする,世話[せわする],"돌봄, 폐, 신세",looking after; to look after,1,open-jlpt+기출
+N4,世話,せわ,世話[せわ],"돌봄, 폐, 신세",looking after; to look after,1,open-jlpt+기출
 N4,近所,きんじょ,近所[きんじょ],"근처, 부근",neighborhood,1,open-jlpt+기출
 N4,数学,すうがく,数学[すうがく],수학,mathematics,1,open-jlpt+기출
 N4,払う,はらう,払[はら]う,지불하다,to pay,1,open-jlpt+기출
 N4,冷える,ひえる,冷[ひ]える,"차가워지다, 식다","to grow cold, to cool down",1,open-jlpt+기출
 N4,格好,かっこう,格好[かっこう],"모습, 모양","appearance, manner, shape, form, posture",1,open-jlpt+기출
-N4,出発,しゅっぱつする,出発[しゅっぱつする],출발,departure,1,open-jlpt+기출
+N4,出発,しゅっぱつ,出発[しゅっぱつ],출발,departure,1,open-jlpt+기출
 N4,割れる,われる,割[わ]れる,"깨지다, 나누어지다",to break,1,open-jlpt+기출
 N4,背中,せなか,背中[せなか],등,back (of body),1,open-jlpt+기출
 N4,眠い,ねむい,眠[ねむ]い,졸리다,"sleepy, drowsy",1,open-jlpt+기출
@@ -195,7 +195,7 @@ N4,ひげ,ひげ,ひげ,수염,beard,1,open-jlpt+기출
 N4,工場,こうじょう,工場[こうじょう],공장,factory,1,open-jlpt+기출
 N4,植える,うえる,植[う]える,(나무를) 심다 우산을 쓰다,to plant,1,open-jlpt+기출
 N4,汚れる,よごれる,汚[よご]れる,더러워지다,to become dirty,1,open-jlpt+기출
-N4,経験,けいけんする,経験[けいけんする],경험,experience,1,open-jlpt+기출
+N4,経験,けいけん,経験[けいけん],경험,experience,1,open-jlpt+기출
 N4,急ぐ,いそぐ,急[いそ]ぐ,서두르다,"to hurry, to be in a hurry, to rush",1,open-jlpt+기출
 N4,特別,とくべつ,特別[とくべつ],특별,special,1,open-jlpt+기출
 N4,復習,ふくしゅう,復習[ふくしゅう],복습,"review (of lessons), revision",1,open-jlpt+기출
@@ -205,7 +205,7 @@ N4,研究,けんきゅう,研究[けんきゅう],연구,"study, research, inves
 N4,途中,とちゅう,途中[とちゅう],도중,"on the way, midway",1,open-jlpt+기출
 N4,別れる,わかれる,別[わか]れる,헤어지다,"to part from, to separate",1,open-jlpt+기출
 N4,安全,あんぜん,安全[あんぜん],안전함,"safety, security",1,open-jlpt+기출
-N4,相談,そうだんする,相談[そうだんする],상담,consultation,1,open-jlpt+기출
+N4,相談,そうだん,相談[そうだん],상담,consultation,1,open-jlpt+기출
 N4,眠る,ねむる,眠[ねむ]る,잠자다,to sleep,1,open-jlpt+기출
 N4,翻訳,ほんやく,翻訳[ほんやく],번역,translation,1,open-jlpt+기출
 N4,娘,むすめ,娘[むすめ],딸,daughter (humble),1,open-jlpt+기출
@@ -217,7 +217,7 @@ N4,関係,かんけい,関係[かんけい],관계,"relation(ship), connection",
 N4,ピアノ,ピアノ,ピアノ,피아노,piano,1,open-jlpt+기출
 N4,番組,ばんぐみ,番組[ばんぐみ],(방송) 프로그램,broadcast program,1,open-jlpt+기출
 N4,棚,たな,棚[たな],선반,"shelves, rack",1,open-jlpt+기출
-N4,輸出,ゆしゅつする,輸出[ゆしゅつする],수출,export,1,open-jlpt+기출
+N4,輸出,ゆしゅつ,輸出[ゆしゅつ],수출,export,1,open-jlpt+기출
 N4,趣味,しゅみ,趣味[しゅみ],취미,hobby; pastime,1,open-jlpt+기출
 N4,指,ゆび,指[ゆび],손가락,finger,1,open-jlpt+기출
 N4,終わる,おわる,終[お]わる,끝나다,,1,기출
@@ -347,13 +347,13 @@ N4,必ず,かならず,必[かなら]ず,,"surely, certainly",0,open-jlpt
 N4,怒る,おこる,怒[おこ]る,,to get angry; to scold angrily,0,open-jlpt
 N4,床屋,とこや,床屋[とこや],,barber's (shop),0,open-jlpt
 N4,オートバイ,オートバイ,オートバイ,,motorcycle (lit: auto-bi(ke)),0,open-jlpt
-N4,運動,うんどうする,運動[うんどうする],,exercise,0,open-jlpt
+N4,運動,うんどう,運動[うんどう],,exercise,0,open-jlpt
 N4,止む,やむ,止[や]む,,"to cease, to stop",0,open-jlpt
 N4,もし,もし,もし,,if,0,open-jlpt
 N4,表,おもて,表[おもて],,surface; front; outside,0,open-jlpt
 N4,大学生,だいがくせい,大学生[だいがくせい],,"college student, university student",0,open-jlpt
 N4,運転手,うんてんしゅ,運転手[うんてんしゅ],,driver (by occupation),0,open-jlpt
-N4,心配,しんぱいする,心配[しんぱいする],,"worry, concern",0,open-jlpt
+N4,心配,しんぱい,心配[しんぱい],,"worry, concern",0,open-jlpt
 N4,別,べつ,別[べつ],,"distinction, different",0,open-jlpt
 N4,非常に,ひじょうに,非常[ひじょう]に,,extremely; very,0,open-jlpt
 N4,お宅,おたく,お宅[たく],,(someone else's) house; home -- polite word for 家 (いえ) --,0,open-jlpt
@@ -408,7 +408,7 @@ N4,パート (タイム),パート (タイム),パート (タイム),,part time 
 N4,時代,じだい,時代[じだい],,"age, period, epoch, era",0,open-jlpt
 N4,申し上げる,もうしあげる,申[もう]し上[あ]げる,,"(humble)to say, to tell",0,open-jlpt
 N4,～式,～しき,～式[しき],,~ ceremony; ~ style,0,open-jlpt
-N4,出席,しゅっせきする,出席[しゅっせきする],,attendance,0,open-jlpt
+N4,出席,しゅっせき,出席[しゅっせき],,attendance,0,open-jlpt
 N4,建て,～だて,建[～だ]て,,"~ storied, separate housing",0,open-jlpt
 N4,社長,しゃちょう,社長[しゃちょう],,president of a company,0,open-jlpt
 N4,動物園,どうぶつえん,動物園[どうぶつえん],,zoo,0,open-jlpt
@@ -481,7 +481,7 @@ N4,心,こころ,心[こころ],,"heart, mind",0,open-jlpt
 N4,～だす,～だす,～だす,,to start doing ~,0,open-jlpt
 N4,サラダ,サラダ,サラダ,,salad,0,open-jlpt
 N4,届ける,とどける,届[とど]ける,,to deliver (v.t.),0,open-jlpt
-N4,挨拶,あいさつする,挨拶[あいさつする],,greet(ing),0,open-jlpt
+N4,挨拶,あいさつ,挨拶[あいさつ],,greet(ing),0,open-jlpt
 N4,確か,たしか,確[たし]か,,"if I remember correctly; certain, definite",0,open-jlpt
 N4,ステーキ,ステーキ,ステーキ,,steak,0,open-jlpt
 N4,森,もり,森[もり],,forest,0,open-jlpt
@@ -495,7 +495,7 @@ N4,用,よう,用[よう],,"errand, task, business (to take care of)",0,open-jlp
 N4,公務員,こうむいん,公務員[こうむいん],,"government worker, public servant",0,open-jlpt
 N4,お嬢さん,おじょうさん,お嬢[じょう]さん,,(someone's) daughter (polite),0,open-jlpt
 N4,形,かたち,形[かたち],,shape,0,open-jlpt
-N4,運転,うんてんする,運転[うんてんする],,driving,0,open-jlpt
+N4,運転,うんてん,運転[うんてん],,driving,0,open-jlpt
 N4,すっかり,すっかり,すっかり,,"all, completely",0,open-jlpt
 N4,アナウンサー,アナウンサー,アナウンサー,,announcer,0,open-jlpt
 N4,お土産,おみやげ,お土産[みやげ],,souvenir,0,open-jlpt
@@ -535,14 +535,14 @@ N4,踊り,おどり,踊[おど]り,,dance,0,open-jlpt
 N4,引っ越す,ひっこす,引[ひ]っ越[こ]す,,to move to a new place of residence,0,open-jlpt
 N4,冷房,れいぼう,冷房[れいぼう],,"cooling, air conditioning",0,open-jlpt
 N4,都合,つごう,都合[つごう],,"circumstances, convenience",0,open-jlpt
-N4,遠慮,えんりょする,遠慮[えんりょする],,"restraint, reserve, hesitate",0,open-jlpt
+N4,遠慮,えんりょ,遠慮[えんりょ],,"restraint, reserve, hesitate",0,open-jlpt
 N4,亡くなる,なくなる,亡[な]くなる,,to pass away,0,open-jlpt
 N4,はっきり,はっきり,はっきり,,"clearly, distinctly",0,open-jlpt
 N4,気持ち,きもち,気持[きも]ち,,"feeling, sensation, mood",0,open-jlpt
 N4,祖父,そふ,祖父[そふ],,grandfather,0,open-jlpt
 N4,港,みなと,港[みなと],,"harbor, port",0,open-jlpt
 N4,凄い,すごい,凄[すご]い,,"terrific, great",0,open-jlpt
-N4,入学,にゅうがくする,入学[にゅうがくする],,entry to school or university,0,open-jlpt
+N4,入学,にゅうがく,入学[にゅうがく],,entry to school or university,0,open-jlpt
 N4,片付ける,かたづける,片付[かたづ]ける,,"to (clean) tidy up (v.t.), to put away",0,open-jlpt
 N4,写す,うつす,写[うつ]す,,to copy (v.t.); to photograph,0,open-jlpt
 N4,部長,ぶちょう,部長[ぶちょう],,department (division) manager,0,open-jlpt
@@ -638,7 +638,7 @@ N4,昼休み,ひるやすみ,昼休[ひるやす]み,,"lunch break, noon recess"
 N4,忘れ物,わすれもの,忘[わす]れ物[もの],,"lost article, something forgotten",0,open-jlpt
 N4,下りる,おりる,下[お]りる,,"to get down, to go; come down",0,open-jlpt
 N4,訳,わけ,訳[わけ],,reason; explanation,0,open-jlpt
-N4,承知,しょうちする,承知[しょうちする],,"consent, acceptance",0,open-jlpt
+N4,承知,しょうち,承知[しょうち],,"consent, acceptance",0,open-jlpt
 N4,日記,にっき,日記[にっき],,"diary, journal",0,open-jlpt
 N4,高校; 高等学校,こうこう; こうとうがっこう,高校[こうこう]; 高等学校[こうとうがっこう],,high school; senior high school,0,open-jlpt
 N4,似る,にる,似[に]る,,"to resemble, to be similar",0,open-jlpt
@@ -664,7 +664,7 @@ N4,最も,もっとも,最[もっと]も,,most,0,open-jlpt
 N4,合う,あう,合[あ]う,,"to fit, to match",0,open-jlpt
 N4,～代,～だい,～代[だい],,~ age; period,0,open-jlpt
 N4,最後,さいご,最後[さいご],,"last, end",0,open-jlpt
-N4,退院,たいいんする,退院[たいいんする],,leaving hospital,0,open-jlpt
+N4,退院,たいいん,退院[たいいん],,leaving hospital,0,open-jlpt
 N4,展覧会,てんらんかい,展覧会[てんらんかい],,exhibition,0,open-jlpt
 N4,久しぶり,ひさしぶり,久[ひさ]しぶり,,it has been a long time; for the first time in a long time,0,open-jlpt
 N4,カーテン,カーテン,カーテン,,curtain,0,open-jlpt
@@ -687,7 +687,7 @@ N4,点く,つく,点[つ]く,,"to be started, to be switched on",0,open-jlpt
 N4,この間,このあいだ,この間[あいだ],,"the other day, recently",0,open-jlpt
 N4,かまう,,かまう,,"to mind, to care about, to be concerned about",0,open-jlpt
 N4,落す,おとす,落[おと]す,,"to drop, to lose",0,open-jlpt
-N4,拝見,はいけんする,拝見[はいけんする],,"(humble) (polite) seeing, look at",0,open-jlpt
+N4,拝見,はいけん,拝見[はいけん],,"(humble) (polite) seeing, look at",0,open-jlpt
 N4,新聞社,しんぶんしゃ,新聞社[しんぶんしゃ],,newspaper company,0,open-jlpt
 N4,いじめる,いじめる,いじめる,,"to bully, to torment",0,open-jlpt
 N4,回る、回す,まわる、まわす,回[まわ]る、回[まわ]す,,"to go around, to revolve",0,open-jlpt
@@ -731,18 +731,18 @@ N4,この頃,このごろ,この頃[ごろ],,"these days, nowadays",0,open-jlpt
 N4,訪ねる,たずねる,訪[たず]ねる,,to visit,0,open-jlpt
 N4,下げる,さげる,下[さ]げる,,to lower (v.t.); to hang,0,open-jlpt
 N4,花見,はなみ,花見[はなみ],,cherry-blossom viewing,0,open-jlpt
-N4,入院,にゅういんする,入院[にゅういんする],,hospitalization,0,open-jlpt
+N4,入院,にゅういん,入院[にゅういん],,hospitalization,0,open-jlpt
 N4,乗り換える,のりかえる,乗[の]り換[か]える,,"to transfer (trains), to change (bus, train, etc.)",0,open-jlpt
 N4,看護婦,かんごふ,看護婦[かんごふ],,(female) nurse,0,open-jlpt
 N4,見物,けんぶつ,見物[けんぶつ],,sightseeing,0,open-jlpt
 N4,ガソリンスタンド,ガソリンスタンド,ガソリンスタンド,,"gas station, service station",0,open-jlpt
 N4,テニス,テニス,テニス,,tennis,0,open-jlpt
 N4,上がる,あがる,上[あ]がる,,"to rise, to go up",0,open-jlpt
-N4,食事,しょくじする,食事[しょくじする],,meal,0,open-jlpt
+N4,食事,しょくじ,食事[しょくじ],,meal,0,open-jlpt
 N4,お陰,おかげ,お陰[かげ],,thanks or owing to,0,open-jlpt
 N4,湯,ゆ,湯[ゆ],,hot water,0,open-jlpt
 N4,～にくい,～にくい,～にくい,,difficult to do ~,0,open-jlpt
-N4,生活,せいかつする,生活[せいかつする],,"living, life; to live",0,open-jlpt
+N4,生活,せいかつ,生活[せいかつ],,"living, life; to live",0,open-jlpt
 N4,糸,いと,糸[いと],,thread,0,open-jlpt
 N4,急,きゅう,急[きゅう],,"urgent, sudden; steep",0,open-jlpt
 N4,木綿,もめん,木綿[もめん],,cotton,0,open-jlpt

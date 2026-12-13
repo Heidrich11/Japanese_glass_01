@@ -24,7 +24,7 @@
 android/              Android Studio 프로젝트 (Kotlin, 외부 라이브러리 없음)
   (빌드 때 out/decks/*.json 이 APK에 자동 포함)
 content_src/n4_*.txt        예문 원본 (사람이 읽고 고칠 수 있는 텍스트 형식)
-out/decks/n4.json           앱용 N4 덱 — 현재 70단어 × 예문 5개 = 350문장
+out/decks/n4.json           앱용 N4 덱 — 현재 140단어 × 예문 5개 = 700문장
 data/vocab/jlpt_N5~N1.csv   ★ 통합 어휘 목록 8,688개 (N5 842 / N4 760 / N3 2,168 / N2 2,006 / N1 2,912)
                             = 공개 JLPT 목록(MIT) + 기출 단어장. 기출 단어(kichul=1)가 위쪽, 한국어 뜻 2,187개 포함
 data/sources/               공개 JLPT 목록 원본(open-anki-jlpt-decks, MIT 라이선스)
@@ -83,7 +83,7 @@ tools/push_to_glasses.sh                                                 # 덱·
 pip install google-genai fugashi unidic-lite
 set GEMINI_API_KEY=발급받은키            # Mac/Linux: export GEMINI_API_KEY=...
 python tools/gen_sentences_gemini.py data/vocab/jlpt_N4.csv content_src/n4_full.txt --level N4 --limit 50 --batch 5
-python tools/build_content.py content_src/n4_sample.txt,content_src/n4_part01.txt,content_src/n4_full.txt out/decks/n4.json N4 "JLPT N4"
+python tools/build_content.py content_src/n4_sample.txt,content_src/n4_part01.txt,content_src/n4_part02.txt,content_src/n4_full.txt out/decks/n4.json N4 "JLPT N4"
 python tools/make_audio.py out/decks/n4_full.audio.json out/audio
 tools/push_to_glasses.sh
 ```

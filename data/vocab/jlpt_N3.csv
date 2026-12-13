@@ -683,8 +683,8 @@ N3,墨,すみ,墨[すみ],,ink,0,open-jlpt
 N3,すみません (かん),すみません (かん),すみません (かん),,"sorry, excuse me",0,open-jlpt
 N3,澄む,すむ,澄[す]む,,"to clear (e.g., weather), to become transparent",0,open-jlpt
 N3,清む,すむ,清[す]む,,"to clear (e.g., weather), to become transparent",0,open-jlpt
-N3,刷る,する,刷[す]る,,to print,0,open-jlpt
-N3,為る,する,為[す]る,,"to do, to attempt",0,open-jlpt
+N3,刷る,,刷[す]る,,to print,0,open-jlpt
+N3,為る,,為[す]る,,"to do, to attempt",0,open-jlpt
 N3,すれ違う,すれちがう,すれ違[ちが]う,,to pass by one another,0,open-jlpt
 N3,ずれる,ずれる,ずれる,,"move, off the point",0,open-jlpt
 N3,正,せい,正[せい],,"(logical) true, regular",0,open-jlpt
@@ -2074,7 +2074,7 @@ N3,申告,しんこく,申告[しんこく],,"report, statement",0,open-jlpt
 N3,真理,しんり,真理[しんり],,truth,0,open-jlpt
 N3,水洗,すいせん,水洗[すいせん],,flushing,0,open-jlpt
 N3,ストレス,ストレス,ストレス,,stress,0,open-jlpt
-N3,擦る,する,擦[す]る,,"to rub, to chafe",0,open-jlpt
+N3,擦る,,擦[す]る,,"to rub, to chafe",0,open-jlpt
 N3,正規,せいき,正規[せいき],,"regular, legitimate",0,open-jlpt
 N3,精巧,せいこう,精巧[せいこう],,"elaborate, delicate, exquisite",0,open-jlpt
 N3,成年,せいねん,成年[せいねん],,"majority, adult age",0,open-jlpt
